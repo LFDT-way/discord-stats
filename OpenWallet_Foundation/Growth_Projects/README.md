@@ -3,9 +3,9 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1179453189368586260
 - **Total Messages in Category:** 3,972
-- **Last 30 Days:** 45
+- **Last 30 Days:** 36
 - **Last 90 Days:** 304
-- **Last 365 Days:** 1,294
+- **Last 365 Days:** 1,293
 - **First Message:** 2023-11-08
 - **Last Message:** 2026-11-23
 
@@ -13,10 +13,10 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [credo](credo_1179453305856991263.md) | 2026-10-25 | 0 | 20 | 134 | 1,106 |
+| [credo](credo_1179453305856991263.md) | 2026-10-25 | 0 | 20 | 133 | 1,106 |
 | [bifold](bifold_1209891839071756419.md) | 2026-11-23 | 4 | 14 | 135 | 919 |
-| [multipaz](multipaz_1179828955717574707.md) | 2026-11-20 | 8 | 55 | 249 | 681 |
-| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 32 | 188 | 651 | 671 |
+| [multipaz](multipaz_1179828955717574707.md) | 2026-11-20 | 6 | 55 | 249 | 681 |
+| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 25 | 188 | 651 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
 | [askar](askar_1286299889961009293.md) | 2026-03-16 | 0 | 0 | 1 | 105 |
 | [owl](owl_1214965981470924911.md) | 2026-05-07 | 0 | 0 | 9 | 85 |
@@ -31,10 +31,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 16 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | Jonas Hoffmann (FU Berlin) | 8 | — |
-| 3 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 4 | Jason | 4 | bifold maintainers, Project Maintainer |
+| 1 | [Mirko](https://github.com/cre8) | 13 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 2 | Jonas Hoffmann (FU Berlin) | 5 | — |
+| 3 | Jason | 4 | bifold maintainers, Project Maintainer |
+| 4 | [davidz25](https://github.com/davidz25) | 3 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 5 | Ever | 3 | multipaz maintainer |
 
 ### Last 90 Days

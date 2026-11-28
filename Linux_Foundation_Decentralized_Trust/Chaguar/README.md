@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1570380738673512528
-- **Total Messages in Category:** 456
-- **Last 30 Days:** 58
-- **Last 90 Days:** 114
-- **Last 365 Days:** 403
+- **Total Messages in Category:** 476
+- **Last 30 Days:** 78
+- **Last 90 Days:** 134
+- **Last 365 Days:** 412
 - **First Message:** 2025-10-14
-- **Last Message:** 2026-11-26
+- **Last Message:** 2026-11-27
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-25 | 4 | 32 | 321 | 374 |
-| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-11-26 | 50 | 50 | 50 | 50 |
+| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-25 | 4 | 32 | 310 | 374 |
+| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-11-27 | 70 | 70 | 70 | 70 |
 | [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-11-20 | 4 | 32 | 32 | 32 |
 
 ## Most Active Users
@@ -23,54 +23,54 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 29 | lfdt-ca, LFDT Staff |
+| 1 | [Ry Jones](https://github.com/ryjones) | 41 | lfdt-ca, LFDT Staff |
 | 2 | [Yoav Tock](https://github.com/tock-ibm) | 13 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | paskelo95 | 10 | — |
-| 4 | Siddhartha | 3 | — |
-| 5 | Storm1289 | 1 | — |
+| 4 | [arner](https://github.com/arner) | 5 | Project Maintainer, Fabric Maintainer |
+| 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 4 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 37 | lfdt-ca, LFDT Staff |
+| 1 | [Ry Jones](https://github.com/ryjones) | 49 | lfdt-ca, LFDT Staff |
 | 2 | [Yoav Tock](https://github.com/tock-ibm) | 24 | TAC member, Project Maintainer, Fabric Maintainer |
-| 3 | Storm1289 | 12 | — |
-| 4 | Siddhartha | 10 | — |
-| 5 | [arner](https://github.com/arner) | 10 | Project Maintainer, Fabric Maintainer |
+| 3 | [arner](https://github.com/arner) | 15 | Project Maintainer, Fabric Maintainer |
+| 4 | Storm1289 | 12 | — |
+| 5 | Siddhartha | 10 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Yoav Tock](https://github.com/tock-ibm) | 56 | TAC member, Project Maintainer, Fabric Maintainer |
-| 2 | [Ry Jones](https://github.com/ryjones) | 49 | lfdt-ca, LFDT Staff |
+| 1 | [Ry Jones](https://github.com/ryjones) | 61 | lfdt-ca, LFDT Staff |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 56 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | EliMbadi | 39 | — |
-| 4 | Aaradhy Chinche | 31 | — |
-| 5 | [arner](https://github.com/arner) | 30 | Project Maintainer, Fabric Maintainer |
+| 4 | [arner](https://github.com/arner) | 33 | Project Maintainer, Fabric Maintainer |
+| 5 | Aaradhy Chinche | 31 | — |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Yoav Tock](https://github.com/tock-ibm) | 58 | TAC member, Project Maintainer, Fabric Maintainer |
-| 2 | [Ry Jones](https://github.com/ryjones) | 51 | lfdt-ca, LFDT Staff |
-| 3 | EliMbadi | 39 | — |
-| 4 | [arner](https://github.com/arner) | 36 | Project Maintainer, Fabric Maintainer |
-| 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 32 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [Ry Jones](https://github.com/ryjones) | 63 | lfdt-ca, LFDT Staff |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 58 | TAC member, Project Maintainer, Fabric Maintainer |
+| 3 | [arner](https://github.com/arner) | 41 | Project Maintainer, Fabric Maintainer |
+| 4 | EliMbadi | 39 | — |
+| 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 35 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 369 |
+| 2026 | 389 |
 | 2025 | 87 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 58 |
+| 2026-11 | 78 |
 | 2026-10 | 14 |
 | 2026-09 | 42 |
 | 2026-08 | 28 |
@@ -89,6 +89,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-27 | 20 |
 | 2026-11-26 | 1 |
 | 2026-11-25 | 3 |
 | 2026-11-23 | 4 |

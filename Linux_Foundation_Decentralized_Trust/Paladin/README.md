@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 1,780
 - **Last 30 Days:** 78
 - **Last 90 Days:** 150
-- **Last 365 Days:** 501
+- **Last 365 Days:** 500
 - **First Message:** 2024-07-08
 - **Last Message:** 2026-11-26
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [paladin](paladin_1303371167020879903.md) | 2026-11-02 | 3 | 8 | 64 | 636 |
+| [paladin](paladin_1303371167020879903.md) | 2026-11-02 | 3 | 8 | 63 | 636 |
 | [paladin-maintainers](paladin-maintainers_1332404027052392488.md) | 2026-10-13 | 0 | 5 | 123 | 507 |
 | [zeto](zeto_1259800071185367040.md) | 2026-09-04 | 0 | 4 | 19 | 326 |
 | [paladin-java-sdk](paladin-java-sdk_1513571876708810834.md) | 2026-11-26 | 55 | 113 | 228 | 228 |

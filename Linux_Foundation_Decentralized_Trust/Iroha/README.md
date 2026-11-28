@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205784550440990
-- **Total Messages in Category:** 1,685
-- **Last 30 Days:** 1
-- **Last 90 Days:** 1
-- **Last 365 Days:** 2
+- **Total Messages in Category:** 1,688
+- **Last 30 Days:** 4
+- **Last 90 Days:** 4
+- **Last 365 Days:** 5
 - **First Message:** 2022-02-10
-- **Last Message:** 2026-11-19
+- **Last Message:** 2026-11-27
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [iroha](iroha_905205848547155968.md) | 2026-04-12 | 0 | 0 | 1 | 1,251 |
-| [iroha-2-contributors](iroha-2-contributors_968576696154476575.md) | 2026-11-19 | 1 | 1 | 1 | 434 |
+| [iroha-2-contributors](iroha-2-contributors_968576696154476575.md) | 2026-11-27 | 4 | 4 | 4 | 437 |
 
 ## Most Active Users
 
@@ -22,20 +22,23 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [baziorek](https://github.com/baziorek) | 3 | — |
+| 2 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [baziorek](https://github.com/baziorek) | 3 | — |
+| 2 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
-| 2 | The Equalizer | 1 | — |
+| 1 | [baziorek](https://github.com/baziorek) | 3 | — |
+| 2 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 3 | The Equalizer | 1 | — |
 
 ### All Time
 
@@ -51,7 +54,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 2 |
+| 2026 | 5 |
 | 2025 | 21 |
 | 2024 | 105 |
 | 2023 | 966 |
@@ -61,7 +64,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 1 |
+| 2026-11 | 4 |
 | 2026-04 | 1 |
 | 2025-10 | 2 |
 | 2025-08 | 1 |
@@ -108,6 +111,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-27 | 3 |
 | 2026-11-19 | 1 |
 | 2026-04-12 | 1 |
 | 2025-10-27 | 1 |

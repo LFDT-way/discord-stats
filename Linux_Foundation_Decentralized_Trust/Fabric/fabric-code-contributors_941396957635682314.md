@@ -6,7 +6,7 @@
 - **Total Messages:** 603
 - **Last 30 Days:** 1
 - **Last 90 Days:** 1
-- **Last 365 Days:** 8
+- **Last 365 Days:** 7
 - **First Message:** 2022-02-12
 - **Last Message:** 2026-11-26
 
@@ -30,9 +30,8 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Somesh | 4 | — |
 | 2 | [bestbeforetoday](https://github.com/bestbeforetoday) | 1 | Project Maintainer, Fabric Maintainer |
-| 3 | [jtonline](https://github.com/jt-nti) | 1 | Project Maintainer, Fabric Maintainer |
-| 4 | Vishva | 1 | — |
-| 5 | Shaurya Mishra | 1 | — |
+| 3 | Vishva | 1 | — |
+| 4 | Shaurya Mishra | 1 | — |
 
 ### All Time
 

@@ -2,9 +2,9 @@
 
 - **Guild ID:** 1022962884864643214
 - **Total Messages:** 9,842
-- **Last 30 Days:** 60
+- **Last 30 Days:** 51
 - **Last 90 Days:** 376
-- **Last 365 Days:** 1,890 — [active users](users.md)
+- **Last 365 Days:** 1,886 — [active users](users.md)
 - **First Message:** 2022-09-23
 - **Last Message:** 2026-11-26
 - **Role Holders:** [inactivity roster](role_holders.md)
@@ -13,11 +13,11 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 3,972 | 45 | 304 | 1,294 | 2023-11-08 | 2026-11-23 |
+| [Growth Projects](Growth_Projects/README.md) | 3,972 | 36 | 304 | 1,293 | 2023-11-08 | 2026-11-23 |
 | [General](General/README.md) | 1,871 | 5 | 12 | 63 | 2022-09-23 | 2026-11-12 |
 | [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,837 | 1 | 13 | 85 | 2022-09-28 | 2026-11-16 |
-| [Impact Projects](Impact_Projects/README.md) | 883 | 3 | 17 | 139 | 2024-09-26 | 2026-11-26 |
-| [Labs](Labs/README.md) | 863 | 4 | 27 | 300 | 2023-06-02 | 2026-11-25 |
+| [Impact Projects](Impact_Projects/README.md) | 883 | 3 | 17 | 138 | 2024-09-26 | 2026-11-26 |
+| [Labs](Labs/README.md) | 863 | 4 | 27 | 298 | 2023-06-02 | 2026-11-25 |
 | [Archive](Archive/README.md) | 345 | 0 | 0 | 0 | 2022-09-23 | 2025-10-23 |
 | [Information](Information/README.md) | 71 | 2 | 3 | 3 | 2022-09-28 | 2026-11-05 |
 | [Uncategorized](Uncategorized/README.md) | 0 | 0 | 0 | 6 | None | None |
@@ -28,11 +28,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 17 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | Jonas Hoffmann (FU Berlin) | 8 | — |
-| 3 | ZeroEpoch | 5 | — |
-| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 4 | Linux Foundation Staff |
-| 5 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 1 | [Mirko](https://github.com/cre8) | 14 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 2 | ZeroEpoch | 5 | — |
+| 3 | Jonas Hoffmann (FU Berlin) | 5 | — |
+| 4 | Jason | 4 | bifold maintainers, Project Maintainer |
+| 5 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 3 | Linux Foundation Staff |
 
 ### Last 90 Days
 
@@ -48,7 +48,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 379 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 378 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 128 | Linux Foundation Staff |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 128 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |

@@ -5,17 +5,17 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 118
-- **Messages (365d):** 1,884
+- **Messages (365d):** 1,880
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 379 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 378 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 128 | Linux Foundation Staff |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 128 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |
 | 5 | [davidz25](https://github.com/davidz25) | 115 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 100 | Lab Maintainer |
-| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 82 | credo maintainers, Project Maintainer |
+| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 80 | credo maintainers, Project Maintainer |
 | 8 | birte_lr | 61 | — |
 | 9 | espuni | 45 | — |
 | 10 | PStLouis | 34 | Lab Maintainer, Project Maintainer |
@@ -95,35 +95,35 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 84 | Thilina Senarath | 2 | — |
 | 85 | Harsh | 2 | — |
 | 86 | José Puma | 2 | — |
-| 87 | ζατch bell | 2 | — |
-| 88 | Jim Ezesinachi | 2 | — |
-| 89 | KrishNa | 2 | — |
-| 90 | ademait | 2 | — |
-| 91 | tume2104 | 1 | — |
-| 92 | Sagara | 1 | Project Maintainer |
-| 93 | feldim2425 | 1 | — |
-| 94 | Sagar Khole | 1 | — |
-| 95 | amanda | 1 | — |
-| 96 | senu | 1 | — |
-| 97 | BrunoM | 1 | — |
-| 98 | Jazz | 1 | — |
-| 99 | Yunna | 1 | — |
-| 100 | Ankita | 1 | — |
-| 101 | Siva | 1 | — |
-| 102 | Pankti | 1 | — |
-| 103 | Nahuel_NP | 1 | — |
-| 104 | Jessie | 1 | — |
-| 105 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
-| 106 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
-| 107 | anil.helvaci \| GMT +3 | 1 | — |
-| 108 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
-| 109 | rosterbyte | 1 | — |
-| 110 | Daev Mithran | 1 | — |
-| 111 | SRellihan.Phinxlab | 1 | — |
-| 112 | Arsalan Shahzad | 1 | — |
-| 113 | sherri58 | 1 | — |
-| 114 | Michael | 1 | — |
-| 115 | latika_04_17594 | 1 | — |
-| 116 | michkauf | 1 | — |
-| 117 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
-| 118 | Aaron | 1 | — |
+| 87 | Jim Ezesinachi | 2 | — |
+| 88 | KrishNa | 2 | — |
+| 89 | ademait | 2 | — |
+| 90 | tume2104 | 1 | — |
+| 91 | Sagara | 1 | Project Maintainer |
+| 92 | feldim2425 | 1 | — |
+| 93 | Sagar Khole | 1 | — |
+| 94 | amanda | 1 | — |
+| 95 | senu | 1 | — |
+| 96 | BrunoM | 1 | — |
+| 97 | Jazz | 1 | — |
+| 98 | Yunna | 1 | — |
+| 99 | Ankita | 1 | — |
+| 100 | Siva | 1 | — |
+| 101 | Pankti | 1 | — |
+| 102 | Nahuel_NP | 1 | — |
+| 103 | Jessie | 1 | — |
+| 104 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
+| 105 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
+| 106 | anil.helvaci \| GMT +3 | 1 | — |
+| 107 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
+| 108 | rosterbyte | 1 | — |
+| 109 | Daev Mithran | 1 | — |
+| 110 | SRellihan.Phinxlab | 1 | — |
+| 111 | Arsalan Shahzad | 1 | — |
+| 112 | sherri58 | 1 | — |
+| 113 | Michael | 1 | — |
+| 114 | latika_04_17594 | 1 | — |
+| 115 | michkauf | 1 | — |
+| 116 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
+| 117 | Aaron | 1 | — |
+| 118 | ζατch bell | 1 | — |
