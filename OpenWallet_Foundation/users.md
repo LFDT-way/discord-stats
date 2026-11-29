@@ -5,11 +5,11 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 118
-- **Messages (365d):** 1,880
+- **Messages (365d):** 1,877
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 378 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 376 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 128 | Linux Foundation Staff |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 128 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |
@@ -19,8 +19,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 8 | birte_lr | 61 | — |
 | 9 | espuni | 45 | — |
 | 10 | PStLouis | 34 | Lab Maintainer, Project Maintainer |
-| 11 | thidalgo | 33 | — |
-| 12 | RMLearney | 32 | — |
+| 11 | RMLearney | 32 | — |
+| 12 | thidalgo | 32 | — |
 | 13 | Timbl | 30 | — |
 | 14 | davidejalexander | 29 | SIG member |
 | 15 | Thomas Tran | 28 | Lab Maintainer |

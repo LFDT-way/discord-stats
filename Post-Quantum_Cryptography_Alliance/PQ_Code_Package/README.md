@@ -3,9 +3,9 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395867214745651
 - **Total Messages in Category:** 3,666
-- **Last 30 Days:** 48
+- **Last 30 Days:** 40
 - **Last 90 Days:** 157
-- **Last 365 Days:** 935
+- **Last 365 Days:** 912
 - **First Message:** 2024-02-03
 - **Last Message:** 2026-11-26
 
@@ -13,8 +13,8 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-11-11 | 6 | 10 | 426 | 2,204 |
-| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-11-24 | 40 | 135 | 464 | 1,011 |
+| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-11-11 | 6 | 10 | 405 | 2,204 |
+| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-11-24 | 32 | 135 | 462 | 1,011 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
 | [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-11-26 | 2 | 12 | 42 | 176 |
 | [hackathon](hackathon_1217120054618095746.md) | 2026-02-07 | 0 | 0 | 1 | 11 |
@@ -27,8 +27,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 24 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 19 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 20 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 15 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Brendan | 2 | — |
 | 4 | hatz | 1 | — |
 | 5 | Hanno | 1 | PQ Code Package Maintainer |
@@ -47,10 +47,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 409 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 301 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 407 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 288 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 83 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 53 | LF Staff |
+| 4 | [RyJones](https://github.com/ryjones) | 45 | LF Staff |
 | 5 | Jake | 21 | PQ Code Package Maintainer, Project Maintainer |
 
 ### All Time

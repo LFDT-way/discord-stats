@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515538766254102
-- **Total Messages in Category:** 2,390
-- **Last 30 Days:** 24
-- **Last 90 Days:** 44
-- **Last 365 Days:** 247
+- **Total Messages in Category:** 2,391
+- **Last 30 Days:** 25
+- **Last 90 Days:** 45
+- **Last 365 Days:** 248
 - **First Message:** 2021-11-11
-- **Last Message:** 2026-11-27
+- **Last Message:** 2026-11-28
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-11-27 | 24 | 40 | 184 | 1,827 |
+| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-11-28 | 25 | 41 | 185 | 1,828 |
 | [cacti-users](cacti-users_908379366650703943.md) | 2026-10-02 | 0 | 2 | 50 | 510 |
 | [cacti-resources](cacti-resources_908349711537299497.md) | 2026-04-03 | 0 | 0 | 1 | 26 |
 | [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-10-01 | 0 | 2 | 8 | 17 |
@@ -29,6 +29,7 @@
 | 1 | AgrimTawani \| Cryptobazaar | 10 | — |
 | 2 | [rafaelapb](https://github.com/RafaelAPB) | 8 | Project Maintainer, Cacti Maintainer |
 | 3 | yash | 6 | — |
+| 4 | divyesh_exe | 1 | — |
 
 ### Last 90 Days
 
@@ -64,7 +65,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 244 |
+| 2026 | 245 |
 | 2025 | 463 |
 | 2024 | 480 |
 | 2023 | 429 |
@@ -75,7 +76,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 24 |
+| 2026-11 | 25 |
 | 2026-10 | 13 |
 | 2026-09 | 7 |
 | 2026-08 | 1 |
@@ -139,6 +140,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-28 | 1 |
 | 2026-11-27 | 4 |
 | 2026-11-26 | 1 |
 | 2026-11-23 | 1 |

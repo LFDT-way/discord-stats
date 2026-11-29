@@ -4,7 +4,7 @@
 - **Category ID:** 1285999377751736443
 - **Total Messages in Category:** 883
 - **Last 30 Days:** 3
-- **Last 90 Days:** 17
+- **Last 90 Days:** 16
 - **Last 365 Days:** 138
 - **First Message:** 2024-09-26
 - **Last Message:** 2026-11-26
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [aca-py](aca-py_1286299858994462842.md) | 2026-11-26 | 3 | 17 | 138 | 822 |
+| [aca-py](aca-py_1286299858994462842.md) | 2026-11-26 | 3 | 16 | 138 | 822 |
 | [acapy-did-registration](acapy-did-registration_1303470616581509130.md) | 2025-10-25 | 0 | 0 | 0 | 61 |
 
 ## Most Active Users
@@ -30,7 +30,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [swcurran](https://github.com/swcurran) | 5 | Lab Maintainer, TAC members, Project Maintainer |
+| 1 | [swcurran](https://github.com/swcurran) | 4 | Lab Maintainer, TAC members, Project Maintainer |
 | 2 | Pragya Jain | 4 | — |
 | 3 | RMLearney | 3 | — |
 | 4 | Thiago Romano | 2 | — |

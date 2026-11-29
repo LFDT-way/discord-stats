@@ -4,7 +4,7 @@
 - **Category ID:** 1536679010086555709
 - **Total Messages in Category:** 21,628
 - **Last 30 Days:** 142
-- **Last 90 Days:** 289
+- **Last 90 Days:** 286
 - **Last 365 Days:** 961
 - **First Message:** 2021-11-05
 - **Last Message:** 2026-11-28
@@ -21,7 +21,7 @@
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
 | [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-11-26 | 9 | 28 | 184 | 362 |
 | [clpr](clpr_1559643143559717006.md) | 2026-11-28 | 112 | 170 | 170 | 170 |
-| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-11-19 | 7 | 14 | 59 | 160 |
+| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-11-19 | 7 | 11 | 59 | 160 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 79 | 148 |
 | [labs-governance](labs-governance_1182026443006414898.md) | 2026-11-19 | 2 | 10 | 13 | 110 |
 | [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-11-18 | 3 | 19 | 99 | 99 |
@@ -64,8 +64,8 @@
 | 1 | [JessicaG](https://github.com/jwagantall) | 73 | lfdt-ca, LFDT Staff |
 | 2 | Edward Wertz (Hashgraph) | 64 | Lab Leader |
 | 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 19 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
-| 4 | [DanielSzego](https://github.com/Daniel-Szego) | 14 | Meetup Organizer |
-| 5 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
+| 4 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
+| 5 | [DanielSzego](https://github.com/Daniel-Szego) | 11 | Meetup Organizer |
 
 ### Last 365 Days
 

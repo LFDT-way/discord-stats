@@ -4,7 +4,7 @@
 - **Category:** Growth Projects
 - **Channel ID:** 1286300013365952583
 - **Total Messages:** 61
-- **Last 30 Days:** 1
+- **Last 30 Days:** 0
 - **Last 90 Days:** 27
 - **Last 365 Days:** 34
 - **First Message:** 2024-09-24
@@ -14,9 +14,7 @@
 
 ### Last 30 Days
 
-| Rank | User | Messages | Roles |
-| ---: | :--- | ---: | :--- |
-| 1 | Manthan | 1 | — |
+_No activity in this period._
 
 ### Last 90 Days
 

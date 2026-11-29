@@ -2,32 +2,35 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1440054211453779999
-- **Total Messages in Category:** 51
-- **Last 30 Days:** 0
-- **Last 90 Days:** 3
-- **Last 365 Days:** 17
+- **Total Messages in Category:** 52
+- **Last 30 Days:** 1
+- **Last 90 Days:** 4
+- **Last 365 Days:** 18
 - **First Message:** 2025-05-06
-- **Last Message:** 2026-09-24
+- **Last Message:** 2026-11-29
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [wg-tooling](wg-tooling_1323700037099847782.md) | 2025-11-17 | 0 | 0 | 0 | 32 |
-| [cbomkit-general](cbomkit-general_1440054266571133053.md) | 2026-09-24 | 0 | 3 | 17 | 19 |
+| [cbomkit-general](cbomkit-general_1440054266571133053.md) | 2026-11-29 | 1 | 4 | 18 | 20 |
 
 ## Most Active Users
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | Celso Arruda | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | shubham17 | 2 | — |
-| 2 | Severus Snape | 1 | — |
+| 2 | Celso Arruda | 1 | — |
+| 3 | Severus Snape | 1 | — |
 
 ### Last 365 Days
 
@@ -53,13 +56,14 @@ _No activity in this period._
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 13 |
+| 2026 | 14 |
 | 2025 | 38 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-11 | 1 |
 | 2026-09 | 3 |
 | 2026-06 | 6 |
 | 2026-05 | 3 |
@@ -75,6 +79,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-29 | 1 |
 | 2026-09-24 | 1 |
 | 2026-09-17 | 1 |
 | 2026-09-16 | 1 |

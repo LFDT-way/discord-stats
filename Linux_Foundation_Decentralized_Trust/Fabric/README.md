@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
 - **Total Messages in Category:** 19,698
-- **Last 30 Days:** 15
+- **Last 30 Days:** 14
 - **Last 90 Days:** 52
 - **Last 365 Days:** 283
 - **First Message:** 2021-11-07
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [fabric](fabric_905205541326975046.md) | 2026-11-26 | 7 | 25 | 129 | 10,173 |
-| [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-10-29 | 1 | 15 | 27 | 1,645 |
+| [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-10-29 | 0 | 15 | 27 | 1,645 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 2 | 2 | 11 | 1,302 |
 | [fabric-peer](fabric-peer_945037339170836501.md) | 2026-04-10 | 0 | 0 | 6 | 1,084 |
@@ -40,9 +40,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Abhinag Vangala | 3 | — |
 | 2 | [davidwboswell](https://github.com/davidwboswell) | 2 | lfdt-ca, LFDT Staff |
-| 3 | Amin.Chegeni | 2 | — |
-| 4 | S | 2 | — |
-| 5 | Vishva | 2 | — |
+| 3 | S | 2 | — |
+| 4 | Vishva | 2 | — |
+| 5 | snowski555 | 2 | — |
 
 ### Last 90 Days
 

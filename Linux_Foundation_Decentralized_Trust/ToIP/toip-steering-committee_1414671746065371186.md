@@ -5,7 +5,7 @@
 - **Channel ID:** 1414671746065371186
 - **Total Messages:** 169
 - **Last 30 Days:** 8
-- **Last 90 Days:** 15
+- **Last 90 Days:** 13
 - **Last 365 Days:** 139
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-11-03
@@ -26,8 +26,7 @@
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 6 | Lab Leader |
 | 2 | microbiocarly | 4 | Project Maintainer, ToIP |
 | 3 | John Phillips | 2 | Project Maintainer, ToIP |
-| 4 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
-| 5 | [danielabarbosa](https://github.com/daniela-barbosa) | 1 | LFDT Staff |
+| 4 | [danielabarbosa](https://github.com/daniela-barbosa) | 1 | LFDT Staff |
 
 ### Last 365 Days
 
