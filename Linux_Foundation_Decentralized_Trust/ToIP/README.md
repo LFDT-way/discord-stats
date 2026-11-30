@@ -2,26 +2,26 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1357322461947101405
-- **Total Messages in Category:** 4,471
-- **Last 30 Days:** 163
+- **Total Messages in Category:** 4,473
+- **Last 30 Days:** 165
 - **Last 90 Days:** 720
-- **Last 365 Days:** 2,817
+- **Last 365 Days:** 2,819
 - **First Message:** 2024-04-10
-- **Last Message:** 2026-11-28
+- **Last Message:** 2026-11-30
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [toip-aim-wg](toip-aim-wg_1379651804790264018.md) | 2026-11-28 | 26 | 108 | 618 | 878 |
+| [toip-aim-wg](toip-aim-wg_1379651804790264018.md) | 2026-11-30 | 27 | 108 | 619 | 879 |
 | [identus-maintainers](identus-maintainers_1226983777687965707.md) | 2026-08-28 | 0 | 0 | 86 | 747 |
-| [toip-decen-trust-graph-wg](toip-decen-trust-graph-wg_1414670897037443205.md) | 2026-11-25 | 29 | 95 | 371 | 492 |
+| [toip-decen-trust-graph-wg](toip-decen-trust-graph-wg_1414670897037443205.md) | 2026-11-25 | 29 | 94 | 371 | 492 |
 | [toip-trust-registry-tf](toip-trust-registry-tf_1414671976831910049.md) | 2026-11-24 | 12 | 67 | 274 | 316 |
 | [toip-bite-size-trust-tf](toip-bite-size-trust-tf_1414670208085528607.md) | 2026-11-11 | 6 | 9 | 188 | 313 |
 | [toip-general](toip-general_1357323158935572581.md) | 2026-11-16 | 2 | 40 | 169 | 296 |
 | [toip-ecosystem-governance-wg](toip-ecosystem-governance-wg_1414671336697233499.md) | 2026-11-25 | 23 | 175 | 263 | 276 |
 | [toip-governance-architecture-tf](toip-governance-architecture-tf_1414671405383159808.md) | 2026-11-16 | 5 | 23 | 143 | 189 |
-| [toip-risk-assessment-harms-prevention-tf](toip-risk-assessment-harms-prevention-tf_1445860549685678080.md) | 2026-11-26 | 23 | 65 | 170 | 170 |
+| [toip-risk-assessment-harms-prevention-tf](toip-risk-assessment-harms-prevention-tf_1445860549685678080.md) | 2026-11-30 | 24 | 66 | 171 | 171 |
 | [toip-steering-committee](toip-steering-committee_1414671746065371186.md) | 2026-11-03 | 8 | 13 | 139 | 169 |
 | [toip-keri-suite-wg](toip-keri-suite-wg_1414671689005928579.md) | 2026-11-27 | 2 | 3 | 29 | 99 |
 | [toip-dtgwg-zkp-tf](toip-dtgwg-zkp-tf_1521314643124162570.md) | 2026-11-24 | 5 | 22 | 84 | 84 |
@@ -44,7 +44,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 66 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 67 | Lab Leader |
 | 2 | [firegod](https://github.com/wenjing) | 18 | Project Maintainer, ToIP |
 | 3 | microbiocarly | 17 | Project Maintainer, ToIP |
 | 4 | [drummondreed](https://github.com/talltree) | 12 | Project Maintainer, ToIP |
@@ -64,7 +64,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 754 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 755 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 365 | Project Maintainer, ToIP |
 | 3 | microbiocarly | 353 | Project Maintainer, ToIP |
 | 4 | [firegod](https://github.com/wenjing) | 274 | Project Maintainer, ToIP |
@@ -74,7 +74,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 779 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 780 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 535 | Project Maintainer, ToIP |
 | 3 | microbiocarly | 508 | Project Maintainer, ToIP |
 | 4 | [firegod](https://github.com/wenjing) | 391 | Project Maintainer, ToIP |
@@ -84,7 +84,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 2,643 |
+| 2026 | 2,645 |
 | 2025 | 1,575 |
 | 2024 | 253 |
 
@@ -92,7 +92,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 161 |
+| 2026-11 | 163 |
 | 2026-10 | 353 |
 | 2026-09 | 204 |
 | 2026-08 | 186 |
@@ -128,6 +128,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 2 |
 | 2026-11-28 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-26 | 1 |

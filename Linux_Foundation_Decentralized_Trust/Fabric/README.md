@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
-- **Total Messages in Category:** 19,698
-- **Last 30 Days:** 14
-- **Last 90 Days:** 52
-- **Last 365 Days:** 283
+- **Total Messages in Category:** 19,699
+- **Last 30 Days:** 15
+- **Last 90 Days:** 53
+- **Last 365 Days:** 284
 - **First Message:** 2021-11-07
-- **Last Message:** 2026-11-26
+- **Last Message:** 2026-11-30
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-11-26 | 7 | 25 | 129 | 10,173 |
+| [fabric](fabric_905205541326975046.md) | 2026-11-30 | 8 | 26 | 130 | 10,174 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-10-29 | 0 | 15 | 27 | 1,645 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 2 | 2 | 11 | 1,302 |
@@ -78,7 +78,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 246 |
+| 2026 | 247 |
 | 2025 | 1,509 |
 | 2024 | 3,365 |
 | 2023 | 7,203 |
@@ -89,7 +89,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 14 |
+| 2026-11 | 15 |
 | 2026-10 | 26 |
 | 2026-09 | 12 |
 | 2026-08 | 6 |
@@ -153,6 +153,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 1 |
 | 2026-11-26 | 2 |
 | 2026-11-25 | 1 |
 | 2026-11-22 | 1 |

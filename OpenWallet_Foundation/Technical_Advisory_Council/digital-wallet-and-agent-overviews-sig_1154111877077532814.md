@@ -3,26 +3,32 @@
 - **Guild:** OpenWallet Foundation
 - **Category:** Technical Advisory Council
 - **Channel ID:** 1154111877077532814
-- **Total Messages:** 138
-- **Last 30 Days:** 0
-- **Last 90 Days:** 0
-- **Last 365 Days:** 0
+- **Total Messages:** 139
+- **Last 30 Days:** 1
+- **Last 90 Days:** 1
+- **Last 365 Days:** 1
 - **First Message:** 2023-09-21
-- **Last Message:** 2025-11-17
+- **Last Message:** 2026-11-30
 
 ## Most Active Users
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | trinityinvestor | 1 | — |
 
 ### Last 90 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | trinityinvestor | 1 | — |
 
 ### Last 365 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | trinityinvestor | 1 | — |
 
 ### All Time
 
@@ -38,6 +44,7 @@ _No activity in this period._
 
 | Year | Messages |
 | --- | --- |
+| 2026 | 1 |
 | 2025 | 30 |
 | 2024 | 99 |
 | 2023 | 9 |
@@ -46,6 +53,7 @@ _No activity in this period._
 
 | Month | Messages |
 | --- | --- |
+| 2026-11 | 1 |
 | 2025-11 | 10 |
 | 2025-05 | 2 |
 | 2025-04 | 2 |
@@ -71,6 +79,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 1 |
 | 2025-11-17 | 1 |
 | 2025-11-10 | 4 |
 | 2025-11-07 | 1 |

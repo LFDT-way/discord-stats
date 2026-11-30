@@ -2,12 +2,12 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1111041471768961044
-- **Total Messages in Category:** 1,837
-- **Last 30 Days:** 1
-- **Last 90 Days:** 13
-- **Last 365 Days:** 85
+- **Total Messages in Category:** 1,838
+- **Last 30 Days:** 2
+- **Last 90 Days:** 14
+- **Last 365 Days:** 86
 - **First Message:** 2022-09-28
-- **Last Message:** 2026-11-16
+- **Last Message:** 2026-11-30
 
 ## Channels in Category
 
@@ -17,7 +17,7 @@
 | [safe-wallet-sig](safe-wallet-sig_1154410858991067247.md) | 2025-05-12 | 0 | 0 | 0 | 393 |
 | [tac](tac_1080192375621685288.md) | 2026-11-16 | 1 | 13 | 26 | 204 |
 | [wallet-interoperability-sig](wallet-interoperability-sig_1291067233967149150.md) | 2026-06-01 | 0 | 0 | 26 | 204 |
-| [digital-wallet-and-agent-overviews-sig](digital-wallet-and-agent-overviews-sig_1154111877077532814.md) | 2025-11-17 | 0 | 0 | 0 | 138 |
+| [digital-wallet-and-agent-overviews-sig](digital-wallet-and-agent-overviews-sig_1154111877077532814.md) | 2026-11-30 | 1 | 1 | 1 | 139 |
 
 ## Most Active Users
 
@@ -26,6 +26,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | amanda | 1 | — |
+| 2 | trinityinvestor | 1 | — |
 
 ### Last 90 Days
 
@@ -61,7 +62,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 81 |
+| 2026 | 82 |
 | 2025 | 254 |
 | 2024 | 551 |
 | 2023 | 399 |
@@ -71,7 +72,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 1 |
+| 2026-11 | 2 |
 | 2026-09 | 12 |
 | 2026-08 | 1 |
 | 2026-07 | 4 |
@@ -126,6 +127,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 1 |
 | 2026-11-16 | 1 |
 | 2026-09-24 | 1 |
 | 2026-09-17 | 5 |

@@ -5,7 +5,7 @@
 - **Channel ID:** 1414670897037443205
 - **Total Messages:** 492
 - **Last 30 Days:** 29
-- **Last 90 Days:** 95
+- **Last 90 Days:** 94
 - **Last 365 Days:** 371
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-11-25
@@ -26,7 +26,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 29 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 28 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 25 | Project Maintainer, ToIP |
 | 3 | Nicky H | 10 | Project Maintainer, ToIP |
 | 4 | lyn brooks | 5 | Project Maintainer, ToIP |

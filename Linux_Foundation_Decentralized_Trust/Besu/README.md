@@ -4,7 +4,7 @@
 - **Category ID:** 905205381872095283
 - **Total Messages in Category:** 47,972
 - **Last 30 Days:** 188
-- **Last 90 Days:** 488
+- **Last 90 Days:** 482
 - **Last 365 Days:** 1,856
 - **First Message:** 2021-11-09
 - **Last Message:** 2026-11-28
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-11-20 | 56 | 183 | 744 | 33,904 |
+| [besu](besu_938504958909747250.md) | 2026-11-20 | 56 | 179 | 744 | 33,904 |
 | [besu-contributors](besu-contributors_905205502940696607.md) | 2026-11-28 | 67 | 158 | 538 | 6,771 |
 | [besu-reviews](besu-reviews_938505506123812865.md) | 2026-11-27 | 50 | 72 | 271 | 2,429 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-10-26 | 0 | 14 | 140 | 1,814 |
@@ -24,7 +24,7 @@
 | [besu-verkle](besu-verkle_1207729310534737920.md) | 2026-11-12 | 1 | 1 | 1 | 108 |
 | [besu-modularity](besu-modularity_1134521811388870676.md) | 2026-01-26 | 0 | 0 | 2 | 71 |
 | [besu-portal](besu-portal_1326322164118458452.md) | 2025-12-15 | 0 | 0 | 1 | 64 |
-| [besu-docs](besu-docs_1354548845438177432.md) | 2026-11-11 | 1 | 5 | 15 | 55 |
+| [besu-docs](besu-docs_1354548845438177432.md) | 2026-11-11 | 1 | 3 | 15 | 55 |
 | [besu-for-finance-wg](besu-for-finance-wg_1214946534962241618.md) | 2026-10-26 | 0 | 6 | 6 | 48 |
 | [besu-fusaka](besu-fusaka_1217892754949017701.md) | 2026-11-12 | 1 | 1 | 1 | 47 |
 | [besu-github](besu-github_943169992436887632.md) | 2026-10-28 | 0 | 2 | 3 | 25 |

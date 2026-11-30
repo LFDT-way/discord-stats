@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 813
 - **Last 30 Days:** 0
 - **Last 90 Days:** 13
-- **Last 365 Days:** 131
+- **Last 365 Days:** 115
 - **First Message:** 2024-06-18
 - **Last Message:** 2026-10-20
 
@@ -14,10 +14,10 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [sdk-ts](sdk-ts_1252629747389829152.md) | 2026-06-16 | 0 | 0 | 19 | 219 |
-| [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 12 | 213 |
+| [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 11 | 213 |
 | [general](general_1252630735269925057.md) | 2026-10-01 | 0 | 3 | 66 | 193 |
 | [sdk-swift](sdk-swift_1252629844718649468.md) | 2025-07-18 | 0 | 0 | 0 | 65 |
-| [identus-faq](identus-faq_1252622748073853083.md) | 2025-11-29 | 0 | 0 | 15 | 46 |
+| [identus-faq](identus-faq_1252622748073853083.md) | 2025-11-29 | 0 | 0 | 0 | 46 |
 | [identus-announcements](identus-announcements_1230596020790886490.md) | 2026-10-20 | 0 | 7 | 13 | 30 |
 | [mediator](mediator_1252629675943919679.md) | 2026-07-07 | 0 | 0 | 3 | 22 |
 | [meeting-minutes](meeting-minutes_1252982706212438016.md) | 2025-06-18 | 0 | 0 | 0 | 12 |
@@ -45,10 +45,10 @@ _No activity in this period._
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [FabioPinheiro](https://github.com/FabioPinheiro) | 23 | Identus Maintainer, Project Maintainer |
-| 2 | Vaclav.Janecek | 22 | — |
-| 3 | Prince Yarjack | 14 | — |
-| 4 | Zion'sEarthlyPrince | 11 | — |
-| 5 | pat_pat | 9 | Identus Maintainer, Project Maintainer |
+| 2 | Prince Yarjack | 14 | — |
+| 3 | Zion'sEarthlyPrince | 11 | — |
+| 4 | pat_pat | 9 | Identus Maintainer, Project Maintainer |
+| 5 | Abhigyan | 9 | — |
 
 ### All Time
 

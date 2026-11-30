@@ -5,11 +5,11 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Guild ID:** 1202723482224295936
 - **Active Users (365d):** 99
-- **Messages (365d):** 1,156
+- **Messages (365d):** 1,155
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 407 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 406 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 288 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 86 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 51 | LF Staff |

@@ -4,8 +4,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
-- **Active Users (365d):** 118
-- **Messages (365d):** 1,877
+- **Active Users (365d):** 119
+- **Messages (365d):** 1,878
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -120,10 +120,11 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 109 | Daev Mithran | 1 | — |
 | 110 | SRellihan.Phinxlab | 1 | — |
 | 111 | Arsalan Shahzad | 1 | — |
-| 112 | sherri58 | 1 | — |
-| 113 | Michael | 1 | — |
-| 114 | latika_04_17594 | 1 | — |
-| 115 | michkauf | 1 | — |
-| 116 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
-| 117 | Aaron | 1 | — |
-| 118 | ζατch bell | 1 | — |
+| 112 | trinityinvestor | 1 | — |
+| 113 | sherri58 | 1 | — |
+| 114 | Michael | 1 | — |
+| 115 | latika_04_17594 | 1 | — |
+| 116 | michkauf | 1 | — |
+| 117 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
+| 118 | Aaron | 1 | — |
+| 119 | ζατch bell | 1 | — |

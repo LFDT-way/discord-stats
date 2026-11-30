@@ -3,8 +3,8 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,193
-- **Last 30 Days:** 30
-- **Last 90 Days:** 173
+- **Last 30 Days:** 29
+- **Last 90 Days:** 164
 - **Last 365 Days:** 1,482
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-11-24
@@ -14,11 +14,11 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-11-17 | 6 | 17 | 310 | 537 |
-| [hiero-general](hiero-general_1289954446712770600.md) | 2026-11-16 | 4 | 20 | 251 | 303 |
-| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-11-10 | 7 | 50 | 158 | 217 |
+| [hiero-general](hiero-general_1289954446712770600.md) | 2026-11-16 | 3 | 19 | 251 | 303 |
+| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-11-10 | 7 | 49 | 158 | 217 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
-| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-11-24 | 4 | 19 | 108 | 171 |
-| [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 6 | 6 | 131 |
+| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-11-24 | 4 | 18 | 108 | 171 |
+| [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
 | [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 2 | 40 | 108 |
 | [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 8 | 77 | 77 |
 | [hiero-did-sdk-js](hiero-did-sdk-js_1403132892007366806.md) | 2026-05-06 | 0 | 0 | 15 | 75 |
@@ -49,19 +49,19 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [JessicaG](https://github.com/jwagantall) | 8 | lfdt-ca, LFDT Staff |
 | 2 | [hendrik.ebbers](https://github.com/hendrikebbers) | 4 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
-| 3 | [Daniel Marvin](https://github.com/danielmarv) | 3 | Project Maintainer, Hiero maintainer |
-| 4 | Derik Muñoz | 3 | — |
-| 5 | mayanksinha17 | 3 | — |
+| 3 | Derik Muñoz | 3 | — |
+| 4 | mayanksinha17 | 3 | — |
+| 5 | [Daniel Marvin](https://github.com/danielmarv) | 2 | Project Maintainer, Hiero maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 54 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 50 | lfdt-ca, LFDT Staff |
 | 2 | [Daniel Marvin](https://github.com/danielmarv) | 28 | Project Maintainer, Hiero maintainer |
 | 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 13 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
-| 5 | [Roger](https://github.com/rbarker-dev) | 11 | Project Maintainer, Hiero maintainer |
+| 5 | [Roger](https://github.com/rbarker-dev) | 10 | Project Maintainer, Hiero maintainer |
 
 ### Last 365 Days
 
