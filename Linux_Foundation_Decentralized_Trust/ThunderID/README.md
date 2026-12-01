@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1562155837202501673
-- **Total Messages in Category:** 89
-- **Last 30 Days:** 87
-- **Last 90 Days:** 89
-- **Last 365 Days:** 89
+- **Total Messages in Category:** 97
+- **Last 30 Days:** 95
+- **Last 90 Days:** 97
+- **Last 365 Days:** 97
 - **First Message:** 2026-10-21
-- **Last Message:** 2026-11-30
+- **Last Message:** 2026-12-01
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-11-30 | 87 | 88 | 88 | 88 |
+| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-01 | 95 | 96 | 96 | 96 |
 | [thunderid-help](thunderid-help_1562156064588304485.md) | 2026-10-21 | 0 | 1 | 1 | 1 |
 
 ## Most Active Users
@@ -22,52 +22,53 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 10 | — |
-| 2 | PasinduYeshan | 9 | — |
-| 3 | Udesh Athukorala | 8 | — |
-| 4 | sajitha_tj | 7 | — |
+| 1 | Brion | 11 | — |
+| 2 | Udesh Athukorala | 9 | — |
+| 3 | PasinduYeshan | 9 | — |
+| 4 | sajitha_tj | 8 | — |
 | 5 | Thamindu Dilshan | 6 | Project Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 10 | — |
-| 2 | PasinduYeshan | 9 | — |
-| 3 | Udesh Athukorala | 8 | — |
-| 4 | sajitha_tj | 7 | — |
+| 1 | Brion | 11 | — |
+| 2 | Udesh Athukorala | 9 | — |
+| 3 | PasinduYeshan | 9 | — |
+| 4 | sajitha_tj | 8 | — |
 | 5 | Thamindu Dilshan | 6 | Project Maintainer |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 10 | — |
-| 2 | PasinduYeshan | 9 | — |
-| 3 | Udesh Athukorala | 8 | — |
-| 4 | sajitha_tj | 7 | — |
+| 1 | Brion | 11 | — |
+| 2 | Udesh Athukorala | 9 | — |
+| 3 | PasinduYeshan | 9 | — |
+| 4 | sajitha_tj | 8 | — |
 | 5 | Thamindu Dilshan | 6 | Project Maintainer |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 10 | — |
-| 2 | PasinduYeshan | 9 | — |
-| 3 | Udesh Athukorala | 8 | — |
-| 4 | sajitha_tj | 7 | — |
+| 1 | Brion | 11 | — |
+| 2 | Udesh Athukorala | 9 | — |
+| 3 | PasinduYeshan | 9 | — |
+| 4 | sajitha_tj | 8 | — |
 | 5 | Thamindu Dilshan | 6 | Project Maintainer |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 89 |
+| 2026 | 97 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 8 |
 | 2026-11 | 87 |
 | 2026-10 | 2 |
 
@@ -75,6 +76,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-01 | 8 |
 | 2026-11-30 | 8 |
 | 2026-11-27 | 10 |
 | 2026-11-26 | 9 |

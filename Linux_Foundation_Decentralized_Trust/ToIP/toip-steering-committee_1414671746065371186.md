@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414671746065371186
-- **Total Messages:** 169
-- **Last 30 Days:** 8
-- **Last 90 Days:** 13
-- **Last 365 Days:** 139
+- **Total Messages:** 170
+- **Last 30 Days:** 9
+- **Last 90 Days:** 14
+- **Last 365 Days:** 140
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-11-03
+- **Last Message:** 2026-11-30
 
 ## Most Active Users
 
@@ -18,6 +18,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | microbiocarly | 4 | Project Maintainer, ToIP |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
+| 3 | [firegod](https://github.com/wenjing) | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 
@@ -26,7 +27,8 @@
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 6 | Lab Leader |
 | 2 | microbiocarly | 4 | Project Maintainer, ToIP |
 | 3 | John Phillips | 2 | Project Maintainer, ToIP |
-| 4 | [danielabarbosa](https://github.com/daniela-barbosa) | 1 | LFDT Staff |
+| 4 | [firegod](https://github.com/wenjing) | 1 | Project Maintainer, ToIP |
+| 5 | [danielabarbosa](https://github.com/daniela-barbosa) | 1 | LFDT Staff |
 
 ### Last 365 Days
 
@@ -34,7 +36,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | microbiocarly | 40 | Project Maintainer, ToIP |
 | 2 | [drummondreed](https://github.com/talltree) | 21 | Project Maintainer, ToIP |
-| 3 | [firegod](https://github.com/wenjing) | 14 | Project Maintainer, ToIP |
+| 3 | [firegod](https://github.com/wenjing) | 15 | Project Maintainer, ToIP |
 | 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 10 | Lab Leader |
 | 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 10 | Project Maintainer, ToIP |
 
@@ -44,7 +46,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | microbiocarly | 47 | Project Maintainer, ToIP |
 | 2 | [drummondreed](https://github.com/talltree) | 27 | Project Maintainer, ToIP |
-| 3 | [firegod](https://github.com/wenjing) | 20 | Project Maintainer, ToIP |
+| 3 | [firegod](https://github.com/wenjing) | 21 | Project Maintainer, ToIP |
 | 4 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
 | 5 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 10 | Lab Leader |
 
@@ -52,14 +54,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 128 |
+| 2026 | 129 |
 | 2025 | 41 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 8 |
+| 2026-11 | 9 |
 | 2026-10 | 2 |
 | 2026-09 | 3 |
 | 2026-08 | 11 |
@@ -78,6 +80,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 1 |
 | 2026-11-03 | 8 |
 | 2026-10-22 | 2 |
 | 2026-09-17 | 3 |

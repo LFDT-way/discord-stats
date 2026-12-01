@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1426221261826293800
-- **Total Messages in Category:** 36
-- **Last 30 Days:** 4
-- **Last 90 Days:** 21
-- **Last 365 Days:** 34
+- **Total Messages in Category:** 37
+- **Last 30 Days:** 5
+- **Last 90 Days:** 22
+- **Last 365 Days:** 35
 - **First Message:** 2025-11-05
-- **Last Message:** 2026-11-24
+- **Last Message:** 2026-11-30
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [minokawa](minokawa_1426221491833409536.md) | 2026-11-24 | 4 | 21 | 34 | 36 |
+| [minokawa](minokawa_1426221491833409536.md) | 2026-11-30 | 5 | 22 | 35 | 37 |
 
 ## Most Active Users
 
@@ -21,13 +21,13 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Parisa Ataei](https://github.com/pataei) | 4 | Project Maintainer, Minokawa Maintainer |
+| 1 | [Parisa Ataei](https://github.com/pataei) | 5 | Project Maintainer, Minokawa Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Parisa Ataei](https://github.com/pataei) | 12 | Project Maintainer, Minokawa Maintainer |
+| 1 | [Parisa Ataei](https://github.com/pataei) | 13 | Project Maintainer, Minokawa Maintainer |
 | 2 | [newton_meter (Kevin Millikin)](https://github.com/kmillikin) | 4 | TAC member, Project Maintainer, Minokawa Maintainer |
 | 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
 | 4 | Rodrigo Quelhas | 1 | — |
@@ -36,7 +36,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Parisa Ataei](https://github.com/pataei) | 13 | Project Maintainer, Minokawa Maintainer |
+| 1 | [Parisa Ataei](https://github.com/pataei) | 14 | Project Maintainer, Minokawa Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 6 | lfdt-ca, LFDT Staff |
 | 3 | [newton_meter (Kevin Millikin)](https://github.com/kmillikin) | 4 | TAC member, Project Maintainer, Minokawa Maintainer |
 | 4 | [Arun S M](https://github.com/arsulegai) | 2 | TAC member, Chapter Leader |
@@ -46,7 +46,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Parisa Ataei](https://github.com/pataei) | 13 | Project Maintainer, Minokawa Maintainer |
+| 1 | [Parisa Ataei](https://github.com/pataei) | 14 | Project Maintainer, Minokawa Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 7 | lfdt-ca, LFDT Staff |
 | 3 | [newton_meter (Kevin Millikin)](https://github.com/kmillikin) | 4 | TAC member, Project Maintainer, Minokawa Maintainer |
 | 4 | [SonicSwordcane](https://github.com/SupernaviX) | 3 | Project Maintainer, Firefly Maintainer |
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 33 |
+| 2026 | 34 |
 | 2025 | 3 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 4 |
+| 2026-11 | 5 |
 | 2026-10 | 1 |
 | 2026-09 | 16 |
 | 2026-08 | 4 |
@@ -77,6 +77,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-09 | 1 |

@@ -2,18 +2,18 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1202723483289780234
-- **Total Messages in Category:** 522
-- **Last 30 Days:** 7
-- **Last 90 Days:** 46
-- **Last 365 Days:** 140
+- **Total Messages in Category:** 525
+- **Last 30 Days:** 10
+- **Last 90 Days:** 49
+- **Last 365 Days:** 143
 - **First Message:** 2024-02-01
-- **Last Message:** 2026-11-16
+- **Last Message:** 2026-11-30
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [general](general_1202723483289780236.md) | 2026-11-16 | 7 | 46 | 138 | 484 |
+| [general](general_1202723483289780236.md) | 2026-11-30 | 10 | 49 | 141 | 487 |
 | [linkedin](linkedin_1205645746192261220.md) | 2026-05-24 | 0 | 0 | 2 | 33 |
 | [links](links_1205170239436754974.md) | 2024-02-13 | 0 | 0 | 0 | 4 |
 | [events](events_1214569223012089878.md) | 2025-03-11 | 0 | 0 | 0 | 1 |
@@ -25,9 +25,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Manuel Echepares | 3 | — |
-| 2 | MK | 2 | — |
-| 3 | Ben | 1 | — |
-| 4 | Owen W | 1 | — |
+| 2 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
+| 3 | MK | 2 | — |
+| 4 | Ben | 1 | — |
+| 5 | graingert | 1 | — |
 
 ### Last 90 Days
 
@@ -63,7 +64,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 132 |
+| 2026 | 135 |
 | 2025 | 144 |
 | 2024 | 246 |
 
@@ -71,7 +72,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 7 |
+| 2026-11 | 10 |
 | 2026-10 | 15 |
 | 2026-09 | 24 |
 | 2026-08 | 7 |
@@ -109,6 +110,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 3 |
 | 2026-11-16 | 3 |
 | 2026-11-12 | 1 |
 | 2026-11-05 | 1 |

@@ -5,15 +5,15 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 119
-- **Messages (365d):** 1,878
+- **Messages (365d):** 1,881
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 376 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 128 | Linux Foundation Staff |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 128 | Linux Foundation Staff |
-| 4 | Cyril | 116 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 115 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 4 | [davidz25](https://github.com/davidz25) | 117 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 5 | Cyril | 116 | — |
 | 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 100 | Lab Maintainer |
 | 7 | [Timo Glastra](https://github.com/TimoGlastra) | 80 | credo maintainers, Project Maintainer |
 | 8 | birte_lr | 61 | — |
@@ -24,7 +24,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 13 | Timbl | 30 | — |
 | 14 | davidejalexander | 29 | SIG member |
 | 15 | Thomas Tran | 28 | Lab Maintainer |
-| 16 | [VishnuSanal](https://github.com/VishnuSanal) | 26 | multipaz maintainer, Project Maintainer |
+| 16 | [VishnuSanal](https://github.com/VishnuSanal) | 27 | multipaz maintainer, Project Maintainer |
 | 17 | [swcurran](https://github.com/swcurran) | 25 | Lab Maintainer, TAC members, Project Maintainer |
 | 18 | ai Igor | 24 | — |
 | 19 | [esune](https://github.com/esune) | 22 | Project Maintainer |

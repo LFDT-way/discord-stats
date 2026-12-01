@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515538766254102
-- **Total Messages in Category:** 2,391
-- **Last 30 Days:** 25
-- **Last 90 Days:** 45
-- **Last 365 Days:** 248
+- **Total Messages in Category:** 2,393
+- **Last 30 Days:** 27
+- **Last 90 Days:** 47
+- **Last 365 Days:** 250
 - **First Message:** 2021-11-11
-- **Last Message:** 2026-11-28
+- **Last Message:** 2026-11-30
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-11-28 | 25 | 41 | 185 | 1,828 |
+| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-11-30 | 27 | 43 | 187 | 1,830 |
 | [cacti-users](cacti-users_908379366650703943.md) | 2026-10-02 | 0 | 2 | 50 | 510 |
 | [cacti-resources](cacti-resources_908349711537299497.md) | 2026-04-03 | 0 | 0 | 1 | 26 |
 | [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-10-01 | 0 | 2 | 8 | 17 |
@@ -28,7 +28,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | AgrimTawani \| Cryptobazaar | 10 | — |
 | 2 | [rafaelapb](https://github.com/RafaelAPB) | 8 | Project Maintainer, Cacti Maintainer |
-| 3 | yash | 6 | — |
+| 3 | yash | 8 | — |
 | 4 | divyesh_exe | 1 | — |
 
 ### Last 90 Days
@@ -37,7 +37,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | AgrimTawani \| Cryptobazaar | 18 | — |
 | 2 | [rafaelapb](https://github.com/RafaelAPB) | 15 | Project Maintainer, Cacti Maintainer |
-| 3 | yash | 6 | — |
+| 3 | yash | 8 | — |
 | 4 | Humayun | 2 | — |
 | 5 | Sarbojit Rana | 2 | — |
 
@@ -65,7 +65,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 245 |
+| 2026 | 247 |
 | 2025 | 463 |
 | 2024 | 480 |
 | 2023 | 429 |
@@ -76,7 +76,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 25 |
+| 2026-11 | 27 |
 | 2026-10 | 13 |
 | 2026-09 | 7 |
 | 2026-08 | 1 |
@@ -140,6 +140,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 2 |
 | 2026-11-28 | 1 |
 | 2026-11-27 | 4 |
 | 2026-11-26 | 1 |

@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414671863057223820
-- **Total Messages:** 67
-- **Last 30 Days:** 2
-- **Last 90 Days:** 19
-- **Last 365 Days:** 63
+- **Total Messages:** 68
+- **Last 30 Days:** 3
+- **Last 90 Days:** 15
+- **Last 365 Days:** 64
 - **First Message:** 2025-10-05
-- **Last Message:** 2026-11-04
+- **Last Message:** 2026-11-30
 
 ## Most Active Users
 
@@ -16,15 +16,15 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
-| 2 | [firegod](https://github.com/wenjing) | 1 | Project Maintainer, ToIP |
+| 1 | [firegod](https://github.com/wenjing) | 2 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [firegod](https://github.com/wenjing) | 10 | Project Maintainer, ToIP |
-| 2 | [drummondreed](https://github.com/talltree) | 8 | Project Maintainer, ToIP |
+| 1 | [firegod](https://github.com/wenjing) | 8 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
 
 ### Last 365 Days
@@ -32,7 +32,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 29 | Project Maintainer, ToIP |
-| 2 | [firegod](https://github.com/wenjing) | 20 | Project Maintainer, ToIP |
+| 2 | [firegod](https://github.com/wenjing) | 21 | Project Maintainer, ToIP |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 7 | Lab Leader |
 | 4 | microbiocarly | 4 | Project Maintainer, ToIP |
 | 5 | Tweeddalex | 2 | Project Maintainer, ToIP |
@@ -42,7 +42,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 32 | Project Maintainer, ToIP |
-| 2 | [firegod](https://github.com/wenjing) | 20 | Project Maintainer, ToIP |
+| 2 | [firegod](https://github.com/wenjing) | 21 | Project Maintainer, ToIP |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 7 | Lab Leader |
 | 4 | microbiocarly | 4 | Project Maintainer, ToIP |
 | 5 | Jo Spencer | 2 | Project Maintainer, ToIP |
@@ -51,14 +51,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 61 |
+| 2026 | 62 |
 | 2025 | 6 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-11 | 2 |
+| 2026-11 | 3 |
 | 2026-10 | 10 |
 | 2026-09 | 7 |
 | 2026-08 | 11 |
@@ -76,6 +76,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-11-30 | 1 |
 | 2026-11-04 | 2 |
 | 2026-10-22 | 4 |
 | 2026-10-21 | 1 |

@@ -2,12 +2,12 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1179453189368586260
-- **Total Messages in Category:** 3,972
-- **Last 30 Days:** 33
+- **Total Messages in Category:** 3,975
+- **Last 30 Days:** 36
 - **Last 90 Days:** 304
-- **Last 365 Days:** 1,291
+- **Last 365 Days:** 1,294
 - **First Message:** 2023-11-08
-- **Last Message:** 2026-11-23
+- **Last Message:** 2026-12-01
 
 ## Channels in Category
 
@@ -15,8 +15,8 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [credo](credo_1179453305856991263.md) | 2026-10-25 | 0 | 20 | 133 | 1,106 |
 | [bifold](bifold_1209891839071756419.md) | 2026-11-23 | 4 | 14 | 135 | 919 |
-| [multipaz](multipaz_1179828955717574707.md) | 2026-11-20 | 4 | 55 | 249 | 681 |
-| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 25 | 188 | 649 | 671 |
+| [multipaz](multipaz_1179828955717574707.md) | 2026-12-01 | 7 | 58 | 252 | 684 |
+| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 25 | 185 | 649 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
 | [askar](askar_1286299889961009293.md) | 2026-03-16 | 0 | 0 | 1 | 105 |
 | [owl](owl_1214965981470924911.md) | 2026-05-07 | 0 | 0 | 9 | 85 |
@@ -33,18 +33,18 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 13 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | Jonas Hoffmann (FU Berlin) | 5 | — |
-| 3 | Jason | 4 | bifold maintainers, Project Maintainer |
-| 4 | [Daniel Marvin](https://github.com/danielmarv) | 3 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 2 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 4 | Jason | 4 | bifold maintainers, Project Maintainer |
+| 5 | [Daniel Marvin](https://github.com/danielmarv) | 3 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 65 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 64 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | birte_lr | 61 | — |
-| 3 | [davidz25](https://github.com/davidz25) | 33 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 4 | Cyril | 24 | — |
+| 3 | [davidz25](https://github.com/davidz25) | 35 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 4 | Cyril | 22 | — |
 | 5 | [esune](https://github.com/esune) | 16 | Project Maintainer |
 
 ### Last 365 Days
@@ -52,8 +52,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 339 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | Cyril | 116 | — |
-| 3 | [davidz25](https://github.com/davidz25) | 115 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | [davidz25](https://github.com/davidz25) | 117 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | Cyril | 116 | — |
 | 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 62 | Linux Foundation Staff |
 | 5 | birte_lr | 61 | — |
 
@@ -62,7 +62,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 403 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | [davidz25](https://github.com/davidz25) | 320 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | [davidz25](https://github.com/davidz25) | 322 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 206 | Linux Foundation Staff |
 | 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 176 | Linux Foundation Staff |
 | 5 | [Timo Glastra](https://github.com/TimoGlastra) | 176 | credo maintainers, Project Maintainer |
@@ -71,7 +71,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,177 |
+| 2026 | 1,180 |
 | 2025 | 1,412 |
 | 2024 | 1,309 |
 | 2023 | 74 |
@@ -80,6 +80,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 3 |
 | 2026-11 | 33 |
 | 2026-10 | 142 |
 | 2026-09 | 129 |
@@ -122,6 +123,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-01 | 3 |
 | 2026-11-23 | 1 |
 | 2026-11-20 | 2 |
 | 2026-11-18 | 2 |
