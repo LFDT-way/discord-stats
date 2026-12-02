@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 653
 - **Last 30 Days:** 2
 - **Last 90 Days:** 6
-- **Last 365 Days:** 204
+- **Last 365 Days:** 202
 - **First Message:** 2024-06-27
 - **Last Message:** 2026-11-26
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [lockness-contribute](lockness-contribute_1285268686147424388.md) | 2026-11-26 | 2 | 4 | 164 | 381 |
+| [lockness-contribute](lockness-contribute_1285268686147424388.md) | 2026-11-26 | 2 | 4 | 162 | 381 |
 | [lockness-maintainers](lockness-maintainers_1255573353683746856.md) | 2026-10-14 | 0 | 2 | 34 | 201 |
 | [lockness](lockness_1294284489635139585.md) | 2026-07-01 | 0 | 0 | 2 | 62 |
 | [lockness-announce](lockness-announce_1285268049913712641.md) | 2026-04-20 | 0 | 0 | 4 | 9 |
@@ -44,7 +44,7 @@
 | 2 | [Ry Jones](https://github.com/ryjones) | 25 | lfdt-ca, LFDT Staff |
 | 3 | TheRogueVigilante | 13 | — |
 | 4 | shridhar panigrahi | 10 | — |
-| 5 | Alfonz | 9 | — |
+| 5 | Prowler | 8 | — |
 
 ### All Time
 

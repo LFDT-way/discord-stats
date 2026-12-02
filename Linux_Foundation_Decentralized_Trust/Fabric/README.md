@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
-- **Total Messages in Category:** 19,700
-- **Last 30 Days:** 16
-- **Last 90 Days:** 54
-- **Last 365 Days:** 284
+- **Total Messages in Category:** 19,701
+- **Last 30 Days:** 17
+- **Last 90 Days:** 55
+- **Last 365 Days:** 285
 - **First Message:** 2021-11-07
-- **Last Message:** 2026-11-30
+- **Last Message:** 2026-12-01
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-11-30 | 9 | 27 | 130 | 10,175 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-01 | 10 | 28 | 131 | 10,176 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-10-29 | 0 | 15 | 27 | 1,645 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 2 | 2 | 11 | 1,302 |
@@ -38,8 +38,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [davidwboswell](https://github.com/davidwboswell) | 3 | lfdt-ca, LFDT Staff |
-| 2 | Abhinag Vangala | 3 | — |
+| 1 | Abhinag Vangala | 4 | — |
+| 2 | [davidwboswell](https://github.com/davidwboswell) | 3 | lfdt-ca, LFDT Staff |
 | 3 | S | 2 | — |
 | 4 | Vishva | 2 | — |
 | 5 | snowski555 | 2 | — |
@@ -50,8 +50,8 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Amin.Chegeni | 9 | — |
 | 2 | [jtonline](https://github.com/jt-nti) | 7 | Project Maintainer, Fabric Maintainer |
-| 3 | [davidwboswell](https://github.com/davidwboswell) | 5 | lfdt-ca, LFDT Staff |
-| 4 | Abhinag Vangala | 5 | — |
+| 3 | Abhinag Vangala | 6 | — |
+| 4 | [davidwboswell](https://github.com/davidwboswell) | 5 | lfdt-ca, LFDT Staff |
 | 5 | Frank_The_Fish | 3 | Lab Leader |
 
 ### Last 365 Days
@@ -78,7 +78,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 248 |
+| 2026 | 249 |
 | 2025 | 1,509 |
 | 2024 | 3,365 |
 | 2023 | 7,203 |
@@ -89,6 +89,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 16 |
 | 2026-10 | 26 |
 | 2026-09 | 12 |
@@ -153,6 +154,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-01 | 1 |
 | 2026-11-30 | 2 |
 | 2026-11-26 | 2 |
 | 2026-11-25 | 1 |

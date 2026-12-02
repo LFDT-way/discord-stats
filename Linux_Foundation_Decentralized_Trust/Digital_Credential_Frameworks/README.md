@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1572642822530793643
-- **Total Messages in Category:** 22
-- **Last 30 Days:** 22
-- **Last 90 Days:** 22
-- **Last 365 Days:** 22
+- **Total Messages in Category:** 23
+- **Last 30 Days:** 23
+- **Last 90 Days:** 23
+- **Last 365 Days:** 23
 - **First Message:** 2026-11-18
-- **Last Message:** 2026-11-30
+- **Last Message:** 2026-12-01
 
 ## Channels in Category
 
@@ -15,9 +15,9 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [dcf-tsc](dcf-tsc_1572643008028086353.md) | 2026-11-24 | 10 | 10 | 10 | 10 |
 | [vcx](vcx_1572650359841882142.md) | 2026-11-18 | 4 | 4 | 4 | 4 |
+| [bifold-wallet](bifold-wallet_1572643187519004753.md) | 2026-12-01 | 3 | 3 | 3 | 3 |
 | [credo](credo_1572643052542234686.md) | 2026-11-24 | 3 | 3 | 3 | 3 |
 | [aca-py](aca-py_1572643126034825359.md) | 2026-11-24 | 3 | 3 | 3 | 3 |
-| [bifold-wallet](bifold-wallet_1572643187519004753.md) | 2026-11-30 | 2 | 2 | 2 | 2 |
 
 ## Most Active Users
 
@@ -25,8 +25,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
-| 2 | Jason | 5 | Project Maintainer |
+| 1 | Jason | 6 | Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
 | 4 | [swcurran](https://github.com/swcurran) | 3 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
 | 5 | [gmulhearn](https://github.com/gmulhearn) | 3 | Project Maintainer |
@@ -35,8 +35,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
-| 2 | Jason | 5 | Project Maintainer |
+| 1 | Jason | 6 | Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
 | 4 | [swcurran](https://github.com/swcurran) | 3 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
 | 5 | [gmulhearn](https://github.com/gmulhearn) | 3 | Project Maintainer |
@@ -45,8 +45,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
-| 2 | Jason | 5 | Project Maintainer |
+| 1 | Jason | 6 | Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
 | 4 | [swcurran](https://github.com/swcurran) | 3 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
 | 5 | [gmulhearn](https://github.com/gmulhearn) | 3 | Project Maintainer |
@@ -55,8 +55,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
-| 2 | Jason | 5 | Project Maintainer |
+| 1 | Jason | 6 | Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
 | 4 | [swcurran](https://github.com/swcurran) | 3 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
 | 5 | [gmulhearn](https://github.com/gmulhearn) | 3 | Project Maintainer |
@@ -65,18 +65,20 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 22 |
+| 2026 | 23 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 22 |
 
 ## Daily Traffic
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-01 | 1 |
 | 2026-11-30 | 1 |
 | 2026-11-24 | 13 |
 | 2026-11-19 | 1 |

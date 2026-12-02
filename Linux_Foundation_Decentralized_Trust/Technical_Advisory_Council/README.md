@@ -4,8 +4,8 @@
 - **Category ID:** 941383941217222708
 - **Total Messages in Category:** 2,672
 - **Last 30 Days:** 35
-- **Last 90 Days:** 134
-- **Last 365 Days:** 396
+- **Last 90 Days:** 130
+- **Last 365 Days:** 394
 - **First Message:** 2022-02-10
 - **Last Message:** 2026-11-30
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [tac](tac_941384040316018790.md) | 2026-11-30 | 35 | 134 | 378 | 2,619 |
+| [tac](tac_941384040316018790.md) | 2026-11-30 | 35 | 130 | 376 | 2,619 |
 | [automated-pipelines](automated-pipelines_1156961689971998782.md) | 2026-04-15 | 0 | 0 | 18 | 52 |
 | [tac-announcements](tac-announcements_941399554731966564.md) | 2022-02-17 | 0 | 0 | 0 | 1 |
 
@@ -37,7 +37,7 @@
 | 2 | [hendrik.ebbers](https://github.com/hendrikebbers) | 19 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 3 | [davidwboswell](https://github.com/davidwboswell) | 16 | lfdt-ca, LFDT Staff |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 13 | lfdt-ca, LFDT Staff |
-| 5 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
+| 5 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
 
 ### Last 365 Days
 

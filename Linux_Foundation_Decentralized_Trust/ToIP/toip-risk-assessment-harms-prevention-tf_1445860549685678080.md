@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1445860549685678080
-- **Total Messages:** 171
-- **Last 30 Days:** 24
-- **Last 90 Days:** 66
-- **Last 365 Days:** 171
+- **Total Messages:** 172
+- **Last 30 Days:** 25
+- **Last 90 Days:** 67
+- **Last 365 Days:** 172
 - **First Message:** 2025-12-03
-- **Last Message:** 2026-11-30
+- **Last Message:** 2026-12-02
 
 ## Most Active Users
 
@@ -16,7 +16,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 16 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 17 | Lab Leader |
 | 2 | Nicky H | 4 | Project Maintainer, ToIP |
 | 3 | [Ry Jones](https://github.com/ryjones) | 3 | lfdt-ca, LFDT Staff |
 | 4 | stevevitka | 1 | ToIP |
@@ -25,7 +25,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 40 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 41 | Lab Leader |
 | 2 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
 | 3 | Nicky H | 7 | Project Maintainer, ToIP |
 | 4 | stevevitka | 4 | ToIP |
@@ -35,7 +35,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 81 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 82 | Lab Leader |
 | 2 | Nicky H | 28 | Project Maintainer, ToIP |
 | 3 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
 | 4 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
@@ -45,7 +45,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 81 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 82 | Lab Leader |
 | 2 | Nicky H | 28 | Project Maintainer, ToIP |
 | 3 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
 | 4 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
@@ -55,13 +55,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 157 |
+| 2026 | 158 |
 | 2025 | 14 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 24 |
 | 2026-10 | 35 |
 | 2026-09 | 7 |
@@ -77,6 +78,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-02 | 1 |
 | 2026-11-30 | 1 |
 | 2026-11-26 | 1 |
 | 2026-11-25 | 5 |

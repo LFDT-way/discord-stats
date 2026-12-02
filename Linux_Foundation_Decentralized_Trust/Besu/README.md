@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
-- **Total Messages in Category:** 47,976
-- **Last 30 Days:** 192
-- **Last 90 Days:** 465
-- **Last 365 Days:** 1,859
+- **Total Messages in Category:** 47,978
+- **Last 30 Days:** 190
+- **Last 90 Days:** 455
+- **Last 365 Days:** 1,861
 - **First Message:** 2021-11-09
-- **Last Message:** 2026-11-30
+- **Last Message:** 2026-12-02
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-11-20 | 56 | 164 | 744 | 33,904 |
-| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-11-30 | 71 | 159 | 541 | 6,775 |
-| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-11-27 | 50 | 71 | 271 | 2,429 |
+| [besu](besu_938504958909747250.md) | 2026-12-01 | 53 | 161 | 745 | 33,905 |
+| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-02 | 72 | 153 | 542 | 6,776 |
+| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-11-27 | 50 | 70 | 271 | 2,429 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-10-26 | 0 | 14 | 140 | 1,814 |
 | [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 3 | 5 | 66 | 1,795 |
 | [besu-performance](besu-performance_1129455688255553717.md) | 2026-10-12 | 0 | 12 | 25 | 457 |
@@ -38,7 +38,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [fab10](https://github.com/fab-10) | 40 | Project Maintainer, Besu Maintainer |
 | 2 | [Matthew Whitehead](https://github.com/matthew1001) | 34 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 26 | Project Maintainer, Besu Maintainer |
+| 3 | [macfarla \| Besu](https://github.com/macfarla) | 27 | Project Maintainer, Besu Maintainer |
 | 4 | LAUGHTER | 14 | — |
 | 5 | Mimanshu Maheshwari | 11 | — |
 
@@ -46,7 +46,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Matthew Whitehead](https://github.com/matthew1001) | 81 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 1 | [Matthew Whitehead](https://github.com/matthew1001) | 75 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 2 | [macfarla \| Besu](https://github.com/macfarla) | 56 | Project Maintainer, Besu Maintainer |
 | 3 | [fab10](https://github.com/fab-10) | 50 | Project Maintainer, Besu Maintainer |
 | 4 | [Ry Jones](https://github.com/ryjones) | 31 | lfdt-ca, LFDT Staff |
@@ -58,7 +58,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Matthew Whitehead](https://github.com/matthew1001) | 249 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 2 | [Simon Dudley](https://github.com/siladu) | 211 | Project Maintainer, Besu Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 204 | Project Maintainer, Besu Maintainer |
+| 3 | [macfarla \| Besu](https://github.com/macfarla) | 205 | Project Maintainer, Besu Maintainer |
 | 4 | [fab10](https://github.com/fab-10) | 93 | Project Maintainer, Besu Maintainer |
 | 5 | yorick | 77 | — |
 
@@ -67,7 +67,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Simon Dudley](https://github.com/siladu) | 3,809 | Project Maintainer, Besu Maintainer |
-| 2 | [macfarla \| Besu](https://github.com/macfarla) | 2,159 | Project Maintainer, Besu Maintainer |
+| 2 | [macfarla \| Besu](https://github.com/macfarla) | 2,160 | Project Maintainer, Besu Maintainer |
 | 3 | [Matthew Whitehead](https://github.com/matthew1001) | 1,892 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 4 | [shemnon](https://github.com/shemnon) | 1,718 | — |
 | 5 | [a.hamlat](https://github.com/ahamlat) | 1,611 | Project Maintainer, Besu Maintainer |
@@ -76,7 +76,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,664 |
+| 2026 | 1,666 |
 | 2025 | 3,483 |
 | 2024 | 10,360 |
 | 2023 | 11,741 |
@@ -87,6 +87,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 2 |
 | 2026-11 | 192 |
 | 2026-10 | 148 |
 | 2026-09 | 146 |
@@ -151,6 +152,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-02 | 1 |
+| 2026-12-01 | 1 |
 | 2026-11-30 | 4 |
 | 2026-11-28 | 1 |
 | 2026-11-27 | 6 |

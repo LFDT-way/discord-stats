@@ -4,7 +4,7 @@
 - **Category ID:** 1498775901532454942
 - **Total Messages in Category:** 46
 - **Last 30 Days:** 5
-- **Last 90 Days:** 18
+- **Last 90 Days:** 16
 - **Last 365 Days:** 46
 - **First Message:** 2026-05-11
 - **Last Message:** 2026-11-25
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [lineth-general](lineth-general_1498775958080065746.md) | 2026-11-25 | 5 | 18 | 42 | 42 |
+| [lineth-general](lineth-general_1498775958080065746.md) | 2026-11-25 | 5 | 16 | 42 | 42 |
 | [lineth-announcements](lineth-announcements_1499425506439729262.md) | 2026-06-26 | 0 | 0 | 2 | 2 |
 | [lineth-dev](lineth-dev_1509343096457134142.md) | 2026-06-25 | 0 | 0 | 2 | 2 |
 
@@ -31,10 +31,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 7 | lfdt-ca, LFDT Staff |
-| 2 | Coenie | 4 | — |
+| 2 | Coenie | 3 | — |
 | 3 | TiteWare | 2 | — |
-| 4 | Le Chiffre | 2 | — |
-| 5 | Jimmy Lineth | 1 | — |
+| 4 | Jimmy Lineth | 1 | — |
+| 5 | Le Chiffre | 1 | — |
 
 ### Last 365 Days
 

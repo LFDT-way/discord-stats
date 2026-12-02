@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1562155837202501673
-- **Total Messages in Category:** 97
-- **Last 30 Days:** 95
-- **Last 90 Days:** 97
-- **Last 365 Days:** 97
+- **Total Messages in Category:** 105
+- **Last 30 Days:** 103
+- **Last 90 Days:** 105
+- **Last 365 Days:** 105
 - **First Message:** 2026-10-21
-- **Last Message:** 2026-12-01
+- **Last Message:** 2026-12-02
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-01 | 95 | 96 | 96 | 96 |
+| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-02 | 103 | 104 | 104 | 104 |
 | [thunderid-help](thunderid-help_1562156064588304485.md) | 2026-10-21 | 0 | 1 | 1 | 1 |
 
 ## Most Active Users
@@ -22,53 +22,53 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 11 | — |
-| 2 | Udesh Athukorala | 9 | — |
+| 1 | Brion | 13 | — |
+| 2 | Udesh Athukorala | 10 | — |
 | 3 | PasinduYeshan | 9 | — |
 | 4 | sajitha_tj | 8 | — |
-| 5 | Thamindu Dilshan | 6 | Project Maintainer |
+| 5 | Thumi | 7 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 11 | — |
-| 2 | Udesh Athukorala | 9 | — |
+| 1 | Brion | 13 | — |
+| 2 | Udesh Athukorala | 10 | — |
 | 3 | PasinduYeshan | 9 | — |
 | 4 | sajitha_tj | 8 | — |
-| 5 | Thamindu Dilshan | 6 | Project Maintainer |
+| 5 | Thumi | 7 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 11 | — |
-| 2 | Udesh Athukorala | 9 | — |
+| 1 | Brion | 13 | — |
+| 2 | Udesh Athukorala | 10 | — |
 | 3 | PasinduYeshan | 9 | — |
 | 4 | sajitha_tj | 8 | — |
-| 5 | Thamindu Dilshan | 6 | Project Maintainer |
+| 5 | Thumi | 7 | — |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Brion | 11 | — |
-| 2 | Udesh Athukorala | 9 | — |
+| 1 | Brion | 13 | — |
+| 2 | Udesh Athukorala | 10 | — |
 | 3 | PasinduYeshan | 9 | — |
 | 4 | sajitha_tj | 8 | — |
-| 5 | Thamindu Dilshan | 6 | Project Maintainer |
+| 5 | Thumi | 7 | — |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 97 |
+| 2026 | 105 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 8 |
+| 2026-12 | 16 |
 | 2026-11 | 87 |
 | 2026-10 | 2 |
 
@@ -76,7 +76,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-01 | 8 |
+| 2026-12-02 | 7 |
+| 2026-12-01 | 9 |
 | 2026-11-30 | 8 |
 | 2026-11-27 | 10 |
 | 2026-11-26 | 9 |

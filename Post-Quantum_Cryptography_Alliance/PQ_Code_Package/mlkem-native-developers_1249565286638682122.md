@@ -5,8 +5,8 @@
 - **Channel ID:** 1249565286638682122
 - **Total Messages:** 1,011
 - **Last 30 Days:** 32
-- **Last 90 Days:** 135
-- **Last 365 Days:** 462
+- **Last 90 Days:** 130
+- **Last 365 Days:** 461
 - **First Message:** 2024-06-10
 - **Last Message:** 2026-11-24
 
@@ -24,8 +24,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 79 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 40 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 76 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 38 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 15 | PQ Code Package Maintainer |
 | 4 | Ben | 1 | — |
 
@@ -34,7 +34,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 263 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 124 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 123 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 39 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 20 | LF Staff |
 | 5 | Ben | 4 | — |

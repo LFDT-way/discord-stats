@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 863
 - **Last 30 Days:** 4
 - **Last 90 Days:** 27
-- **Last 365 Days:** 297
+- **Last 365 Days:** 261
 - **First Message:** 2023-06-02
 - **Last Message:** 2026-11-25
 
@@ -14,10 +14,10 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [tsp](tsp_1240339063618277467.md) | 2026-09-10 | 0 | 6 | 32 | 268 |
-| [mdoc-ts](mdoc-ts_1251180041124053052.md) | 2026-04-01 | 0 | 0 | 128 | 172 |
-| [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 64 | 80 |
+| [mdoc-ts](mdoc-ts_1251180041124053052.md) | 2026-04-01 | 0 | 0 | 95 | 172 |
+| [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 63 | 80 |
 | [sd-jwt-general](sd-jwt-general_1180161138030284910.md) | 2026-11-08 | 1 | 1 | 1 | 71 |
-| [oid4vc-ts](oid4vc-ts_1326616895453007933.md) | 2026-08-12 | 0 | 0 | 11 | 62 |
+| [oid4vc-ts](oid4vc-ts_1326616895453007933.md) | 2026-08-12 | 0 | 0 | 9 | 62 |
 | [vc-api](vc-api_1157008901020073994.md) | 2025-10-24 | 0 | 0 | 0 | 39 |
 | [sd-jwt-rust](sd-jwt-rust_1174382048400654457.md) | 2026-08-18 | 0 | 0 | 21 | 28 |
 | [wallet-framework-dotnet](wallet-framework-dotnet_1159552665940938842.md) | 2024-10-11 | 0 | 0 | 0 | 26 |
@@ -59,9 +59,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Lukas.J.Han](https://github.com/lukasjhan) | 72 | Lab Maintainer |
-| 2 | [Ry Jones, OWF](https://github.com/ryjones) | 62 | Linux Foundation Staff |
-| 3 | [Timo Glastra](https://github.com/TimoGlastra) | 52 | credo maintainers, Project Maintainer |
+| 1 | [Ry Jones, OWF](https://github.com/ryjones) | 62 | Linux Foundation Staff |
+| 2 | [Lukas.J.Han](https://github.com/lukasjhan) | 52 | Lab Maintainer |
+| 3 | [Timo Glastra](https://github.com/TimoGlastra) | 37 | credo maintainers, Project Maintainer |
 | 4 | Thomas Tran | 28 | Lab Maintainer |
 | 5 | [Mirko](https://github.com/cre8) | 17 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 

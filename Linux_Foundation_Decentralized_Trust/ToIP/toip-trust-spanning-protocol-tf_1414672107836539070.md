@@ -5,7 +5,7 @@
 - **Channel ID:** 1414672107836539070
 - **Total Messages:** 55
 - **Last 30 Days:** 14
-- **Last 90 Days:** 34
+- **Last 90 Days:** 32
 - **Last 365 Days:** 53
 - **First Message:** 2025-10-01
 - **Last Message:** 2026-12-01
@@ -26,9 +26,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [firegod](https://github.com/wenjing) | 18 | Project Maintainer, ToIP |
+| 1 | [firegod](https://github.com/wenjing) | 17 | Project Maintainer, ToIP |
 | 2 | microbiocarly | 8 | Project Maintainer, ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
+| 3 | [drummondreed](https://github.com/talltree) | 4 | Project Maintainer, ToIP |
 | 4 | Sankalp Gilda (Independent) | 2 | — |
 | 5 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
 
