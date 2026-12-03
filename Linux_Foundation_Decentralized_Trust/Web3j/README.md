@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
-- **Total Messages in Category:** 1,446
-- **Last 30 Days:** 13
-- **Last 90 Days:** 77
-- **Last 365 Days:** 203
+- **Total Messages in Category:** 1,447
+- **Last 30 Days:** 14
+- **Last 90 Days:** 78
+- **Last 365 Days:** 204
 - **First Message:** 2024-01-11
-- **Last Message:** 2026-12-01
+- **Last Message:** 2026-12-02
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-01 | 11 | 73 | 153 | 900 |
-| [web3j-general](web3j-general_1195062053682032700.md) | 2026-11-26 | 2 | 4 | 50 | 546 |
+| [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-02 | 3 | 5 | 51 | 547 |
 
 ## Most Active Users
 
@@ -62,7 +62,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 202 |
+| 2026 | 203 |
 | 2025 | 341 |
 | 2024 | 903 |
 
@@ -70,7 +70,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 3 |
 | 2026-11 | 11 |
 | 2026-10 | 38 |
 | 2026-09 | 27 |
@@ -109,6 +109,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-02 | 1 |
 | 2026-12-01 | 2 |
 | 2026-11-26 | 1 |
 | 2026-11-25 | 3 |

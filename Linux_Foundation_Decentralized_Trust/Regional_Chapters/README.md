@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 942821993391202394
-- **Total Messages in Category:** 888
-- **Last 30 Days:** 2
-- **Last 90 Days:** 3
-- **Last 365 Days:** 53
+- **Total Messages in Category:** 889
+- **Last 30 Days:** 1
+- **Last 90 Days:** 4
+- **Last 365 Days:** 54
 - **First Message:** 2022-02-15
-- **Last Message:** 2026-11-02
+- **Last Message:** 2026-12-02
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [india-chapter](india-chapter_942822085917556777.md) | 2026-11-02 | 2 | 3 | 28 | 458 |
-| [brasil-chapter](brasil-chapter_943207619508723723.md) | 2026-07-22 | 0 | 0 | 8 | 277 |
+| [india-chapter](india-chapter_942822085917556777.md) | 2026-11-02 | 0 | 3 | 28 | 458 |
+| [brasil-chapter](brasil-chapter_943207619508723723.md) | 2026-12-02 | 1 | 1 | 9 | 278 |
 | [european-chapter](european-chapter_1289237830081581158.md) | 2026-08-19 | 0 | 0 | 16 | 132 |
 | [japan-chapter-🇯🇵](japan-chapter-🇯🇵_956727657884692550.md) | 2026-06-17 | 0 | 0 | 1 | 21 |
 
@@ -24,8 +24,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | ITACHI | 1 | — |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
+| 1 | ghostkill73 | 1 | — |
 
 ### Last 90 Days
 
@@ -33,7 +32,8 @@
 | ---: | :--- | ---: | :--- |
 | 1 | amitthosare | 1 | Credebl maintainer, Project Maintainer |
 | 2 | ITACHI | 1 | — |
-| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
+| 3 | ghostkill73 | 1 | — |
+| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 365 Days
 
@@ -59,7 +59,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 51 |
+| 2026 | 52 |
 | 2025 | 185 |
 | 2024 | 138 |
 | 2023 | 271 |
@@ -69,6 +69,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 2 |
 | 2026-10 | 1 |
 | 2026-08 | 5 |
@@ -131,6 +132,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-02 | 1 |
 | 2026-11-02 | 2 |
 | 2026-10-07 | 1 |
 | 2026-08-19 | 2 |

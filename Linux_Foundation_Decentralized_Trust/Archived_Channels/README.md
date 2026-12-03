@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 201
 - **Last 30 Days:** 0
 - **Last 90 Days:** 1
-- **Last 365 Days:** 4
+- **Last 365 Days:** 3
 - **First Message:** 2022-02-23
 - **Last Message:** 2026-10-26
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu-legacy-sunset](besu-legacy-sunset_1288187441211244598.md) | 2026-10-26 | 0 | 1 | 4 | 77 |
+| [besu-legacy-sunset](besu-legacy-sunset_1288187441211244598.md) | 2026-10-26 | 0 | 1 | 3 | 77 |
 | [vs-code-plugin](vs-code-plugin_1249243593475096647.md) | 2025-04-08 | 0 | 0 | 0 | 60 |
 | [weaver](weaver_986350461886033980.md) | 2024-09-05 | 0 | 0 | 0 | 29 |
 | [yui](yui_1036682184955809792.md) | 2023-09-29 | 0 | 0 | 0 | 15 |
@@ -36,8 +36,8 @@ _No activity in this period._
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [macfarla \| Besu](https://github.com/macfarla) | 2 | Project Maintainer, Besu Maintainer |
-| 2 | [fab10](https://github.com/fab-10) | 1 | Project Maintainer, Besu Maintainer |
+| 1 | [fab10](https://github.com/fab-10) | 1 | Project Maintainer, Besu Maintainer |
+| 2 | [macfarla \| Besu](https://github.com/macfarla) | 1 | Project Maintainer, Besu Maintainer |
 | 3 | [Justin Florentine](https://github.com/jflo) | 1 | Project Maintainer, Besu Maintainer |
 
 ### All Time

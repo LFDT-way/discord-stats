@@ -5,7 +5,7 @@
 - **Channel ID:** 1540006318125879346
 - **Total Messages:** 6
 - **Last 30 Days:** 2
-- **Last 90 Days:** 4
+- **Last 90 Days:** 2
 - **Last 365 Days:** 6
 - **First Message:** 2026-08-24
 - **Last Message:** 2026-12-01
@@ -22,8 +22,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | kitblake | 3 | — |
-| 2 | christiaan | 1 | — |
+| 1 | kitblake | 2 | — |
 
 ### Last 365 Days
 

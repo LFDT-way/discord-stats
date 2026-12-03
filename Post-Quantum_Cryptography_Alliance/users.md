@@ -9,7 +9,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 404 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 403 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 287 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 86 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 51 | LF Staff |
@@ -41,18 +41,18 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 30 | Abhi-95 | 4 | — |
 | 31 | RGM-Core | 4 | — |
 | 32 | Mr.F | 3 | — |
-| 33 | Manuel Echepares | 3 | — |
-| 34 | Vijay G | 3 | — |
-| 35 | Mila Anastasova | 3 | — |
-| 36 | LoneRam | 3 | — |
-| 37 | Silent58 | 3 | — |
-| 38 | willieyz | 3 | — |
-| 39 | Dhananjay | 3 | — |
-| 40 | isolinear | 3 | — |
-| 41 | Ahmed Mohammed Umar | 2 | — |
-| 42 | Daniella | 2 | — |
-| 43 | Ben Knill | 2 | — |
-| 44 | Celso Arruda | 2 | — |
+| 33 | Celso Arruda | 3 | — |
+| 34 | Manuel Echepares | 3 | — |
+| 35 | Vijay G | 3 | — |
+| 36 | Mila Anastasova | 3 | — |
+| 37 | LoneRam | 3 | — |
+| 38 | Silent58 | 3 | — |
+| 39 | willieyz | 3 | — |
+| 40 | Dhananjay | 3 | — |
+| 41 | isolinear | 3 | — |
+| 42 | Ahmed Mohammed Umar | 2 | — |
+| 43 | Daniella | 2 | — |
+| 44 | Ben Knill | 2 | — |
 | 45 | Marc1 | 2 | — |
 | 46 | shubham17 | 2 | — |
 | 47 | mjmalone | 2 | — |

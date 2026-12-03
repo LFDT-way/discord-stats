@@ -3,7 +3,7 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395822390083676
 - **Total Messages in Category:** 289
-- **Last 30 Days:** 1
+- **Last 30 Days:** 0
 - **Last 90 Days:** 17
 - **Last 365 Days:** 73
 - **First Message:** 2024-02-03
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [oqs-general](oqs-general_1203395992003678238.md) | 2026-11-02 | 1 | 17 | 66 | 274 |
+| [oqs-general](oqs-general_1203395992003678238.md) | 2026-11-02 | 0 | 17 | 66 | 274 |
 | [oqs-call](oqs-call_1214590815695933470.md) | 2026-06-13 | 0 | 0 | 7 | 13 |
 | [oqs-github](oqs-github_1214605403527184394.md) | 2024-12-23 | 0 | 0 | 0 | 2 |
 
@@ -21,9 +21,7 @@
 
 ### Last 30 Days
 
-| Rank | User | Messages | Roles |
-| ---: | :--- | ---: | :--- |
-| 1 | RGM-Core | 1 | — |
+_No activity in this period._
 
 ### Last 90 Days
 

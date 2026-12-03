@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1226983696306012181
-- **Total Messages in Category:** 813
-- **Last 30 Days:** 0
-- **Last 90 Days:** 13
-- **Last 365 Days:** 114
+- **Total Messages in Category:** 814
+- **Last 30 Days:** 1
+- **Last 90 Days:** 14
+- **Last 365 Days:** 110
 - **First Message:** 2024-06-18
-- **Last Message:** 2026-10-20
+- **Last Message:** 2026-12-02
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [sdk-ts](sdk-ts_1252629747389829152.md) | 2026-06-16 | 0 | 0 | 19 | 219 |
-| [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 10 | 213 |
-| [general](general_1252630735269925057.md) | 2026-10-01 | 0 | 3 | 66 | 193 |
+| [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 5 | 213 |
+| [general](general_1252630735269925057.md) | 2026-12-02 | 1 | 4 | 67 | 194 |
 | [sdk-swift](sdk-swift_1252629844718649468.md) | 2025-07-18 | 0 | 0 | 0 | 65 |
 | [identus-faq](identus-faq_1252622748073853083.md) | 2025-11-29 | 0 | 0 | 0 | 46 |
 | [identus-announcements](identus-announcements_1230596020790886490.md) | 2026-10-20 | 0 | 7 | 13 | 30 |
@@ -28,7 +28,9 @@
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | Emil | 1 | — |
 
 ### Last 90 Days
 
@@ -48,7 +50,7 @@ _No activity in this period._
 | 2 | Prince Yarjack | 14 | — |
 | 3 | Zion'sEarthlyPrince | 11 | — |
 | 4 | Abhigyan | 9 | — |
-| 5 | pat_pat | 8 | Identus Maintainer, Project Maintainer |
+| 5 | havy | 7 | Identus Maintainer, Project Maintainer |
 
 ### All Time
 
@@ -64,7 +66,7 @@ _No activity in this period._
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 104 |
+| 2026 | 105 |
 | 2025 | 535 |
 | 2024 | 174 |
 
@@ -72,6 +74,7 @@ _No activity in this period._
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-10 | 4 |
 | 2026-09 | 9 |
 | 2026-08 | 18 |
@@ -105,6 +108,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-02 | 1 |
 | 2026-10-20 | 2 |
 | 2026-10-13 | 1 |
 | 2026-10-01 | 1 |

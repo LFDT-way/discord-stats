@@ -5,32 +5,32 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 119
-- **Messages (365d):** 1,831
+- **Messages (365d):** 1,806
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 375 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 128 | Linux Foundation Staff |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 126 | Linux Foundation Staff |
-| 4 | [davidz25](https://github.com/davidz25) | 117 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 5 | Cyril | 116 | — |
-| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 80 | Lab Maintainer |
+| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 125 | Linux Foundation Staff |
+| 4 | Cyril | 116 | — |
+| 5 | [davidz25](https://github.com/davidz25) | 114 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 71 | Lab Maintainer |
 | 7 | [Timo Glastra](https://github.com/TimoGlastra) | 65 | credo maintainers, Project Maintainer |
 | 8 | birte_lr | 61 | — |
 | 9 | espuni | 45 | — |
-| 10 | PStLouis | 34 | Lab Maintainer, Project Maintainer |
+| 10 | PStLouis | 32 | Lab Maintainer, Project Maintainer |
 | 11 | RMLearney | 32 | — |
 | 12 | thidalgo | 31 | — |
 | 13 | davidejalexander | 29 | SIG member |
-| 14 | Thomas Tran | 28 | Lab Maintainer |
-| 15 | [VishnuSanal](https://github.com/VishnuSanal) | 27 | multipaz maintainer, Project Maintainer |
-| 16 | Timbl | 26 | — |
-| 17 | [swcurran](https://github.com/swcurran) | 25 | Lab Maintainer, TAC members, Project Maintainer |
-| 18 | ai Igor | 24 | — |
+| 14 | Thomas Tran | 27 | Lab Maintainer |
+| 15 | Timbl | 26 | — |
+| 16 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
+| 17 | ai Igor | 24 | — |
+| 18 | [VishnuSanal](https://github.com/VishnuSanal) | 21 | multipaz maintainer, Project Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
-| 20 | [bryce-mcmath](https://github.com/bryce-mcmath) | 19 | bifold maintainers, Project Maintainer |
-| 21 | Graham | 18 | — |
-| 22 | kukgini | 18 | — |
+| 20 | Graham | 18 | — |
+| 21 | kukgini | 18 | — |
+| 22 | [bryce-mcmath](https://github.com/bryce-mcmath) | 18 | bifold maintainers, Project Maintainer |
 | 23 | [GenAris](https://github.com/genaris) | 15 | credo maintainers, Project Maintainer |
 | 24 | diegoz (OpenMobileHub, Multipaz) | 15 | Lab Maintainer, multipaz maintainer |
 | 25 | Manthan | 15 | — |
@@ -73,27 +73,27 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 62 | ai-Igor | 3 | — |
 | 63 | Muhammad Ahmer Khan | 3 | — |
 | 64 | [alexander.shenshin](https://github.com/AlexanderShenshin) | 3 | Lab Maintainer |
-| 65 | Alisson-Dev-Zolvency | 3 | — |
-| 66 | marnix | 3 | — |
-| 67 | darrello | 3 | — |
-| 68 | [Sai Ranjit](https://github.com/sairanjit) | 3 | — |
-| 69 | [cvarjao](https://github.com/cvarjao) | 3 | bifold maintainers, Project Maintainer |
-| 70 | Alan poon | 3 | — |
-| 71 | André Engelhorn | 3 | — |
-| 72 | Bilal | 2 | — |
-| 73 | [esplinr](https://github.com/esplinr) | 2 | — |
-| 74 | Maticus | 2 | — |
-| 75 | Micah Peltier | 2 | — |
-| 76 | mobappdev | 2 | — |
-| 77 | Pratik | 2 | — |
-| 78 | Soloshade | 2 | — |
-| 79 | Gordito Ancestral | 2 | — |
-| 80 | Akshay Kurhekar | 2 | — |
-| 81 | nerio | 2 | — |
-| 82 | Thilina Senarath | 2 | — |
-| 83 | Harsh | 2 | — |
-| 84 | José Puma | 2 | — |
-| 85 | Jim Ezesinachi | 2 | — |
+| 65 | marnix | 3 | — |
+| 66 | darrello | 3 | — |
+| 67 | [Sai Ranjit](https://github.com/sairanjit) | 3 | — |
+| 68 | [cvarjao](https://github.com/cvarjao) | 3 | bifold maintainers, Project Maintainer |
+| 69 | Alan poon | 3 | — |
+| 70 | André Engelhorn | 3 | — |
+| 71 | Bilal | 2 | — |
+| 72 | [esplinr](https://github.com/esplinr) | 2 | — |
+| 73 | Maticus | 2 | — |
+| 74 | Micah Peltier | 2 | — |
+| 75 | mobappdev | 2 | — |
+| 76 | Pratik | 2 | — |
+| 77 | Soloshade | 2 | — |
+| 78 | Gordito Ancestral | 2 | — |
+| 79 | Akshay Kurhekar | 2 | — |
+| 80 | nerio | 2 | — |
+| 81 | Thilina Senarath | 2 | — |
+| 82 | Harsh | 2 | — |
+| 83 | José Puma | 2 | — |
+| 84 | Jim Ezesinachi | 2 | — |
+| 85 | Alisson-Dev-Zolvency | 2 | — |
 | 86 | Thomas T | 2 | — |
 | 87 | KrishNa | 2 | — |
 | 88 | ademait | 2 | — |
