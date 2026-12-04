@@ -2,18 +2,18 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1202723483289780234
-- **Total Messages in Category:** 527
-- **Last 30 Days:** 11
+- **Total Messages in Category:** 528
+- **Last 30 Days:** 12
 - **Last 90 Days:** 51
-- **Last 365 Days:** 145
+- **Last 365 Days:** 146
 - **First Message:** 2024-02-01
-- **Last Message:** 2026-12-02
+- **Last Message:** 2026-12-04
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [general](general_1202723483289780236.md) | 2026-12-02 | 11 | 51 | 143 | 489 |
+| [general](general_1202723483289780236.md) | 2026-12-04 | 12 | 51 | 144 | 490 |
 | [linkedin](linkedin_1205645746192261220.md) | 2026-05-24 | 0 | 0 | 2 | 33 |
 | [links](links_1205170239436754974.md) | 2024-02-13 | 0 | 0 | 0 | 4 |
 | [events](events_1214569223012089878.md) | 2025-03-11 | 0 | 0 | 0 | 1 |
@@ -64,7 +64,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 137 |
+| 2026 | 138 |
 | 2025 | 144 |
 | 2024 | 246 |
 
@@ -72,7 +72,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 3 |
 | 2026-11 | 10 |
 | 2026-10 | 15 |
 | 2026-09 | 24 |
@@ -111,6 +111,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-04 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-01 | 1 |
 | 2026-11-30 | 3 |

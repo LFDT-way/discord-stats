@@ -5,17 +5,17 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Guild ID:** 1202723482224295936
 - **Active Users (365d):** 100
-- **Messages (365d):** 1,157
+- **Messages (365d):** 1,128
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 403 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 287 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 86 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 51 | LF Staff |
+| 1 | Rod | 390 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 286 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | Hanno | 74 | PQ Code Package Maintainer |
+| 4 | [RyJones](https://github.com/ryjones) | 49 | LF Staff |
 | 5 | Severus Snape | 23 | — |
 | 6 | chozorho | 22 | — |
-| 7 | Jake | 21 | PQ Code Package Maintainer, Project Maintainer |
+| 7 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |
 | 8 | Ben | 13 | — |
 | 9 | brent | 13 | — |
 | 10 | hatz | 12 | — |
@@ -84,9 +84,9 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 73 | Luke | 1 | — |
 | 74 | Kaartik Bhushan | 1 | — |
 | 75 | Vn | 1 | — |
-| 76 | Fynn Thierling | 1 | CBOM maintainer, Project Maintainer |
-| 77 | arun | 1 | — |
-| 78 | Jim St.Clair | 1 | — |
+| 76 | arun | 1 | — |
+| 77 | Jim St.Clair | 1 | — |
+| 78 | Jappie | 1 | — |
 | 79 | [mikelodder](https://github.com/mikelodder) | 1 | — |
 | 80 | Ayush | 1 | — |
 | 81 | Jeffrey C. Rombough | 1 | — |

@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414671336697233499
-- **Total Messages:** 276
-- **Last 30 Days:** 21
-- **Last 90 Days:** 170
-- **Last 365 Days:** 262
+- **Total Messages:** 277
+- **Last 30 Days:** 18
+- **Last 90 Days:** 169
+- **Last 365 Days:** 263
 - **First Message:** 2025-09-30
-- **Last Message:** 2026-11-25
+- **Last Message:** 2026-12-04
 
 ## Most Active Users
 
@@ -16,15 +16,15 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 14 | Lab Leader |
-| 2 | microbiocarly | 5 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 13 | Lab Leader |
+| 2 | microbiocarly | 3 | Project Maintainer, ToIP |
 | 3 | Manthan | 2 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | microbiocarly | 62 | Project Maintainer, ToIP |
+| 1 | microbiocarly | 61 | Project Maintainer, ToIP |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 60 | Lab Leader |
 | 3 | [Ry Jones](https://github.com/ryjones) | 23 | lfdt-ca, LFDT Staff |
 | 4 | Manthan | 21 | — |
@@ -35,7 +35,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | microbiocarly | 89 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 81 | Lab Leader |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 82 | Lab Leader |
 | 3 | [Ry Jones](https://github.com/ryjones) | 23 | lfdt-ca, LFDT Staff |
 | 4 | Manthan | 21 | — |
 | 5 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
@@ -45,7 +45,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | microbiocarly | 97 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 81 | Lab Leader |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 82 | Lab Leader |
 | 3 | [Ry Jones](https://github.com/ryjones) | 23 | lfdt-ca, LFDT Staff |
 | 4 | Manthan | 21 | — |
 | 5 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
@@ -54,13 +54,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 257 |
+| 2026 | 258 |
 | 2025 | 19 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 23 |
 | 2026-10 | 130 |
 | 2026-09 | 22 |
@@ -81,6 +82,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-04 | 1 |
 | 2026-11-25 | 2 |
 | 2026-11-19 | 2 |
 | 2026-11-18 | 1 |

@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1498775901532454942
-- **Total Messages in Category:** 46
-- **Last 30 Days:** 5
-- **Last 90 Days:** 9
-- **Last 365 Days:** 46
+- **Total Messages in Category:** 49
+- **Last 30 Days:** 8
+- **Last 90 Days:** 12
+- **Last 365 Days:** 49
 - **First Message:** 2026-05-11
-- **Last Message:** 2026-11-25
+- **Last Message:** 2026-12-04
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [lineth-general](lineth-general_1498775958080065746.md) | 2026-11-25 | 5 | 9 | 42 | 42 |
+| [lineth-general](lineth-general_1498775958080065746.md) | 2026-12-04 | 8 | 12 | 45 | 45 |
 | [lineth-announcements](lineth-announcements_1499425506439729262.md) | 2026-06-26 | 0 | 0 | 2 | 2 |
 | [lineth-dev](lineth-dev_1509343096457134142.md) | 2026-06-25 | 0 | 0 | 2 | 2 |
 
@@ -23,24 +23,26 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
-| 2 | Coenie | 1 | — |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 5 | lfdt-ca, LFDT Staff |
+| 2 | Le Chiffre | 2 | — |
+| 3 | Coenie | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 7 | lfdt-ca, LFDT Staff |
-| 2 | Zidan | 1 | — |
-| 3 | Coenie | 1 | — |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 8 | lfdt-ca, LFDT Staff |
+| 2 | Le Chiffre | 2 | — |
+| 3 | Zidan | 1 | — |
+| 4 | Coenie | 1 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 14 | lfdt-ca, LFDT Staff |
-| 2 | Coenie | 9 | — |
-| 3 | Le Chiffre | 8 | — |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 15 | lfdt-ca, LFDT Staff |
+| 2 | Le Chiffre | 10 | — |
+| 3 | Coenie | 9 | — |
 | 4 | Zidan | 4 | — |
 | 5 | Danny7565 | 3 | — |
 
@@ -48,9 +50,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 14 | lfdt-ca, LFDT Staff |
-| 2 | Coenie | 9 | — |
-| 3 | Le Chiffre | 8 | — |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 15 | lfdt-ca, LFDT Staff |
+| 2 | Le Chiffre | 10 | — |
+| 3 | Coenie | 9 | — |
 | 4 | Zidan | 4 | — |
 | 5 | Danny7565 | 3 | — |
 
@@ -58,12 +60,13 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 46 |
+| 2026 | 49 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 3 |
 | 2026-11 | 5 |
 | 2026-09 | 15 |
 | 2026-08 | 6 |
@@ -75,6 +78,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-04 | 1 |
+| 2026-12-03 | 2 |
 | 2026-11-25 | 1 |
 | 2026-11-11 | 2 |
 | 2026-11-04 | 2 |

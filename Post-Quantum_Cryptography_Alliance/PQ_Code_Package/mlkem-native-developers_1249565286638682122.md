@@ -4,9 +4,9 @@
 - **Category:** PQ Code Package
 - **Channel ID:** 1249565286638682122
 - **Total Messages:** 1,011
-- **Last 30 Days:** 32
-- **Last 90 Days:** 124
-- **Last 365 Days:** 461
+- **Last 30 Days:** 11
+- **Last 90 Days:** 97
+- **Last 365 Days:** 460
 - **First Message:** 2024-06-10
 - **Last Message:** 2026-11-24
 
@@ -16,16 +16,16 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 17 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 14 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 7 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 3 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 1 | PQ Code Package Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 72 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 38 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 55 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 28 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 13 | PQ Code Package Maintainer |
 | 4 | Ben | 1 | — |
 
@@ -34,7 +34,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 263 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 123 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 122 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 39 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 20 | LF Staff |
 | 5 | Ben | 4 | — |

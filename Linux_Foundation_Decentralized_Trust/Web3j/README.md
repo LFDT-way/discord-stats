@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
 - **Total Messages in Category:** 1,447
-- **Last 30 Days:** 14
+- **Last 30 Days:** 13
 - **Last 90 Days:** 78
 - **Last 365 Days:** 204
 - **First Message:** 2024-01-11
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-01 | 11 | 73 | 153 | 900 |
+| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-01 | 10 | 73 | 153 | 900 |
 | [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-02 | 3 | 5 | 51 | 547 |
 
 ## Most Active Users
@@ -26,7 +26,7 @@
 | 2 | Morrison | 2 | — |
 | 3 | Saurav | 1 | — |
 | 4 | divyesh_exe | 1 | — |
-| 5 | Dev | 1 | — |
+| 5 | Emil | 1 | — |
 
 ### Last 90 Days
 

@@ -3,10 +3,10 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 495
+- **Total Messages:** 496
 - **Last 30 Days:** 30
-- **Last 90 Days:** 95
-- **Last 365 Days:** 374
+- **Last 90 Days:** 94
+- **Last 365 Days:** 370
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-03
 
@@ -20,7 +20,7 @@
 | 2 | [drummondreed](https://github.com/talltree) | 8 | Project Maintainer, ToIP |
 | 3 | Mateus Sousa | 3 | — |
 | 4 | ANSHUL | 3 | — |
-| 5 | Nicky H | 2 | Project Maintainer, ToIP |
+| 5 | Skvjold | 1 | — |
 
 ### Last 90 Days
 
@@ -29,18 +29,18 @@
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 28 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 26 | Project Maintainer, ToIP |
 | 3 | Nicky H | 10 | Project Maintainer, ToIP |
-| 4 | lyn brooks | 5 | Project Maintainer, ToIP |
-| 5 | microbiocarly | 5 | Project Maintainer, ToIP |
+| 4 | microbiocarly | 5 | Project Maintainer, ToIP |
+| 5 | [firegod](https://github.com/wenjing) | 5 | Project Maintainer, ToIP |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 140 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 117 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 116 | Project Maintainer, ToIP |
 | 3 | Nicky H | 36 | Project Maintainer, ToIP |
 | 4 | microbiocarly | 15 | Project Maintainer, ToIP |
-| 5 | stevevitka | 13 | ToIP |
+| 5 | stevevitka | 14 | ToIP |
 
 ### All Time
 
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 353 |
+| 2026 | 354 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 3 |
+| 2026-12 | 4 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,7 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-03 | 1 |
+| 2026-12-03 | 2 |
 | 2026-12-02 | 2 |
 | 2026-11-25 | 1 |
 | 2026-11-24 | 6 |

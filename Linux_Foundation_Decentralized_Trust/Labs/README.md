@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1536679010086555709
-- **Total Messages in Category:** 21,634
-- **Last 30 Days:** 137
-- **Last 90 Days:** 285
-- **Last 365 Days:** 966
+- **Total Messages in Category:** 21,638
+- **Last 30 Days:** 125
+- **Last 90 Days:** 288
+- **Last 365 Days:** 968
 - **First Message:** 2021-11-05
-- **Last Message:** 2026-12-02
+- **Last Message:** 2026-12-04
 
 ## Channels in Category
 
@@ -19,12 +19,12 @@
 | [caliper](caliper_941417677778473031.md) | 2026-03-23 | 0 | 0 | 19 | 1,439 |
 | [caliper-contributors](caliper-contributors_941417722946924554.md) | 2026-10-19 | 0 | 1 | 12 | 1,186 |
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
-| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-02 | 11 | 31 | 187 | 365 |
-| [clpr](clpr_1559643143559717006.md) | 2026-11-28 | 108 | 170 | 170 | 170 |
+| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-04 | 13 | 32 | 189 | 367 |
+| [clpr](clpr_1559643143559717006.md) | 2026-11-28 | 92 | 170 | 170 | 170 |
 | [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-11-19 | 3 | 10 | 59 | 160 |
-| [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 78 | 148 |
+| [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 76 | 148 |
 | [labs-governance](labs-governance_1182026443006414898.md) | 2026-11-19 | 1 | 10 | 13 | 110 |
-| [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-11-18 | 2 | 18 | 99 | 99 |
+| [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-03 | 3 | 19 | 100 | 100 |
 | [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-02 | 9 | 17 | 93 | 93 |
 | [fablo](fablo_1109190949394989127.md) | 2026-10-20 | 0 | 2 | 12 | 88 |
 | [general](general_988569914266775662.md) | 2026-07-30 | 0 | 0 | 10 | 72 |
@@ -44,6 +44,7 @@
 | [agent-authority-conformance](agent-authority-conformance_1542096589961699369.md) | 2026-08-26 | 0 | 0 | 3 | 3 |
 | [veltoracore](veltoracore_1504169634910310410.md) | 2026-09-22 | 0 | 1 | 2 | 2 |
 | [os_frontiers](os_frontiers_1498334265769726123.md) | 2026-10-09 | 0 | 2 | 2 | 2 |
+| [tegaris](tegaris_1572551833615081512.md) | 2026-12-04 | 1 | 1 | 1 | 1 |
 
 ## Most Active Users
 
@@ -51,11 +52,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 55 | lfdt-ca, LFDT Staff |
-| 2 | Edward Wertz (Hashgraph) | 42 | Lab Leader |
-| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 9 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [JessicaG](https://github.com/jwagantall) | 45 | lfdt-ca, LFDT Staff |
+| 2 | Edward Wertz (Hashgraph) | 39 | Lab Leader |
+| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 11 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 4 | [OA](https://github.com/pv-sarvesh) | 7 | Lab Leader |
-| 5 | [Daniel Marvin](https://github.com/danielmarv) | 7 | Project Maintainer, Hiero maintainer |
+| 5 | [Daniel Marvin](https://github.com/danielmarv) | 4 | Project Maintainer, Hiero maintainer |
 
 ### Last 90 Days
 
@@ -63,7 +64,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [JessicaG](https://github.com/jwagantall) | 73 | lfdt-ca, LFDT Staff |
 | 2 | Edward Wertz (Hashgraph) | 64 | Lab Leader |
-| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 22 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 23 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 4 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
 | 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 10 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 
@@ -71,7 +72,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 90 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 92 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 84 | lfdt-ca, LFDT Staff |
 | 3 | [JessicaG](https://github.com/jwagantall) | 73 | lfdt-ca, LFDT Staff |
 | 4 | Edward Wertz (Hashgraph) | 64 | Lab Leader |
@@ -91,7 +92,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 917 |
+| 2026 | 921 |
 | 2025 | 1,008 |
 | 2024 | 2,099 |
 | 2023 | 7,409 |
@@ -102,7 +103,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 5 |
+| 2026-12 | 9 |
 | 2026-11 | 138 |
 | 2026-10 | 104 |
 | 2026-09 | 42 |
@@ -167,6 +168,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-04 | 3 |
+| 2026-12-03 | 1 |
 | 2026-12-02 | 4 |
 | 2026-12-01 | 1 |
 | 2026-11-30 | 1 |

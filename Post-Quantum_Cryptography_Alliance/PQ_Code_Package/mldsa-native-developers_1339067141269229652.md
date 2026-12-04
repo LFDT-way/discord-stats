@@ -4,9 +4,9 @@
 - **Category:** PQ Code Package
 - **Channel ID:** 1339067141269229652
 - **Total Messages:** 2,204
-- **Last 30 Days:** 6
+- **Last 30 Days:** 3
 - **Last 90 Days:** 10
-- **Last 365 Days:** 401
+- **Last 365 Days:** 375
 - **First Message:** 2025-02-12
 - **Last Message:** 2026-11-11
 
@@ -16,8 +16,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 3 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | Brendan | 2 | — |
+| 1 | Rod | 1 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | Brendan | 1 | — |
 | 3 | [Matthias Kannwischer](https://github.com/mkannwischer) | 1 | PQ Code Package Maintainer, Project Maintainer |
 
 ### Last 90 Days
@@ -34,10 +34,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 156 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | Rod | 140 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 41 | PQ Code Package Maintainer |
+| 2 | Rod | 127 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | Hanno | 29 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 25 | LF Staff |
-| 5 | Jake | 21 | PQ Code Package Maintainer, Project Maintainer |
+| 5 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |
 
 ### All Time
 

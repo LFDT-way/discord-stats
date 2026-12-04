@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1570380738673512528
-- **Total Messages in Category:** 487
-- **Last 30 Days:** 89
-- **Last 90 Days:** 145
-- **Last 365 Days:** 419
+- **Total Messages in Category:** 488
+- **Last 30 Days:** 90
+- **Last 90 Days:** 146
+- **Last 365 Days:** 415
 - **First Message:** 2025-10-14
-- **Last Message:** 2026-12-01
+- **Last Message:** 2026-12-03
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 8 | 36 | 310 | 378 |
-| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-01 | 77 | 77 | 77 | 77 |
+| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 8 | 36 | 305 | 378 |
+| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-03 | 78 | 78 | 78 | 78 |
 | [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-11-20 | 4 | 32 | 32 | 32 |
 
 ## Most Active Users
@@ -24,7 +24,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 49 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 16 | TAC member, Project Maintainer, Fabric Maintainer |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 17 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | paskelo95 | 10 | — |
 | 4 | [arner](https://github.com/arner) | 5 | Project Maintainer, Fabric Maintainer |
 | 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 4 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
@@ -34,7 +34,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 57 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 27 | TAC member, Project Maintainer, Fabric Maintainer |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 28 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | [arner](https://github.com/arner) | 15 | Project Maintainer, Fabric Maintainer |
 | 4 | Storm1289 | 12 | — |
 | 5 | Siddhartha | 10 | — |
@@ -44,7 +44,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 69 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 59 | TAC member, Project Maintainer, Fabric Maintainer |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 60 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | EliMbadi | 39 | — |
 | 4 | [arner](https://github.com/arner) | 33 | Project Maintainer, Fabric Maintainer |
 | 5 | Aaradhy Chinche | 31 | — |
@@ -54,7 +54,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 71 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 61 | TAC member, Project Maintainer, Fabric Maintainer |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 62 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | [arner](https://github.com/arner) | 41 | Project Maintainer, Fabric Maintainer |
 | 4 | EliMbadi | 39 | — |
 | 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 35 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
@@ -63,14 +63,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 400 |
+| 2026 | 401 |
 | 2025 | 87 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 3 |
 | 2026-11 | 87 |
 | 2026-10 | 14 |
 | 2026-09 | 42 |
@@ -90,6 +90,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-03 | 1 |
 | 2026-12-01 | 2 |
 | 2026-11-29 | 6 |
 | 2026-11-28 | 3 |

@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1226983696306012181
-- **Total Messages in Category:** 814
-- **Last 30 Days:** 1
-- **Last 90 Days:** 14
-- **Last 365 Days:** 110
+- **Total Messages in Category:** 815
+- **Last 30 Days:** 2
+- **Last 90 Days:** 15
+- **Last 365 Days:** 106
 - **First Message:** 2024-06-18
-- **Last Message:** 2026-12-02
+- **Last Message:** 2026-12-03
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [sdk-ts](sdk-ts_1252629747389829152.md) | 2026-06-16 | 0 | 0 | 19 | 219 |
-| [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 5 | 213 |
-| [general](general_1252630735269925057.md) | 2026-12-02 | 1 | 4 | 67 | 194 |
+| [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 0 | 213 |
+| [general](general_1252630735269925057.md) | 2026-12-03 | 2 | 5 | 68 | 195 |
 | [sdk-swift](sdk-swift_1252629844718649468.md) | 2025-07-18 | 0 | 0 | 0 | 65 |
 | [identus-faq](identus-faq_1252622748073853083.md) | 2025-11-29 | 0 | 0 | 0 | 46 |
 | [identus-announcements](identus-announcements_1230596020790886490.md) | 2026-10-20 | 0 | 7 | 13 | 30 |
@@ -30,7 +30,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Emil | 1 | — |
+| 1 | Emil | 2 | — |
 
 ### Last 90 Days
 
@@ -38,9 +38,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | jonbauer | 6 | Identus Maintainer, Project Maintainer |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
-| 3 | Yurii Shynbuiev | 2 | Identus Maintainer, Project Maintainer |
-| 4 | havy | 1 | Identus Maintainer, Project Maintainer |
-| 5 | pat_pat | 1 | Identus Maintainer, Project Maintainer |
+| 3 | Emil | 2 | — |
+| 4 | Yurii Shynbuiev | 2 | Identus Maintainer, Project Maintainer |
+| 5 | havy | 1 | Identus Maintainer, Project Maintainer |
 
 ### Last 365 Days
 
@@ -66,7 +66,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 105 |
+| 2026 | 106 |
 | 2025 | 535 |
 | 2024 | 174 |
 
@@ -74,7 +74,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 1 |
+| 2026-12 | 2 |
 | 2026-10 | 4 |
 | 2026-09 | 9 |
 | 2026-08 | 18 |
@@ -108,6 +108,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-03 | 1 |
 | 2026-12-02 | 1 |
 | 2026-10-20 | 2 |
 | 2026-10-13 | 1 |

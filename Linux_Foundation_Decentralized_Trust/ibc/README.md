@@ -21,7 +21,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 3 | — |
+| 1 | Evan | 3 | Project Maintainer |
 | 2 | Dmitry | 1 | — |
 | 3 | gjermund | 1 | — |
 | 4 | Dylan | 1 | — |
@@ -31,7 +31,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 3 | — |
+| 1 | Evan | 3 | Project Maintainer |
 | 2 | Dmitry | 1 | — |
 | 3 | gjermund | 1 | — |
 | 4 | Dylan | 1 | — |
@@ -41,7 +41,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 3 | — |
+| 1 | Evan | 3 | Project Maintainer |
 | 2 | Dmitry | 1 | — |
 | 3 | gjermund | 1 | — |
 | 4 | Dylan | 1 | — |
@@ -51,7 +51,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 3 | — |
+| 1 | Evan | 3 | Project Maintainer |
 | 2 | Dmitry | 1 | — |
 | 3 | gjermund | 1 | — |
 | 4 | Dylan | 1 | — |

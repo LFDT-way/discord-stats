@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515688758751282
-- **Total Messages in Category:** 26,662
-- **Last 30 Days:** 3
-- **Last 90 Days:** 43
-- **Last 365 Days:** 619
+- **Total Messages in Category:** 26,671
+- **Last 30 Days:** 12
+- **Last 90 Days:** 38
+- **Last 365 Days:** 627
 - **First Message:** 2022-01-05
-- **Last Message:** 2026-12-01
+- **Last Message:** 2026-12-03
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [firefly](firefly_928377875827154984.md) | 2026-12-01 | 3 | 12 | 99 | 25,519 |
-| [firefly-maintainers](firefly-maintainers_1151539141826322482.md) | 2026-09-15 | 0 | 31 | 520 | 973 |
+| [firefly](firefly_928377875827154984.md) | 2026-12-03 | 12 | 21 | 108 | 25,528 |
+| [firefly-maintainers](firefly-maintainers_1151539141826322482.md) | 2026-09-15 | 0 | 17 | 519 | 973 |
 | [firefly-workshop](firefly-workshop_1063562168064282685.md) | 2025-08-28 | 0 | 0 | 0 | 169 |
 | [firefly-announcements](firefly-announcements_928380528422432769.md) | 2022-04-13 | 0 | 0 | 0 | 1 |
 
@@ -24,25 +24,26 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [SonicSwordcane](https://github.com/SupernaviX) | 3 | Project Maintainer, Firefly Maintainer |
+| 1 | [SonicSwordcane](https://github.com/SupernaviX) | 7 | Project Maintainer, Firefly Maintainer |
+| 2 | [Enrique Lacal](https://github.com/EnriqueL8) | 5 | TAC member, Project Maintainer, Firefly Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 17 | TAC member, Project Maintainer, Firefly Maintainer |
-| 2 | [SonicSwordcane](https://github.com/SupernaviX) | 9 | Project Maintainer, Firefly Maintainer |
+| 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 14 | TAC member, Project Maintainer, Firefly Maintainer |
+| 2 | [SonicSwordcane](https://github.com/SupernaviX) | 13 | Project Maintainer, Firefly Maintainer |
 | 3 | [Ry Jones](https://github.com/ryjones) | 8 | lfdt-ca, LFDT Staff |
-| 4 | [cheng](https://github.com/Chengxuan) | 6 | Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 5 | [alexey_semenyuk](https://github.com/alex-semenyuk) | 2 | Project Maintainer, Firefly Maintainer |
+| 4 | [alexey_semenyuk](https://github.com/alex-semenyuk) | 2 | Project Maintainer, Firefly Maintainer |
+| 5 | 0xTemi Hardhek 🦀 | 1 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 237 | lfdt-ca, LFDT Staff |
-| 2 | [Enrique Lacal](https://github.com/EnriqueL8) | 236 | TAC member, Project Maintainer, Firefly Maintainer |
-| 3 | [SonicSwordcane](https://github.com/SupernaviX) | 66 | Project Maintainer, Firefly Maintainer |
+| 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 241 | TAC member, Project Maintainer, Firefly Maintainer |
+| 2 | [Ry Jones](https://github.com/ryjones) | 237 | lfdt-ca, LFDT Staff |
+| 3 | [SonicSwordcane](https://github.com/SupernaviX) | 69 | Project Maintainer, Firefly Maintainer |
 | 4 | Dan | 29 | Project Maintainer, Firefly Maintainer |
 | 5 | [cheng](https://github.com/Chengxuan) | 16 | Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 
@@ -52,7 +53,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Nicko Guyer](https://github.com/nguyer) | 7,400 | Project Maintainer, Firefly Maintainer |
 | 2 | [Peter Broadhurst](https://github.com/peterbroadhurst) | 3,066 | Paladin Maintainer, Project Maintainer, Lab Leader, Firefly Maintainer |
-| 3 | [Enrique Lacal](https://github.com/EnriqueL8) | 2,336 | TAC member, Project Maintainer, Firefly Maintainer |
+| 3 | [Enrique Lacal](https://github.com/EnriqueL8) | 2,341 | TAC member, Project Maintainer, Firefly Maintainer |
 | 4 | [andrew.richardson](https://github.com/awrichar) | 1,399 | Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 5 | [Matthew Whitehead](https://github.com/matthew1001) | 467 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 
@@ -60,7 +61,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 608 |
+| 2026 | 617 |
 | 2025 | 2,681 |
 | 2024 | 3,078 |
 | 2023 | 8,386 |
@@ -70,7 +71,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 11 |
 | 2026-11 | 1 |
 | 2026-10 | 8 |
 | 2026-09 | 32 |
@@ -135,6 +136,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-03 | 9 |
 | 2026-12-01 | 2 |
 | 2026-11-11 | 1 |
 | 2026-10-23 | 4 |

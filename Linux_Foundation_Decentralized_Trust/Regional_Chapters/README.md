@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 942821993391202394
-- **Total Messages in Category:** 889
-- **Last 30 Days:** 1
-- **Last 90 Days:** 4
-- **Last 365 Days:** 54
+- **Total Messages in Category:** 890
+- **Last 30 Days:** 2
+- **Last 90 Days:** 5
+- **Last 365 Days:** 55
 - **First Message:** 2022-02-15
-- **Last Message:** 2026-12-02
+- **Last Message:** 2026-12-03
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [india-chapter](india-chapter_942822085917556777.md) | 2026-11-02 | 0 | 3 | 28 | 458 |
-| [brasil-chapter](brasil-chapter_943207619508723723.md) | 2026-12-02 | 1 | 1 | 9 | 278 |
+| [brasil-chapter](brasil-chapter_943207619508723723.md) | 2026-12-03 | 2 | 2 | 10 | 279 |
 | [european-chapter](european-chapter_1289237830081581158.md) | 2026-08-19 | 0 | 0 | 16 | 132 |
 | [japan-chapter-🇯🇵](japan-chapter-🇯🇵_956727657884692550.md) | 2026-06-17 | 0 | 0 | 1 | 21 |
 
@@ -25,6 +25,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | ghostkill73 | 1 | — |
+| 2 | joselio.teider | 1 | — |
 
 ### Last 90 Days
 
@@ -34,6 +35,7 @@
 | 2 | ITACHI | 1 | — |
 | 3 | ghostkill73 | 1 | — |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
+| 5 | joselio.teider | 1 | — |
 
 ### Last 365 Days
 
@@ -43,13 +45,13 @@
 | 2 | Ankita | 12 | Credebl maintainer, Project Maintainer |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 4 | MH | 6 | Chapter Leader |
-| 5 | joselio.teider | 4 | — |
+| 5 | joselio.teider | 5 | — |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | joselio.teider | 132 | — |
+| 1 | joselio.teider | 133 | — |
 | 2 | [knagware](https://github.com/knagware) | 54 | Chapter Leader |
 | 3 | [Arun S M](https://github.com/arsulegai) | 52 | TAC member, Chapter Leader |
 | 4 | MH | 40 | Chapter Leader |
@@ -59,7 +61,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 52 |
+| 2026 | 53 |
 | 2025 | 185 |
 | 2024 | 138 |
 | 2023 | 271 |
@@ -69,7 +71,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 1 |
+| 2026-12 | 2 |
 | 2026-11 | 2 |
 | 2026-10 | 1 |
 | 2026-08 | 5 |
@@ -132,6 +134,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-03 | 1 |
 | 2026-12-02 | 1 |
 | 2026-11-02 | 2 |
 | 2026-10-07 | 1 |

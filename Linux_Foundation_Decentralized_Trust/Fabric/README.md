@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 19,702
 - **Last 30 Days:** 18
 - **Last 90 Days:** 54
-- **Last 365 Days:** 286
+- **Last 365 Days:** 285
 - **First Message:** 2021-11-07
 - **Last Message:** 2026-12-02
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-12-01 | 10 | 26 | 131 | 10,176 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-01 | 10 | 26 | 130 | 10,176 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-12-02 | 1 | 16 | 28 | 1,646 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 2 | 2 | 11 | 1,302 |

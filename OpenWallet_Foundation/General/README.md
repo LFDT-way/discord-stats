@@ -2,19 +2,19 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1022962884864643218
-- **Total Messages in Category:** 1,871
-- **Last 30 Days:** 5
-- **Last 90 Days:** 12
-- **Last 365 Days:** 63
+- **Total Messages in Category:** 1,872
+- **Last 30 Days:** 6
+- **Last 90 Days:** 13
+- **Last 365 Days:** 64
 - **First Message:** 2022-09-23
-- **Last Message:** 2026-11-12
+- **Last Message:** 2026-12-03
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome-landing](welcome-landing_1022962884864643219.md) | 2026-07-30 | 0 | 0 | 1 | 1,077 |
-| [general](general_1023188132042133574.md) | 2026-11-09 | 2 | 9 | 50 | 382 |
+| [general](general_1023188132042133574.md) | 2026-12-03 | 3 | 10 | 51 | 383 |
 | [introductions](introductions_1023219299902570589.md) | 2026-11-08 | 1 | 1 | 3 | 100 |
 | [community-connect](community-connect_1022965117362634855.md) | 2025-10-25 | 0 | 0 | 0 | 90 |
 | [ideas-and-feedback](ideas-and-feedback_1022962884864643221.md) | 2025-11-11 | 0 | 0 | 0 | 54 |
@@ -36,7 +36,8 @@
 | ---: | :--- | ---: | :--- |
 | 1 | ZeroEpoch | 3 | — |
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 1 | Linux Foundation Staff |
-| 3 | Michael | 1 | — |
+| 3 | Eudo | 1 | — |
+| 4 | Michael | 1 | — |
 
 ### Last 90 Days
 
@@ -72,7 +73,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 47 |
+| 2026 | 48 |
 | 2025 | 150 |
 | 2024 | 226 |
 | 2023 | 842 |
@@ -82,6 +83,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 5 |
 | 2026-10 | 3 |
 | 2026-09 | 4 |
@@ -137,6 +139,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-03 | 1 |
 | 2026-11-12 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-08 | 2 |

@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 431
 - **Last 30 Days:** 10
 - **Last 90 Days:** 17
-- **Last 365 Days:** 160
+- **Last 365 Days:** 159
 - **First Message:** 2025-01-23
 - **Last Message:** 2026-12-02
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [credebl](credebl_1331657363161219082.md) | 2026-12-02 | 4 | 11 | 111 | 292 |
+| [credebl](credebl_1331657363161219082.md) | 2026-12-02 | 4 | 11 | 110 | 292 |
 | [credebl-maintainers](credebl-maintainers_1354091009813905488.md) | 2026-12-02 | 6 | 6 | 45 | 64 |
 | [credebl-platform](credebl-platform_1354090545043210362.md) | 2025-09-30 | 0 | 0 | 0 | 61 |
 | [credebl-announcement](credebl-announcement_1354090474654404660.md) | 2026-04-09 | 0 | 0 | 4 | 14 |
@@ -44,7 +44,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | amitthosare | 32 | Credebl maintainer, Project Maintainer |
+| 1 | amitthosare | 31 | Credebl maintainer, Project Maintainer |
 | 2 | Ankita | 21 | Credebl maintainer, Project Maintainer |
 | 3 | PriyanshuZone | 19 | — |
 | 4 | tsheringgyeltshen | 13 | — |

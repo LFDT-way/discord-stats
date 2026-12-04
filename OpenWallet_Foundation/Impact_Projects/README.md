@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 883
 - **Last 30 Days:** 3
 - **Last 90 Days:** 16
-- **Last 365 Days:** 134
+- **Last 365 Days:** 132
 - **First Message:** 2024-09-26
 - **Last Message:** 2026-11-26
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [aca-py](aca-py_1286299858994462842.md) | 2026-11-26 | 3 | 16 | 134 | 822 |
+| [aca-py](aca-py_1286299858994462842.md) | 2026-11-26 | 3 | 16 | 132 | 822 |
 | [acapy-did-registration](acapy-did-registration_1303470616581509130.md) | 2025-10-25 | 0 | 0 | 0 | 61 |
 
 ## Most Active Users
@@ -40,7 +40,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | PStLouis | 26 | Lab Maintainer, Project Maintainer |
+| 1 | PStLouis | 25 | Lab Maintainer, Project Maintainer |
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 18 | Linux Foundation Staff |
 | 3 | [swcurran](https://github.com/swcurran) | 16 | Lab Maintainer, TAC members, Project Maintainer |
 | 4 | Timbl | 9 | — |

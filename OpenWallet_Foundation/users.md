@@ -4,29 +4,29 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
-- **Active Users (365d):** 119
-- **Messages (365d):** 1,806
+- **Active Users (365d):** 120
+- **Messages (365d):** 1,798
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 375 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | [Ry Jones, OWF](https://github.com/ryjones) | 128 | Linux Foundation Staff |
+| 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
 | 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 125 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 114 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 71 | Lab Maintainer |
+| 5 | [davidz25](https://github.com/davidz25) | 112 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 70 | Lab Maintainer |
 | 7 | [Timo Glastra](https://github.com/TimoGlastra) | 65 | credo maintainers, Project Maintainer |
 | 8 | birte_lr | 61 | — |
 | 9 | espuni | 45 | — |
-| 10 | PStLouis | 32 | Lab Maintainer, Project Maintainer |
-| 11 | RMLearney | 32 | — |
+| 10 | RMLearney | 32 | — |
+| 11 | PStLouis | 31 | Lab Maintainer, Project Maintainer |
 | 12 | thidalgo | 31 | — |
 | 13 | davidejalexander | 29 | SIG member |
 | 14 | Thomas Tran | 27 | Lab Maintainer |
 | 15 | Timbl | 26 | — |
 | 16 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
 | 17 | ai Igor | 24 | — |
-| 18 | [VishnuSanal](https://github.com/VishnuSanal) | 21 | multipaz maintainer, Project Maintainer |
+| 18 | [VishnuSanal](https://github.com/VishnuSanal) | 19 | multipaz maintainer, Project Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | Graham | 18 | — |
 | 21 | kukgini | 18 | — |
@@ -93,38 +93,39 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 82 | Harsh | 2 | — |
 | 83 | José Puma | 2 | — |
 | 84 | Jim Ezesinachi | 2 | — |
-| 85 | Alisson-Dev-Zolvency | 2 | — |
-| 86 | Thomas T | 2 | — |
-| 87 | KrishNa | 2 | — |
-| 88 | ademait | 2 | — |
-| 89 | tume2104 | 1 | — |
-| 90 | Sagara | 1 | Project Maintainer |
-| 91 | feldim2425 | 1 | — |
-| 92 | Sagar Khole | 1 | — |
-| 93 | amanda | 1 | — |
-| 94 | senu | 1 | — |
-| 95 | BrunoM | 1 | — |
-| 96 | Jazz | 1 | — |
-| 97 | Yunna | 1 | — |
-| 98 | Ankita | 1 | — |
-| 99 | Siva | 1 | — |
-| 100 | Pankti | 1 | — |
-| 101 | Nahuel_NP | 1 | — |
-| 102 | Jessie | 1 | — |
-| 103 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
-| 104 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
-| 105 | anil.helvaci \| GMT +3 | 1 | — |
-| 106 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
+| 85 | Thomas T | 2 | — |
+| 86 | KrishNa | 2 | — |
+| 87 | ademait | 2 | — |
+| 88 | tume2104 | 1 | — |
+| 89 | Sagara | 1 | Project Maintainer |
+| 90 | feldim2425 | 1 | — |
+| 91 | Sagar Khole | 1 | — |
+| 92 | amanda | 1 | — |
+| 93 | senu | 1 | — |
+| 94 | BrunoM | 1 | — |
+| 95 | Jazz | 1 | — |
+| 96 | Yunna | 1 | — |
+| 97 | Ankita | 1 | — |
+| 98 | Siva | 1 | — |
+| 99 | Pankti | 1 | — |
+| 100 | Nahuel_NP | 1 | — |
+| 101 | Jessie | 1 | — |
+| 102 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
+| 103 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
+| 104 | anil.helvaci \| GMT +3 | 1 | — |
+| 105 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
+| 106 | Eudo | 1 | — |
 | 107 | rosterbyte | 1 | — |
-| 108 | Daev Mithran | 1 | — |
-| 109 | SRellihan.Phinxlab | 1 | — |
-| 110 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
-| 111 | Arsalan Shahzad | 1 | — |
-| 112 | trinityinvestor | 1 | — |
-| 113 | sherri58 | 1 | — |
-| 114 | Michael | 1 | — |
-| 115 | latika_04_17594 | 1 | — |
-| 116 | michkauf | 1 | — |
-| 117 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
-| 118 | Aaron | 1 | — |
-| 119 | ζατch bell | 1 | — |
+| 108 | Alisson-Dev-Zolvency | 1 | — |
+| 109 | Daev Mithran | 1 | — |
+| 110 | SRellihan.Phinxlab | 1 | — |
+| 111 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
+| 112 | Arsalan Shahzad | 1 | — |
+| 113 | trinityinvestor | 1 | — |
+| 114 | sherri58 | 1 | — |
+| 115 | Michael | 1 | — |
+| 116 | latika_04_17594 | 1 | — |
+| 117 | michkauf | 1 | — |
+| 118 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
+| 119 | Aaron | 1 | — |
+| 120 | ζατch bell | 1 | — |

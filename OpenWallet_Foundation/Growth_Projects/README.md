@@ -3,9 +3,9 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1179453189368586260
 - **Total Messages in Category:** 3,976
-- **Last 30 Days:** 30
-- **Last 90 Days:** 301
-- **Last 365 Days:** 1,261
+- **Last 30 Days:** 27
+- **Last 90 Days:** 300
+- **Last 365 Days:** 1,254
 - **First Message:** 2023-11-08
 - **Last Message:** 2026-12-01
 
@@ -14,9 +14,9 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [credo](credo_1179453305856991263.md) | 2026-10-25 | 0 | 20 | 133 | 1,106 |
-| [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 5 | 12 | 122 | 920 |
-| [multipaz](multipaz_1179828955717574707.md) | 2026-12-01 | 7 | 58 | 234 | 684 |
-| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 18 | 184 | 647 | 671 |
+| [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 2 | 12 | 122 | 920 |
+| [multipaz](multipaz_1179828955717574707.md) | 2026-12-01 | 7 | 58 | 227 | 684 |
+| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 18 | 183 | 647 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
 | [askar](askar_1286299889961009293.md) | 2026-03-16 | 0 | 0 | 1 | 105 |
 | [owl](owl_1214965981470924911.md) | 2026-05-07 | 0 | 0 | 9 | 85 |
@@ -32,16 +32,16 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 9 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | Jason | 5 | bifold maintainers, Project Maintainer |
-| 3 | Jonas Hoffmann (FU Berlin) | 5 | — |
-| 4 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | Jonas Hoffmann (FU Berlin) | 5 | — |
+| 3 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 4 | Jason | 2 | bifold maintainers, Project Maintainer |
 | 5 | thidalgo | 2 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 64 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 63 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | birte_lr | 61 | — |
 | 3 | [davidz25](https://github.com/davidz25) | 35 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | Cyril | 21 | — |
@@ -53,9 +53,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 338 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | Cyril | 116 | — |
-| 3 | [davidz25](https://github.com/davidz25) | 114 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | [davidz25](https://github.com/davidz25) | 112 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | birte_lr | 61 | — |
-| 5 | [Ry Jones, OWF](https://github.com/ryjones) | 61 | Linux Foundation Staff |
+| 5 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 60 | Linux Foundation Staff |
 
 ### All Time
 

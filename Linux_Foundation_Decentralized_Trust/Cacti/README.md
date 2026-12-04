@@ -2,21 +2,21 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515538766254102
-- **Total Messages in Category:** 2,397
-- **Last 30 Days:** 29
-- **Last 90 Days:** 50
-- **Last 365 Days:** 252
+- **Total Messages in Category:** 2,402
+- **Last 30 Days:** 34
+- **Last 90 Days:** 55
+- **Last 365 Days:** 257
 - **First Message:** 2021-11-11
-- **Last Message:** 2026-12-03
+- **Last Message:** 2026-12-04
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-03 | 29 | 46 | 191 | 1,834 |
+| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-04 | 33 | 50 | 195 | 1,838 |
 | [cacti-users](cacti-users_908379366650703943.md) | 2026-10-02 | 0 | 2 | 48 | 510 |
 | [cacti-resources](cacti-resources_908349711537299497.md) | 2026-04-03 | 0 | 0 | 1 | 26 |
-| [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-10-01 | 0 | 2 | 8 | 17 |
+| [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-12-03 | 1 | 3 | 9 | 18 |
 | [cacti-pull-requests](cacti-pull-requests_1430250991206400040.md) | 2025-11-14 | 0 | 0 | 0 | 6 |
 | [call-room](call-room_1468936160255410373.md) | 2026-02-05 | 0 | 0 | 4 | 4 |
 
@@ -26,26 +26,26 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [rafaelapb](https://github.com/RafaelAPB) | 10 | Project Maintainer, Cacti Maintainer |
+| 1 | [rafaelapb](https://github.com/RafaelAPB) | 13 | Project Maintainer, Cacti Maintainer |
 | 2 | AgrimTawani \| Cryptobazaar | 10 | — |
 | 3 | yash | 8 | — |
-| 4 | divyesh_exe | 1 | — |
+| 4 | divyesh_exe | 3 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | AgrimTawani \| Cryptobazaar | 19 | — |
-| 2 | [rafaelapb](https://github.com/RafaelAPB) | 18 | Project Maintainer, Cacti Maintainer |
+| 1 | [rafaelapb](https://github.com/RafaelAPB) | 21 | Project Maintainer, Cacti Maintainer |
+| 2 | AgrimTawani \| Cryptobazaar | 19 | — |
 | 3 | yash | 8 | — |
-| 4 | Humayun | 2 | — |
-| 5 | Sarbojit Rana | 2 | — |
+| 4 | divyesh_exe | 3 | — |
+| 5 | Humayun | 2 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [rafaelapb](https://github.com/RafaelAPB) | 65 | Project Maintainer, Cacti Maintainer |
+| 1 | [rafaelapb](https://github.com/RafaelAPB) | 68 | Project Maintainer, Cacti Maintainer |
 | 2 | Somesh | 27 | — |
 | 3 | [Carlos Amaro](https://github.com/LordKubaya) | 21 | Project Maintainer, Cacti Maintainer |
 | 4 | AgrimTawani \| Cryptobazaar | 20 | — |
@@ -56,7 +56,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Peter Metz | 422 | — |
-| 2 | [rafaelapb](https://github.com/RafaelAPB) | 301 | Project Maintainer, Cacti Maintainer |
+| 2 | [rafaelapb](https://github.com/RafaelAPB) | 304 | Project Maintainer, Cacti Maintainer |
 | 3 | [vramaiitkgp](https://github.com/VRamakrishna) | 158 | TAC member, Cacti Maintainer |
 | 4 | RajGM | 142 | — |
 | 5 | [Ry Jones](https://github.com/ryjones) | 116 | lfdt-ca, LFDT Staff |
@@ -65,7 +65,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 251 |
+| 2026 | 256 |
 | 2025 | 463 |
 | 2024 | 480 |
 | 2023 | 429 |
@@ -76,7 +76,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 9 |
 | 2026-11 | 27 |
 | 2026-10 | 13 |
 | 2026-09 | 7 |
@@ -141,7 +141,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-03 | 1 |
+| 2026-12-04 | 3 |
+| 2026-12-03 | 3 |
 | 2026-12-02 | 3 |
 | 2026-11-30 | 2 |
 | 2026-11-28 | 1 |

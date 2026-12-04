@@ -1,25 +1,25 @@
 # Guild Report: OpenWallet Foundation
 
 - **Guild ID:** 1022962884864643214
-- **Total Messages:** 9,847
-- **Last 30 Days:** 46
+- **Total Messages:** 9,848
+- **Last 30 Days:** 43
 - **Last 90 Days:** 373
-- **Last 365 Days:** 1,812 — [active users](users.md)
+- **Last 365 Days:** 1,804 — [active users](users.md)
 - **First Message:** 2022-09-23
-- **Last Message:** 2026-12-01
+- **Last Message:** 2026-12-03
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 3,976 | 30 | 301 | 1,261 | 2023-11-08 | 2026-12-01 |
-| [General](General/README.md) | 1,871 | 5 | 12 | 63 | 2022-09-23 | 2026-11-12 |
+| [Growth Projects](Growth_Projects/README.md) | 3,976 | 27 | 300 | 1,254 | 2023-11-08 | 2026-12-01 |
+| [General](General/README.md) | 1,872 | 6 | 13 | 64 | 2022-09-23 | 2026-12-03 |
 | [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,838 | 2 | 14 | 86 | 2022-09-28 | 2026-11-30 |
-| [Impact Projects](Impact_Projects/README.md) | 883 | 3 | 16 | 134 | 2024-09-26 | 2026-11-26 |
+| [Impact Projects](Impact_Projects/README.md) | 883 | 3 | 16 | 132 | 2024-09-26 | 2026-11-26 |
 | [Labs](Labs/README.md) | 863 | 4 | 27 | 259 | 2023-06-02 | 2026-11-25 |
 | [Archive](Archive/README.md) | 345 | 0 | 0 | 0 | 2022-09-23 | 2025-10-23 |
-| [Information](Information/README.md) | 71 | 2 | 3 | 3 | 2022-09-28 | 2026-11-05 |
+| [Information](Information/README.md) | 71 | 1 | 3 | 3 | 2022-09-28 | 2026-11-05 |
 | [Uncategorized](Uncategorized/README.md) | 0 | 0 | 0 | 6 | None | None |
 
 ## Most Active Users
@@ -29,16 +29,16 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 10 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | Jason | 5 | bifold maintainers, Project Maintainer |
-| 3 | ZeroEpoch | 5 | — |
-| 4 | Jonas Hoffmann (FU Berlin) | 5 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | Jonas Hoffmann (FU Berlin) | 5 | — |
+| 3 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 4 | ZeroEpoch | 4 | — |
+| 5 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 3 | Linux Foundation Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 77 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 76 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | birte_lr | 61 | — |
 | 3 | [davidz25](https://github.com/davidz25) | 35 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | Cyril | 21 | — |
@@ -49,10 +49,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 375 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | [Ry Jones, OWF](https://github.com/ryjones) | 128 | Linux Foundation Staff |
+| 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
 | 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 125 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 114 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 5 | [davidz25](https://github.com/davidz25) | 112 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 
 ### All Time
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,646 |
+| 2026 | 1,647 |
 | 2025 | 2,834 |
 | 2024 | 2,598 |
 | 2023 | 1,598 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 5 |
 | 2026-11 | 49 |
 | 2026-10 | 161 |
 | 2026-09 | 166 |
@@ -140,6 +140,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-03 | 1 |
 | 2026-12-01 | 4 |
 | 2026-11-30 | 1 |
 | 2026-11-26 | 1 |
