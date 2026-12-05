@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1430941644034670794
 - **Total Messages in Category:** 1,783
-- **Last 30 Days:** 78
+- **Last 30 Days:** 73
 - **Last 90 Days:** 140
 - **Last 365 Days:** 494
 - **First Message:** 2024-07-08
@@ -16,7 +16,7 @@
 | [paladin](paladin_1303371167020879903.md) | 2026-11-02 | 0 | 7 | 63 | 636 |
 | [paladin-maintainers](paladin-maintainers_1332404027052392488.md) | 2026-12-01 | 1 | 5 | 116 | 508 |
 | [zeto](zeto_1259800071185367040.md) | 2026-09-04 | 0 | 0 | 19 | 326 |
-| [paladin-java-sdk](paladin-java-sdk_1513571876708810834.md) | 2026-12-01 | 57 | 108 | 230 | 230 |
+| [paladin-java-sdk](paladin-java-sdk_1513571876708810834.md) | 2026-12-01 | 52 | 108 | 230 | 230 |
 | [paladin-general](paladin-general_1430941784610963538.md) | 2026-11-25 | 20 | 20 | 59 | 65 |
 | [paladin-release](paladin-release_1435984838388875284.md) | 2026-06-25 | 0 | 0 | 6 | 17 |
 | [paladin-announce](paladin-announce_1430941736460484638.md) | 2026-06-25 | 0 | 0 | 1 | 1 |
@@ -27,10 +27,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | divyam-jha | 33 | — |
+| 1 | divyam-jha | 30 | — |
 | 2 | [Matthew Whitehead](https://github.com/matthew1001) | 23 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [Anna McAllister](https://github.com/annamcallister) | 11 | Paladin Maintainer, Project Maintainer, Lab Leader |
-| 4 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
+| 3 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
+| 4 | [Anna McAllister](https://github.com/annamcallister) | 9 | Paladin Maintainer, Project Maintainer, Lab Leader |
 
 ### Last 90 Days
 

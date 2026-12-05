@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 53
 - **Last 30 Days:** 2
 - **Last 90 Days:** 5
-- **Last 365 Days:** 16
+- **Last 365 Days:** 15
 - **First Message:** 2025-05-06
 - **Last Message:** 2026-12-01
 
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [wg-tooling](wg-tooling_1323700037099847782.md) | 2025-11-17 | 0 | 0 | 0 | 32 |
-| [cbomkit-general](cbomkit-general_1440054266571133053.md) | 2026-12-01 | 2 | 5 | 16 | 21 |
+| [cbomkit-general](cbomkit-general_1440054266571133053.md) | 2026-12-01 | 2 | 5 | 15 | 21 |
 
 ## Most Active Users
 

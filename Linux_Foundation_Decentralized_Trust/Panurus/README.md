@@ -2,10 +2,10 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1518924075123081246
-- **Total Messages in Category:** 744
-- **Last 30 Days:** 38
-- **Last 90 Days:** 72
-- **Last 365 Days:** 211
+- **Total Messages in Category:** 748
+- **Last 30 Days:** 42
+- **Last 90 Days:** 76
+- **Last 365 Days:** 215
 - **First Message:** 2022-03-02
 - **Last Message:** 2026-12-04
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [panurus](panurus_945691840110272522.md) | 2026-12-04 | 38 | 72 | 211 | 744 |
+| [panurus](panurus_945691840110272522.md) | 2026-12-04 | 42 | 76 | 215 | 748 |
 
 ## Most Active Users
 
@@ -21,8 +21,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
-| 2 | [Angelo De Caro](https://github.com/adecaro) | 13 | Lab Leader, Fabric Maintainer, Project Maintainer |
+| 1 | [Angelo De Caro](https://github.com/adecaro) | 17 | Lab Leader, Fabric Maintainer, Project Maintainer |
+| 2 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
 | 3 | ⛅CloudEllie | 5 | — |
 | 4 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 3 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 5 | Effi-S | 2 | — |
@@ -31,7 +31,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Angelo De Caro](https://github.com/adecaro) | 32 | Lab Leader, Fabric Maintainer, Project Maintainer |
+| 1 | [Angelo De Caro](https://github.com/adecaro) | 36 | Lab Leader, Fabric Maintainer, Project Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 14 | lfdt-ca, LFDT Staff |
 | 3 | ⛅CloudEllie | 13 | — |
 | 4 | EliMbadi | 4 | — |
@@ -41,7 +41,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Angelo De Caro](https://github.com/adecaro) | 97 | Lab Leader, Fabric Maintainer, Project Maintainer |
+| 1 | [Angelo De Caro](https://github.com/adecaro) | 101 | Lab Leader, Fabric Maintainer, Project Maintainer |
 | 2 | arunabha003 | 35 | — |
 | 3 | [Ry Jones](https://github.com/ryjones) | 18 | lfdt-ca, LFDT Staff |
 | 4 | ⛅CloudEllie | 13 | — |
@@ -51,7 +51,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Angelo De Caro](https://github.com/adecaro) | 267 | Lab Leader, Fabric Maintainer, Project Maintainer |
+| 1 | [Angelo De Caro](https://github.com/adecaro) | 271 | Lab Leader, Fabric Maintainer, Project Maintainer |
 | 2 | masool baba irfan | 62 | — |
 | 3 | Rajat Sharma | 56 | — |
 | 4 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 48 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
@@ -61,7 +61,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 211 |
+| 2026 | 215 |
 | 2025 | 13 |
 | 2024 | 67 |
 | 2023 | 84 |
@@ -71,7 +71,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 6 |
+| 2026-12 | 10 |
 | 2026-11 | 32 |
 | 2026-10 | 24 |
 | 2026-09 | 10 |
@@ -119,7 +119,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-04 | 3 |
+| 2026-12-04 | 7 |
 | 2026-12-03 | 1 |
 | 2026-12-01 | 2 |
 | 2026-11-30 | 2 |

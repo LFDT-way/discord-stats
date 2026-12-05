@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 2,386
 - **Last 30 Days:** 4
 - **Last 90 Days:** 27
-- **Last 365 Days:** 119
+- **Last 365 Days:** 116
 - **First Message:** 2023-09-10
 - **Last Message:** 2026-11-30
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-11-30 | 4 | 4 | 81 | 1,961 |
+| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-11-30 | 4 | 4 | 78 | 1,961 |
 | [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 23 | 38 | 425 |
 
 ## Most Active Users

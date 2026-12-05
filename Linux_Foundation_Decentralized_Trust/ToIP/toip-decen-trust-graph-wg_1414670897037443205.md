@@ -6,7 +6,7 @@
 - **Total Messages:** 496
 - **Last 30 Days:** 30
 - **Last 90 Days:** 94
-- **Last 365 Days:** 370
+- **Last 365 Days:** 367
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-03
 
@@ -36,8 +36,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 140 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 116 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 139 | Lab Leader |
+| 2 | [drummondreed](https://github.com/talltree) | 114 | Project Maintainer, ToIP |
 | 3 | Nicky H | 36 | Project Maintainer, ToIP |
 | 4 | microbiocarly | 15 | Project Maintainer, ToIP |
 | 5 | stevevitka | 14 | ToIP |

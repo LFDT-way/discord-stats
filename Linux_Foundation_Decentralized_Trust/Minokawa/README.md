@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1426221261826293800
 - **Total Messages in Category:** 37
-- **Last 30 Days:** 5
+- **Last 30 Days:** 4
 - **Last 90 Days:** 20
 - **Last 365 Days:** 35
 - **First Message:** 2025-11-05
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [minokawa](minokawa_1426221491833409536.md) | 2026-11-30 | 5 | 20 | 35 | 37 |
+| [minokawa](minokawa_1426221491833409536.md) | 2026-11-30 | 4 | 20 | 35 | 37 |
 
 ## Most Active Users
 
@@ -21,7 +21,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Parisa Ataei](https://github.com/pataei) | 5 | Project Maintainer, Minokawa Maintainer |
+| 1 | [Parisa Ataei](https://github.com/pataei) | 4 | Project Maintainer, Minokawa Maintainer |
 
 ### Last 90 Days
 

@@ -5,17 +5,17 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 120
-- **Messages (365d):** 1,798
+- **Messages (365d):** 1,791
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 375 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 125 | Linux Foundation Staff |
+| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 123 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |
 | 5 | [davidz25](https://github.com/davidz25) | 112 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 70 | Lab Maintainer |
-| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 65 | credo maintainers, Project Maintainer |
+| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 68 | Lab Maintainer |
+| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 64 | credo maintainers, Project Maintainer |
 | 8 | birte_lr | 61 | — |
 | 9 | espuni | 45 | — |
 | 10 | RMLearney | 32 | — |
@@ -23,9 +23,9 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 12 | thidalgo | 31 | — |
 | 13 | davidejalexander | 29 | SIG member |
 | 14 | Thomas Tran | 27 | Lab Maintainer |
-| 15 | Timbl | 26 | — |
-| 16 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
-| 17 | ai Igor | 24 | — |
+| 15 | Timbl | 25 | — |
+| 16 | ai Igor | 24 | — |
+| 17 | [swcurran](https://github.com/swcurran) | 23 | Lab Maintainer, TAC members, Project Maintainer |
 | 18 | [VishnuSanal](https://github.com/VishnuSanal) | 19 | multipaz maintainer, Project Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | Graham | 18 | — |

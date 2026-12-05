@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
 - **Total Messages in Category:** 47,982
-- **Last 30 Days:** 177
-- **Last 90 Days:** 430
-- **Last 365 Days:** 1,825
+- **Last 30 Days:** 175
+- **Last 90 Days:** 427
+- **Last 365 Days:** 1,821
 - **First Message:** 2021-11-09
 - **Last Message:** 2026-12-03
 
@@ -13,8 +13,8 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-12-03 | 48 | 140 | 713 | 33,906 |
-| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-03 | 71 | 152 | 545 | 6,779 |
+| [besu](besu_938504958909747250.md) | 2026-12-03 | 47 | 137 | 709 | 33,906 |
+| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-03 | 70 | 152 | 545 | 6,779 |
 | [besu-reviews](besu-reviews_938505506123812865.md) | 2026-11-27 | 45 | 68 | 268 | 2,429 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-10-26 | 0 | 14 | 139 | 1,814 |
 | [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 3 | 5 | 65 | 1,795 |
@@ -39,7 +39,7 @@
 | 1 | [fab10](https://github.com/fab-10) | 36 | Project Maintainer, Besu Maintainer |
 | 2 | [Matthew Whitehead](https://github.com/matthew1001) | 30 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 3 | [macfarla \| Besu](https://github.com/macfarla) | 26 | Project Maintainer, Besu Maintainer |
-| 4 | LAUGHTER | 14 | — |
+| 4 | LAUGHTER | 13 | — |
 | 5 | Mimanshu Maheshwari | 11 | — |
 
 ### Last 90 Days
@@ -56,9 +56,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Matthew Whitehead](https://github.com/matthew1001) | 237 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 1 | [Matthew Whitehead](https://github.com/matthew1001) | 236 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 2 | [Simon Dudley](https://github.com/siladu) | 209 | Project Maintainer, Besu Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 196 | Project Maintainer, Besu Maintainer |
+| 3 | [macfarla \| Besu](https://github.com/macfarla) | 195 | Project Maintainer, Besu Maintainer |
 | 4 | [fab10](https://github.com/fab-10) | 91 | Project Maintainer, Besu Maintainer |
 | 5 | yorick | 77 | — |
 

@@ -4,9 +4,9 @@
 - **Category:** ToIP
 - **Channel ID:** 1445860549685678080
 - **Total Messages:** 174
-- **Last 30 Days:** 25
+- **Last 30 Days:** 23
 - **Last 90 Days:** 69
-- **Last 365 Days:** 172
+- **Last 365 Days:** 170
 - **First Message:** 2025-12-03
 - **Last Message:** 2026-12-04
 
@@ -16,7 +16,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 18 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 16 | Lab Leader |
 | 2 | [Ry Jones](https://github.com/ryjones) | 3 | lfdt-ca, LFDT Staff |
 | 3 | Nicky H | 3 | Project Maintainer, ToIP |
 | 4 | stevevitka | 1 | ToIP |
@@ -35,9 +35,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 84 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 83 | Lab Leader |
 | 2 | Nicky H | 28 | Project Maintainer, ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
+| 3 | [drummondreed](https://github.com/talltree) | 15 | Project Maintainer, ToIP |
 | 4 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
 | 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 11 | Project Maintainer, ToIP |
 

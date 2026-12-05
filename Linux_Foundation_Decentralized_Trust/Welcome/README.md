@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 948958931512873030
 - **Total Messages in Category:** 14,188
-- **Last 30 Days:** 18
+- **Last 30 Days:** 15
 - **Last 90 Days:** 83
-- **Last 365 Days:** 335
+- **Last 365 Days:** 332
 - **First Message:** 2022-03-03
 - **Last Message:** 2026-11-26
 
@@ -14,9 +14,9 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome](welcome_948959099842883654.md) | 2026-08-12 | 0 | 0 | 35 | 10,733 |
-| [general](general_1021077182501621830.md) | 2026-11-26 | 13 | 65 | 174 | 1,942 |
-| [job-postings](job-postings_1050607623566802984.md) | 2026-10-07 | 0 | 3 | 58 | 450 |
-| [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 3 | 4 | 13 | 421 |
+| [general](general_1021077182501621830.md) | 2026-11-26 | 13 | 65 | 172 | 1,942 |
+| [job-postings](job-postings_1050607623566802984.md) | 2026-10-07 | 0 | 3 | 57 | 450 |
+| [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 13 | 421 |
 | [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 7 | 16 | 375 |
 | [looking-for-work](looking-for-work_1061698556483883138.md) | 2026-10-27 | 0 | 1 | 26 | 192 |
 | [announcements](announcements_953133039372877844.md) | 2026-11-09 | 2 | 2 | 10 | 41 |
@@ -28,11 +28,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 6 | lfdt-ca, LFDT Staff |
+| 1 | [Ry Jones](https://github.com/ryjones) | 5 | lfdt-ca, LFDT Staff |
 | 2 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 3 | Project Maintainer, ToIP |
-| 3 | Tain | 2 | — |
-| 4 | [JessicaG](https://github.com/jwagantall) | 2 | lfdt-ca, LFDT Staff |
-| 5 | Sora Tanaka | 1 | — |
+| 3 | [JessicaG](https://github.com/jwagantall) | 2 | lfdt-ca, LFDT Staff |
+| 4 | Sora Tanaka | 1 | — |
+| 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 1 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 
 ### Last 90 Days
 
