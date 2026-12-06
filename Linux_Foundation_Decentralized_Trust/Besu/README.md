@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
 - **Total Messages in Category:** 47,982
-- **Last 30 Days:** 175
+- **Last 30 Days:** 162
 - **Last 90 Days:** 427
-- **Last 365 Days:** 1,821
+- **Last 365 Days:** 1,807
 - **First Message:** 2021-11-09
 - **Last Message:** 2026-12-03
 
@@ -13,11 +13,11 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-12-03 | 47 | 137 | 709 | 33,906 |
-| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-03 | 70 | 152 | 545 | 6,779 |
+| [besu](besu_938504958909747250.md) | 2026-12-03 | 42 | 137 | 700 | 33,906 |
+| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-03 | 62 | 152 | 543 | 6,779 |
 | [besu-reviews](besu-reviews_938505506123812865.md) | 2026-11-27 | 45 | 68 | 268 | 2,429 |
-| [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-10-26 | 0 | 14 | 139 | 1,814 |
-| [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 3 | 5 | 65 | 1,795 |
+| [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-10-26 | 0 | 14 | 138 | 1,814 |
+| [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 3 | 5 | 63 | 1,795 |
 | [besu-performance](besu-performance_1129455688255553717.md) | 2026-10-12 | 0 | 12 | 25 | 457 |
 | [besu-workshop](besu-workshop_974732102450970654.md) | 2026-09-18 | 0 | 8 | 9 | 218 |
 | [besu-announce](besu-announce_906266945614135356.md) | 2026-11-27 | 4 | 11 | 24 | 157 |
@@ -37,10 +37,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [fab10](https://github.com/fab-10) | 36 | Project Maintainer, Besu Maintainer |
-| 2 | [Matthew Whitehead](https://github.com/matthew1001) | 30 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 26 | Project Maintainer, Besu Maintainer |
-| 4 | LAUGHTER | 13 | — |
-| 5 | Mimanshu Maheshwari | 11 | — |
+| 2 | [Matthew Whitehead](https://github.com/matthew1001) | 27 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 3 | [macfarla \| Besu](https://github.com/macfarla) | 25 | Project Maintainer, Besu Maintainer |
+| 4 | Mimanshu Maheshwari | 11 | — |
+| 5 | LAUGHTER | 9 | — |
 
 ### Last 90 Days
 
@@ -57,8 +57,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Matthew Whitehead](https://github.com/matthew1001) | 236 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 2 | [Simon Dudley](https://github.com/siladu) | 209 | Project Maintainer, Besu Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 195 | Project Maintainer, Besu Maintainer |
+| 2 | [Simon Dudley](https://github.com/siladu) | 205 | Project Maintainer, Besu Maintainer |
+| 3 | [macfarla \| Besu](https://github.com/macfarla) | 194 | Project Maintainer, Besu Maintainer |
 | 4 | [fab10](https://github.com/fab-10) | 91 | Project Maintainer, Besu Maintainer |
 | 5 | yorick | 77 | — |
 

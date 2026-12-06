@@ -6,7 +6,7 @@
 - **Total Messages:** 2,204
 - **Last 30 Days:** 1
 - **Last 90 Days:** 10
-- **Last 365 Days:** 360
+- **Last 365 Days:** 346
 - **First Message:** 2025-02-12
 - **Last Message:** 2026-11-11
 
@@ -31,10 +31,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 152 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | Rod | 118 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 27 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 25 | LF Staff |
+| 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 151 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | Rod | 109 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | [RyJones](https://github.com/ryjones) | 25 | LF Staff |
+| 4 | Hanno | 23 | PQ Code Package Maintainer |
 | 5 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |
 
 ### All Time

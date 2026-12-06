@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1414671336697233499
 - **Total Messages:** 277
-- **Last 30 Days:** 14
+- **Last 30 Days:** 13
 - **Last 90 Days:** 167
 - **Last 365 Days:** 263
 - **First Message:** 2025-09-30
@@ -18,7 +18,6 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 11 | Lab Leader |
 | 2 | Manthan | 2 | — |
-| 3 | microbiocarly | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 

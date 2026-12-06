@@ -3,8 +3,8 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1202723483289780234
 - **Total Messages in Category:** 528
-- **Last 30 Days:** 11
-- **Last 90 Days:** 51
+- **Last 30 Days:** 10
+- **Last 90 Days:** 50
 - **Last 365 Days:** 146
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-04
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [general](general_1202723483289780236.md) | 2026-12-04 | 11 | 51 | 144 | 490 |
+| [general](general_1202723483289780236.md) | 2026-12-04 | 10 | 50 | 144 | 490 |
 | [linkedin](linkedin_1205645746192261220.md) | 2026-05-24 | 0 | 0 | 2 | 33 |
 | [links](links_1205170239436754974.md) | 2024-02-13 | 0 | 0 | 0 | 4 |
 | [events](events_1214569223012089878.md) | 2025-03-11 | 0 | 0 | 0 | 1 |

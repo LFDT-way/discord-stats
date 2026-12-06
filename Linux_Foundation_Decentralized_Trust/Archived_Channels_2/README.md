@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 7,188
 - **Last 30 Days:** 0
 - **Last 90 Days:** 1
-- **Last 365 Days:** 31
+- **Last 365 Days:** 30
 - **First Message:** 2022-02-12
 - **Last Message:** 2026-09-24
 
@@ -17,7 +17,7 @@
 | [aifaq](aifaq_1182418263460819085.md) | 2025-09-14 | 0 | 0 | 0 | 588 |
 | [solang-solana](solang-solana_1133399591610482779.md) | 2025-04-30 | 0 | 0 | 0 | 439 |
 | [blockchain-explorer](blockchain-explorer_1039606111654920255.md) | 2025-07-12 | 0 | 0 | 0 | 338 |
-| [aries-framework-swift](aries-framework-swift_1036463258791583814.md) | 2026-01-05 | 0 | 0 | 4 | 304 |
+| [aries-framework-swift](aries-framework-swift_1036463258791583814.md) | 2026-01-05 | 0 | 0 | 3 | 304 |
 | [identity](identity_943951480954712064.md) | 2026-09-24 | 0 | 1 | 3 | 233 |
 | [anoncreds-rs](anoncreds-rs_1037471454775746580.md) | 2025-04-18 | 0 | 0 | 0 | 208 |
 | [anoncreds-spec](anoncreds-spec_1037471404586709042.md) | 2024-05-27 | 0 | 0 | 0 | 173 |
@@ -85,8 +85,8 @@ _No activity in this period._
 | 1 | amitthosare | 7 | Credebl maintainer, Project Maintainer |
 | 2 | [Ajay Jadhav](https://github.com/ajile-in) | 3 | Credebl maintainer, Project Maintainer |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
-| 4 | Damignos | 2 | — |
-| 5 | kukgini | 2 | — |
+| 4 | kukgini | 2 | — |
+| 5 | [DanielSzego](https://github.com/Daniel-Szego) | 2 | Meetup Organizer |
 
 ### All Time
 

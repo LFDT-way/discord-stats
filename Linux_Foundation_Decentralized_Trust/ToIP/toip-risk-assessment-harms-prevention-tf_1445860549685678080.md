@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1445860549685678080
 - **Total Messages:** 174
-- **Last 30 Days:** 23
+- **Last 30 Days:** 17
 - **Last 90 Days:** 69
 - **Last 365 Days:** 170
 - **First Message:** 2025-12-03
@@ -16,10 +16,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 16 | Lab Leader |
-| 2 | [Ry Jones](https://github.com/ryjones) | 3 | lfdt-ca, LFDT Staff |
-| 3 | Nicky H | 3 | Project Maintainer, ToIP |
-| 4 | stevevitka | 1 | ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 13 | Lab Leader |
+| 2 | Nicky H | 3 | Project Maintainer, ToIP |
+| 3 | stevevitka | 1 | ToIP |
 
 ### Last 90 Days
 

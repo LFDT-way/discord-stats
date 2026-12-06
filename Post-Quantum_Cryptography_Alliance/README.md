@@ -2,9 +2,9 @@
 
 - **Guild ID:** 1202723482224295936
 - **Total Messages:** 4,631
-- **Last 30 Days:** 25
-- **Last 90 Days:** 190
-- **Last 365 Days:** 1,111 — [active users](users.md)
+- **Last 30 Days:** 24
+- **Last 90 Days:** 189
+- **Last 365 Days:** 1,097 — [active users](users.md)
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-04
 - **Role Holders:** [inactivity roster](role_holders.md)
@@ -13,8 +13,8 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,666 | 11 | 116 | 864 | 2024-02-03 | 2026-11-26 |
-| [Welcome](Welcome/README.md) | 528 | 11 | 51 | 146 | 2024-02-01 | 2026-12-04 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,666 | 11 | 116 | 850 | 2024-02-03 | 2026-11-26 |
+| [Welcome](Welcome/README.md) | 528 | 10 | 50 | 146 | 2024-02-01 | 2026-12-04 |
 | [Open Quantum Safe](Open_Quantum_Safe/README.md) | 289 | 0 | 17 | 73 | 2024-02-03 | 2026-11-02 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 53 | 2 | 5 | 15 | 2025-05-06 | 2026-12-01 |
@@ -48,9 +48,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 380 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 282 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 72 | PQ Code Package Maintainer |
+| 1 | Rod | 371 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 281 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | Hanno | 68 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 48 | LF Staff |
 | 5 | Severus Snape | 23 | — |
 

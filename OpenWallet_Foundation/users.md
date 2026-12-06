@@ -5,7 +5,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 120
-- **Messages (365d):** 1,791
+- **Messages (365d):** 1,785
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -13,9 +13,9 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
 | 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 123 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 112 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 68 | Lab Maintainer |
-| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 64 | credo maintainers, Project Maintainer |
+| 5 | [davidz25](https://github.com/davidz25) | 111 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 67 | Lab Maintainer |
+| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 63 | credo maintainers, Project Maintainer |
 | 8 | birte_lr | 61 | — |
 | 9 | espuni | 45 | — |
 | 10 | RMLearney | 32 | — |
@@ -25,7 +25,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 14 | Thomas Tran | 27 | Lab Maintainer |
 | 15 | Timbl | 25 | — |
 | 16 | ai Igor | 24 | — |
-| 17 | [swcurran](https://github.com/swcurran) | 23 | Lab Maintainer, TAC members, Project Maintainer |
+| 17 | [swcurran](https://github.com/swcurran) | 22 | Lab Maintainer, TAC members, Project Maintainer |
 | 18 | [VishnuSanal](https://github.com/VishnuSanal) | 19 | multipaz maintainer, Project Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | Graham | 18 | — |
@@ -35,7 +35,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 24 | diegoz (OpenMobileHub, Multipaz) | 15 | Lab Maintainer, multipaz maintainer |
 | 25 | Manthan | 15 | — |
 | 26 | [firegod](https://github.com/wenjing) | 14 | — |
-| 27 | [jamshale](https://github.com/jamshale) | 13 | Project Maintainer |
+| 27 | [jamshale](https://github.com/jamshale) | 12 | Project Maintainer |
 | 28 | Sodium | 12 | — |
 | 29 | Amine | 11 | — |
 | 30 | Jason | 11 | bifold maintainers, Project Maintainer |
@@ -64,37 +64,37 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 53 | geertdoornbos | 4 | — |
 | 54 | [Daniel Marvin](https://github.com/danielmarv) | 4 | — |
 | 55 | aaron | 4 | — |
-| 56 | Damignos | 3 | — |
-| 57 | akishiseki | 3 | — |
-| 58 | Hassan | 3 | — |
-| 59 | [Gavinok](https://github.com/Gavinok) | 3 | — |
-| 60 | mashukur.rahman | 3 | — |
-| 61 | LukeBC | 3 | — |
-| 62 | ai-Igor | 3 | — |
-| 63 | Muhammad Ahmer Khan | 3 | — |
-| 64 | [alexander.shenshin](https://github.com/AlexanderShenshin) | 3 | Lab Maintainer |
-| 65 | marnix | 3 | — |
-| 66 | darrello | 3 | — |
-| 67 | [Sai Ranjit](https://github.com/sairanjit) | 3 | — |
-| 68 | [cvarjao](https://github.com/cvarjao) | 3 | bifold maintainers, Project Maintainer |
-| 69 | Alan poon | 3 | — |
-| 70 | André Engelhorn | 3 | — |
-| 71 | Bilal | 2 | — |
-| 72 | [esplinr](https://github.com/esplinr) | 2 | — |
-| 73 | Maticus | 2 | — |
-| 74 | Micah Peltier | 2 | — |
-| 75 | mobappdev | 2 | — |
-| 76 | Pratik | 2 | — |
-| 77 | Soloshade | 2 | — |
-| 78 | Gordito Ancestral | 2 | — |
-| 79 | Akshay Kurhekar | 2 | — |
-| 80 | nerio | 2 | — |
-| 81 | Thilina Senarath | 2 | — |
-| 82 | Harsh | 2 | — |
-| 83 | José Puma | 2 | — |
-| 84 | Jim Ezesinachi | 2 | — |
-| 85 | Thomas T | 2 | — |
-| 86 | KrishNa | 2 | — |
+| 56 | akishiseki | 3 | — |
+| 57 | Hassan | 3 | — |
+| 58 | [Gavinok](https://github.com/Gavinok) | 3 | — |
+| 59 | mashukur.rahman | 3 | — |
+| 60 | LukeBC | 3 | — |
+| 61 | ai-Igor | 3 | — |
+| 62 | Muhammad Ahmer Khan | 3 | — |
+| 63 | [alexander.shenshin](https://github.com/AlexanderShenshin) | 3 | Lab Maintainer |
+| 64 | marnix | 3 | — |
+| 65 | darrello | 3 | — |
+| 66 | [Sai Ranjit](https://github.com/sairanjit) | 3 | — |
+| 67 | [cvarjao](https://github.com/cvarjao) | 3 | bifold maintainers, Project Maintainer |
+| 68 | Alan poon | 3 | — |
+| 69 | André Engelhorn | 3 | — |
+| 70 | Bilal | 2 | — |
+| 71 | [esplinr](https://github.com/esplinr) | 2 | — |
+| 72 | Maticus | 2 | — |
+| 73 | Micah Peltier | 2 | — |
+| 74 | mobappdev | 2 | — |
+| 75 | Pratik | 2 | — |
+| 76 | Soloshade | 2 | — |
+| 77 | Gordito Ancestral | 2 | — |
+| 78 | Akshay Kurhekar | 2 | — |
+| 79 | nerio | 2 | — |
+| 80 | Thilina Senarath | 2 | — |
+| 81 | Harsh | 2 | — |
+| 82 | José Puma | 2 | — |
+| 83 | Jim Ezesinachi | 2 | — |
+| 84 | Thomas T | 2 | — |
+| 85 | KrishNa | 2 | — |
+| 86 | Damignos | 2 | — |
 | 87 | ademait | 2 | — |
 | 88 | tume2104 | 1 | — |
 | 89 | Sagara | 1 | Project Maintainer |

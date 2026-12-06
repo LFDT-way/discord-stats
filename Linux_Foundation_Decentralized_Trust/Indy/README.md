@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205653801431081
 - **Total Messages in Category:** 6,283
-- **Last 30 Days:** 2
+- **Last 30 Days:** 1
 - **Last 90 Days:** 5
 - **Last 365 Days:** 52
 - **First Message:** 2022-01-20
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [indy-node](indy-node_941709259710808155.md) | 2026-05-25 | 0 | 0 | 2 | 2,386 |
-| [indy](indy_905205711850594336.md) | 2026-11-11 | 2 | 5 | 19 | 1,725 |
+| [indy](indy_905205711850594336.md) | 2026-11-11 | 1 | 5 | 19 | 1,725 |
 | [indy-ubuntu-2204-upgrade](indy-ubuntu-2204-upgrade_1333885568433524736.md) | 2026-01-06 | 0 | 0 | 1 | 690 |
 | [indy-sdk](indy-sdk_941709279289815070.md) | 2025-04-15 | 0 | 0 | 0 | 607 |
 | [indy-contributors](indy-contributors_933797403092475924.md) | 2026-05-05 | 0 | 0 | 29 | 375 |
@@ -30,7 +30,6 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [lynnbendixsen](https://github.com/lynnbendixsen) | 1 | Project Maintainer, Indy Maintainer |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 

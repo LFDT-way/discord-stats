@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1562155837202501673
 - **Total Messages in Category:** 121
-- **Last 30 Days:** 118
+- **Last 30 Days:** 117
 - **Last 90 Days:** 121
 - **Last 365 Days:** 121
 - **First Message:** 2026-10-21
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-04 | 118 | 120 | 120 | 120 |
+| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-04 | 117 | 120 | 120 | 120 |
 | [thunderid-help](thunderid-help_1562156064588304485.md) | 2026-10-21 | 0 | 1 | 1 | 1 |
 
 ## Most Active Users
