@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 948958931512873030
-- **Total Messages in Category:** 14,188
-- **Last 30 Days:** 14
-- **Last 90 Days:** 83
-- **Last 365 Days:** 331
+- **Total Messages in Category:** 14,190
+- **Last 30 Days:** 15
+- **Last 90 Days:** 85
+- **Last 365 Days:** 333
 - **First Message:** 2022-03-03
-- **Last Message:** 2026-11-26
+- **Last Message:** 2026-12-07
 
 ## Channels in Category
 
@@ -15,11 +15,11 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome](welcome_948959099842883654.md) | 2026-08-12 | 0 | 0 | 35 | 10,733 |
 | [general](general_1021077182501621830.md) | 2026-11-26 | 12 | 65 | 171 | 1,942 |
-| [job-postings](job-postings_1050607623566802984.md) | 2026-10-07 | 0 | 3 | 57 | 450 |
+| [job-postings](job-postings_1050607623566802984.md) | 2026-12-07 | 2 | 5 | 59 | 452 |
 | [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 13 | 421 |
 | [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 7 | 16 | 375 |
 | [looking-for-work](looking-for-work_1061698556483883138.md) | 2026-10-27 | 0 | 1 | 26 | 192 |
-| [announcements](announcements_953133039372877844.md) | 2026-11-09 | 2 | 2 | 10 | 41 |
+| [announcements](announcements_953133039372877844.md) | 2026-11-09 | 1 | 2 | 10 | 41 |
 | [git-help](git-help_1098621099681513492.md) | 2026-10-19 | 0 | 1 | 3 | 34 |
 
 ## Most Active Users
@@ -30,9 +30,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 5 | lfdt-ca, LFDT Staff |
 | 2 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 3 | Project Maintainer, ToIP |
-| 3 | [JessicaG](https://github.com/jwagantall) | 2 | lfdt-ca, LFDT Staff |
-| 4 | Sora Tanaka | 1 | — |
-| 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 1 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 3 | Sora Tanaka | 1 | — |
+| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 1 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 5 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 316 |
+| 2026 | 318 |
 | 2025 | 523 |
 | 2024 | 1,379 |
 | 2023 | 7,571 |
@@ -78,6 +78,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 2 |
 | 2026-11 | 22 |
 | 2026-10 | 34 |
 | 2026-09 | 28 |
@@ -140,6 +141,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-07 | 2 |
 | 2026-11-26 | 1 |
 | 2026-11-15 | 2 |
 | 2026-11-14 | 2 |

@@ -3,8 +3,8 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,197
-- **Last 30 Days:** 25
-- **Last 90 Days:** 163
+- **Last 30 Days:** 23
+- **Last 90 Days:** 154
 - **Last 365 Days:** 1,484
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-01
@@ -13,28 +13,28 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-11-17 | 6 | 17 | 310 | 537 |
-| [hiero-general](hiero-general_1289954446712770600.md) | 2026-11-16 | 2 | 17 | 251 | 303 |
-| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-11-30 | 4 | 50 | 161 | 220 |
+| [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-11-17 | 6 | 16 | 310 | 537 |
+| [hiero-general](hiero-general_1289954446712770600.md) | 2026-11-16 | 2 | 16 | 251 | 303 |
+| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-11-30 | 4 | 49 | 161 | 220 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 4 | 18 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
 | [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 2 | 40 | 108 |
-| [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 8 | 77 | 77 |
+| [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 7 | 77 | 77 |
 | [hiero-did-sdk-js](hiero-did-sdk-js_1403132892007366806.md) | 2026-05-06 | 0 | 0 | 15 | 75 |
-| [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 5 | 60 | 65 |
+| [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 4 | 60 | 65 |
 | [hiero-hackers](hiero-hackers_1471877661856104649.md) | 2026-10-24 | 0 | 20 | 53 | 53 |
-| [hiero-sdk-js](hiero-sdk-js_1337424656138899537.md) | 2026-11-21 | 5 | 6 | 34 | 37 |
+| [hiero-sdk-js](hiero-sdk-js_1337424656138899537.md) | 2026-11-21 | 3 | 5 | 34 | 37 |
 | [hiero-enterprise-java](hiero-enterprise-java_1370373361942663178.md) | 2026-08-10 | 0 | 0 | 32 | 34 |
-| [hiero-sdk-rust](hiero-sdk-rust_1400196736244518982.md) | 2026-09-07 | 0 | 1 | 32 | 32 |
+| [hiero-sdk-rust](hiero-sdk-rust_1400196736244518982.md) | 2026-09-07 | 0 | 0 | 32 | 32 |
 | [heka-identity-platform](heka-identity-platform_1474117589692317823.md) | 2026-05-18 | 0 | 0 | 31 | 31 |
 | [hiero-did-sdk-python](hiero-did-sdk-python_1339549374782378027.md) | 2026-09-17 | 0 | 4 | 15 | 27 |
 | [hiero-consensus-node](hiero-consensus-node_1380936805897080862.md) | 2026-11-12 | 3 | 3 | 6 | 22 |
 | [hiero-identity-collaboration-hub](hiero-identity-collaboration-hub_1448622189011144847.md) | 2026-03-11 | 0 | 0 | 21 | 21 |
 | [hiero-community-management](hiero-community-management_1469079849158049933.md) | 2026-05-05 | 0 | 0 | 16 | 16 |
 | [hiero-hips](hiero-hips_1354514446898430032.md) | 2026-10-14 | 0 | 2 | 7 | 12 |
-| [hiero-sdk-go](hiero-sdk-go_1337424630289404015.md) | 2026-11-07 | 1 | 2 | 11 | 12 |
-| [hiero-sdk-java](hiero-sdk-java_1337424581652381696.md) | 2026-09-07 | 0 | 1 | 5 | 11 |
+| [hiero-sdk-go](hiero-sdk-go_1337424630289404015.md) | 2026-11-07 | 1 | 1 | 11 | 12 |
+| [hiero-sdk-java](hiero-sdk-java_1337424581652381696.md) | 2026-09-07 | 0 | 0 | 5 | 11 |
 | [hiero-gfi](hiero-gfi_1466829260919673056.md) | 2026-02-12 | 0 | 0 | 9 | 9 |
 | [hiero-sdk-v3-playground](hiero-sdk-v3-playground_1441095054944112710.md) | 2026-06-25 | 0 | 0 | 4 | 6 |
 | [hiero-sdk-tck](hiero-sdk-tck_1336034637310464031.md) | 2025-04-29 | 0 | 0 | 0 | 4 |
@@ -58,7 +58,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [JessicaG](https://github.com/jwagantall) | 50 | lfdt-ca, LFDT Staff |
-| 2 | [Daniel Marvin](https://github.com/danielmarv) | 26 | Project Maintainer, Hiero maintainer |
+| 2 | [Daniel Marvin](https://github.com/danielmarv) | 17 | Project Maintainer, Hiero maintainer |
 | 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 13 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 5 | [Roger](https://github.com/rbarker-dev) | 11 | Project Maintainer, Hiero maintainer |

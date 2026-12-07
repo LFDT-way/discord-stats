@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 496
-- **Last 30 Days:** 25
-- **Last 90 Days:** 94
-- **Last 365 Days:** 367
+- **Total Messages:** 497
+- **Last 30 Days:** 24
+- **Last 90 Days:** 95
+- **Last 365 Days:** 368
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-03
+- **Last Message:** 2026-12-06
 
 ## Most Active Users
 
@@ -16,10 +16,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 9 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 8 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 8 | Project Maintainer, ToIP |
-| 3 | Mateus Sousa | 3 | — |
-| 4 | Skvjold | 1 | — |
+| 3 | Skvjold | 2 | — |
+| 4 | Mateus Sousa | 2 | — |
 | 5 | stevevitka | 1 | ToIP |
 
 ### Last 90 Days
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 354 |
+| 2026 | 355 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 5 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,6 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-06 | 1 |
 | 2026-12-03 | 2 |
 | 2026-12-02 | 2 |
 | 2026-11-25 | 1 |

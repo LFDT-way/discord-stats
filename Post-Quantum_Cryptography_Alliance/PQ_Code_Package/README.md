@@ -2,21 +2,21 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395867214745651
-- **Total Messages in Category:** 3,666
-- **Last 30 Days:** 11
-- **Last 90 Days:** 116
-- **Last 365 Days:** 850
+- **Total Messages in Category:** 3,669
+- **Last 30 Days:** 14
+- **Last 90 Days:** 113
+- **Last 365 Days:** 853
 - **First Message:** 2024-02-03
-- **Last Message:** 2026-11-26
+- **Last Message:** 2026-12-07
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-11-11 | 1 | 10 | 346 | 2,204 |
-| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-11-24 | 8 | 97 | 459 | 1,011 |
+| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-07 | 3 | 12 | 348 | 2,206 |
+| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-11-24 | 8 | 94 | 459 | 1,011 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
-| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-11-26 | 2 | 9 | 42 | 176 |
+| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-07 | 3 | 7 | 43 | 177 |
 | [hackathon](hackathon_1217120054618095746.md) | 2026-02-07 | 0 | 0 | 1 | 11 |
 | [slhdsa-c-developers](slhdsa-c-developers_1393078454945320980.md) | 2026-06-21 | 0 | 0 | 1 | 11 |
 | [pqcp-github](pqcp-github_1214603236019806249.md) | 2026-01-17 | 0 | 0 | 1 | 4 |
@@ -27,19 +27,19 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 6 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 8 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 2 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | hatz | 1 | — |
 | 4 | Hanno | 1 | PQ Code Package Maintainer |
-| 5 | Th3g3ntl3man1 | 1 | — |
+| 5 | Thomas Joshi | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 58 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 31 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 14 | PQ Code Package Maintainer |
+| 1 | Rod | 57 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 30 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | Hanno | 13 | PQ Code Package Maintainer |
 | 4 | Brendan | 3 | — |
 | 5 | [RyJones](https://github.com/ryjones) | 2 | LF Staff |
 
@@ -47,7 +47,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 371 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 373 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 281 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 65 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 45 | LF Staff |
@@ -57,7 +57,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 1,323 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 1,325 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 1,161 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 401 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 210 | LF Staff |
@@ -67,7 +67,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 768 |
+| 2026 | 771 |
 | 2025 | 2,440 |
 | 2024 | 458 |
 
@@ -75,6 +75,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 3 |
 | 2026-11 | 40 |
 | 2026-10 | 44 |
 | 2026-09 | 73 |
@@ -114,6 +115,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-07 | 3 |
 | 2026-11-26 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-23 | 1 |
