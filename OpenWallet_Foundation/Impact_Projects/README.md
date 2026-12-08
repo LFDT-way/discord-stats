@@ -2,18 +2,18 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1285999377751736443
-- **Total Messages in Category:** 883
-- **Last 30 Days:** 3
-- **Last 90 Days:** 16
+- **Total Messages in Category:** 885
+- **Last 30 Days:** 5
+- **Last 90 Days:** 18
 - **Last 365 Days:** 129
 - **First Message:** 2024-09-26
-- **Last Message:** 2026-11-26
+- **Last Message:** 2026-12-07
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [aca-py](aca-py_1286299858994462842.md) | 2026-11-26 | 3 | 16 | 129 | 822 |
+| [aca-py](aca-py_1286299858994462842.md) | 2026-12-07 | 5 | 18 | 129 | 824 |
 | [acapy-did-registration](acapy-did-registration_1303470616581509130.md) | 2025-10-25 | 0 | 0 | 0 | 61 |
 
 ## Most Active Users
@@ -22,15 +22,15 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 1 | Linux Foundation Staff |
-| 2 | [swcurran](https://github.com/swcurran) | 1 | Lab Maintainer, TAC members, Project Maintainer |
+| 1 | [swcurran](https://github.com/swcurran) | 3 | Lab Maintainer, TAC members, Project Maintainer |
+| 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 1 | Linux Foundation Staff |
 | 3 | Pragya Jain | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [swcurran](https://github.com/swcurran) | 4 | Lab Maintainer, TAC members, Project Maintainer |
+| 1 | [swcurran](https://github.com/swcurran) | 6 | Lab Maintainer, TAC members, Project Maintainer |
 | 2 | Pragya Jain | 4 | — |
 | 3 | RMLearney | 3 | — |
 | 4 | Thiago Romano | 2 | — |
@@ -42,7 +42,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | PStLouis | 25 | Lab Maintainer, Project Maintainer |
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 18 | Linux Foundation Staff |
-| 3 | [swcurran](https://github.com/swcurran) | 15 | Lab Maintainer, TAC members, Project Maintainer |
+| 3 | [swcurran](https://github.com/swcurran) | 17 | Lab Maintainer, TAC members, Project Maintainer |
 | 4 | Timbl | 9 | — |
 | 5 | RMLearney | 8 | — |
 
@@ -51,7 +51,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | PStLouis | 166 | Lab Maintainer, Project Maintainer |
-| 2 | [swcurran](https://github.com/swcurran) | 110 | Lab Maintainer, TAC members, Project Maintainer |
+| 2 | [swcurran](https://github.com/swcurran) | 112 | Lab Maintainer, TAC members, Project Maintainer |
 | 3 | [jamshale](https://github.com/jamshale) | 86 | Project Maintainer |
 | 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 50 | Linux Foundation Staff |
 | 5 | friendlyfire137 | 37 | Project Maintainer |
@@ -60,7 +60,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 108 |
+| 2026 | 110 |
 | 2025 | 531 |
 | 2024 | 244 |
 
@@ -68,6 +68,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 2 |
 | 2026-11 | 3 |
 | 2026-10 | 12 |
 | 2026-09 | 1 |
@@ -100,6 +101,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-07 | 2 |
 | 2026-11-26 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-11 | 1 |

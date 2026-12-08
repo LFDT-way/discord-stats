@@ -5,7 +5,7 @@
 - **Channel ID:** 1502324614204752155
 - **Total Messages:** 93
 - **Last 30 Days:** 9
-- **Last 90 Days:** 17
+- **Last 90 Days:** 15
 - **Last 365 Days:** 93
 - **First Message:** 2026-05-08
 - **Last Message:** 2026-12-02
@@ -25,7 +25,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [OA](https://github.com/pv-sarvesh) | 7 | Lab Leader |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 5 | lfdt-ca, LFDT Staff |
-| 3 | Mukul | 3 | — |
+| 3 | Mukul | 1 | — |
 | 4 | [davidwboswell](https://github.com/davidwboswell) | 1 | lfdt-ca, LFDT Staff |
 | 5 | Zapperombie | 1 | — |
 

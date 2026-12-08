@@ -1,22 +1,22 @@
 # Guild Report: OpenWallet Foundation
 
 - **Guild ID:** 1022962884864643214
-- **Total Messages:** 9,848
-- **Last 30 Days:** 34
+- **Total Messages:** 9,853
+- **Last 30 Days:** 35
 - **Last 90 Days:** 368
-- **Last 365 Days:** 1,791 — [active users](users.md)
+- **Last 365 Days:** 1,794 — [active users](users.md)
 - **First Message:** 2022-09-23
-- **Last Message:** 2026-12-03
+- **Last Message:** 2026-12-07
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 3,976 | 20 | 300 | 1,247 | 2023-11-08 | 2026-12-01 |
-| [General](General/README.md) | 1,872 | 5 | 13 | 64 | 2022-09-23 | 2026-12-03 |
+| [Growth Projects](Growth_Projects/README.md) | 3,977 | 17 | 296 | 1,248 | 2023-11-08 | 2026-12-07 |
+| [General](General/README.md) | 1,874 | 7 | 15 | 66 | 2022-09-23 | 2026-12-07 |
 | [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,838 | 2 | 14 | 86 | 2022-09-28 | 2026-11-30 |
-| [Impact Projects](Impact_Projects/README.md) | 883 | 3 | 16 | 129 | 2024-09-26 | 2026-11-26 |
+| [Impact Projects](Impact_Projects/README.md) | 885 | 5 | 18 | 129 | 2024-09-26 | 2026-12-07 |
 | [Labs](Labs/README.md) | 863 | 4 | 22 | 256 | 2023-06-02 | 2026-11-25 |
 | [Archive](Archive/README.md) | 345 | 0 | 0 | 0 | 2022-09-23 | 2025-10-23 |
 | [Information](Information/README.md) | 71 | 0 | 3 | 3 | 2022-09-28 | 2026-11-05 |
@@ -28,17 +28,17 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 6 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 4 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 3 | ZeroEpoch | 4 | — |
-| 4 | [esplinr](https://github.com/esplinr) | 2 | — |
-| 5 | Jason | 2 | bifold maintainers, Project Maintainer |
+| 4 | [swcurran](https://github.com/swcurran) | 3 | Lab Maintainer, TAC members, Project Maintainer |
+| 5 | Eudo | 3 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 74 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 71 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | birte_lr | 61 | — |
 | 3 | [davidz25](https://github.com/davidz25) | 35 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | Cyril | 21 | — |
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,647 |
+| 2026 | 1,652 |
 | 2025 | 2,834 |
 | 2024 | 2,598 |
 | 2023 | 1,598 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 5 |
+| 2026-12 | 10 |
 | 2026-11 | 49 |
 | 2026-10 | 161 |
 | 2026-09 | 166 |
@@ -140,6 +140,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-07 | 5 |
 | 2026-12-03 | 1 |
 | 2026-12-01 | 4 |
 | 2026-11-30 | 1 |

@@ -3,42 +3,46 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670384539897876
-- **Total Messages:** 73
-- **Last 30 Days:** 0
-- **Last 90 Days:** 7
-- **Last 365 Days:** 38
+- **Total Messages:** 77
+- **Last 30 Days:** 4
+- **Last 90 Days:** 11
+- **Last 365 Days:** 42
 - **First Message:** 2025-09-27
-- **Last Message:** 2026-10-05
+- **Last Message:** 2026-12-07
 
 ## Most Active Users
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | [drummondreed](https://github.com/talltree) | 3 | Project Maintainer, ToIP |
+| 2 | lyn brooks | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [drummondreed](https://github.com/talltree) | 3 | Project Maintainer, ToIP |
+| 1 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
 | 2 | microbiocarly | 2 | Project Maintainer, ToIP |
 | 3 | Henk van Cann | 2 | Project Maintainer, ToIP |
+| 4 | lyn brooks | 1 | Project Maintainer, ToIP |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [drummondreed](https://github.com/talltree) | 17 | Project Maintainer, ToIP |
+| 1 | [drummondreed](https://github.com/talltree) | 20 | Project Maintainer, ToIP |
 | 2 | microbiocarly | 7 | Project Maintainer, ToIP |
 | 3 | Henk van Cann | 6 | Project Maintainer, ToIP |
 | 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 6 | Lab Leader |
-| 5 | Adligo | 1 | — |
+| 5 | lyn brooks | 1 | Project Maintainer, ToIP |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [drummondreed](https://github.com/talltree) | 28 | Project Maintainer, ToIP |
+| 1 | [drummondreed](https://github.com/talltree) | 31 | Project Maintainer, ToIP |
 | 2 | Henk van Cann | 17 | Project Maintainer, ToIP |
 | 3 | microbiocarly | 12 | Project Maintainer, ToIP |
 | 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 6 | Lab Leader |
@@ -48,13 +52,14 @@ _No activity in this period._
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 38 |
+| 2026 | 42 |
 | 2025 | 35 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 4 |
 | 2026-10 | 7 |
 | 2026-08 | 5 |
 | 2026-07 | 5 |
@@ -72,6 +77,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-07 | 4 |
 | 2026-10-05 | 7 |
 | 2026-08-20 | 2 |
 | 2026-08-17 | 1 |

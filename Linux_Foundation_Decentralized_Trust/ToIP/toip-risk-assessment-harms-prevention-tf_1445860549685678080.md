@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1445860549685678080
-- **Total Messages:** 174
-- **Last 30 Days:** 17
-- **Last 90 Days:** 69
-- **Last 365 Days:** 170
+- **Total Messages:** 178
+- **Last 30 Days:** 21
+- **Last 90 Days:** 73
+- **Last 365 Days:** 174
 - **First Message:** 2025-12-03
-- **Last Message:** 2026-12-04
+- **Last Message:** 2026-12-08
 
 ## Most Active Users
 
@@ -16,27 +16,28 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 13 | Lab Leader |
-| 2 | Nicky H | 3 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 14 | Lab Leader |
+| 2 | Nicky H | 5 | Project Maintainer, ToIP |
 | 3 | stevevitka | 1 | ToIP |
+| 4 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 43 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 44 | Lab Leader |
 | 2 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
-| 3 | Nicky H | 7 | Project Maintainer, ToIP |
+| 3 | Nicky H | 9 | Project Maintainer, ToIP |
 | 4 | stevevitka | 4 | ToIP |
-| 5 | [drummondreed](https://github.com/talltree) | 3 | Project Maintainer, ToIP |
+| 5 | [drummondreed](https://github.com/talltree) | 4 | Project Maintainer, ToIP |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 83 | Lab Leader |
-| 2 | Nicky H | 28 | Project Maintainer, ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 15 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 84 | Lab Leader |
+| 2 | Nicky H | 30 | Project Maintainer, ToIP |
+| 3 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
 | 4 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
 | 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 11 | Project Maintainer, ToIP |
 
@@ -44,9 +45,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 84 | Lab Leader |
-| 2 | Nicky H | 28 | Project Maintainer, ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 85 | Lab Leader |
+| 2 | Nicky H | 30 | Project Maintainer, ToIP |
+| 3 | [drummondreed](https://github.com/talltree) | 17 | Project Maintainer, ToIP |
 | 4 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
 | 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 11 | Project Maintainer, ToIP |
 
@@ -54,14 +55,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 160 |
+| 2026 | 164 |
 | 2025 | 14 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 3 |
+| 2026-12 | 7 |
 | 2026-11 | 24 |
 | 2026-10 | 35 |
 | 2026-09 | 7 |
@@ -77,6 +78,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-08 | 3 |
+| 2026-12-07 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-02 | 2 |
 | 2026-11-30 | 1 |

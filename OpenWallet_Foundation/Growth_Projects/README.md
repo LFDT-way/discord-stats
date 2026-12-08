@@ -2,12 +2,12 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1179453189368586260
-- **Total Messages in Category:** 3,976
-- **Last 30 Days:** 20
-- **Last 90 Days:** 300
-- **Last 365 Days:** 1,247
+- **Total Messages in Category:** 3,977
+- **Last 30 Days:** 17
+- **Last 90 Days:** 296
+- **Last 365 Days:** 1,248
 - **First Message:** 2023-11-08
-- **Last Message:** 2026-12-01
+- **Last Message:** 2026-12-07
 
 ## Channels in Category
 
@@ -16,9 +16,9 @@
 | [credo](credo_1179453305856991263.md) | 2026-10-25 | 0 | 20 | 132 | 1,106 |
 | [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 2 | 12 | 119 | 920 |
 | [multipaz](multipaz_1179828955717574707.md) | 2026-12-01 | 7 | 58 | 224 | 684 |
-| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 11 | 183 | 647 | 671 |
+| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 7 | 178 | 647 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
-| [askar](askar_1286299889961009293.md) | 2026-03-16 | 0 | 0 | 1 | 105 |
+| [askar](askar_1286299889961009293.md) | 2026-12-07 | 1 | 1 | 2 | 106 |
 | [owl](owl_1214965981470924911.md) | 2026-05-07 | 0 | 0 | 9 | 85 |
 | [vcx](vcx_1344319756324311123.md) | 2026-03-31 | 0 | 0 | 5 | 69 |
 | [didcomm-mediator-service](didcomm-mediator-service_1286300013365952583.md) | 2026-10-29 | 0 | 27 | 34 | 61 |
@@ -31,18 +31,18 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 5 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 1 | [davidz25](https://github.com/davidz25) | 4 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | [Mirko](https://github.com/cre8) | 3 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 3 | Jason | 2 | bifold maintainers, Project Maintainer |
-| 4 | Jonas Hoffmann (FU Berlin) | 2 | — |
-| 5 | thidalgo | 2 | — |
+| 4 | thidalgo | 2 | — |
+| 5 | Ever | 2 | multipaz maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 63 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | birte_lr | 61 | — |
+| 1 | birte_lr | 61 | — |
+| 2 | [Mirko](https://github.com/cre8) | 60 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 3 | [davidz25](https://github.com/davidz25) | 35 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | Cyril | 21 | — |
 | 5 | [esune](https://github.com/esune) | 16 | Project Maintainer |
@@ -71,7 +71,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,181 |
+| 2026 | 1,182 |
 | 2025 | 1,412 |
 | 2024 | 1,309 |
 | 2023 | 74 |
@@ -80,7 +80,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 5 |
 | 2026-11 | 33 |
 | 2026-10 | 142 |
 | 2026-09 | 129 |
@@ -123,6 +123,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-07 | 1 |
 | 2026-12-01 | 4 |
 | 2026-11-23 | 1 |
 | 2026-11-20 | 2 |

@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414671746065371186
-- **Total Messages:** 171
-- **Last 30 Days:** 2
-- **Last 90 Days:** 15
-- **Last 365 Days:** 141
+- **Total Messages:** 172
+- **Last 30 Days:** 3
+- **Last 90 Days:** 16
+- **Last 365 Days:** 142
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-04
+- **Last Message:** 2026-12-07
 
 ## Most Active Users
 
@@ -18,6 +18,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [firegod](https://github.com/wenjing) | 1 | Project Maintainer, ToIP |
 | 2 | microbiocarly | 1 | Project Maintainer, ToIP |
+| 3 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 
@@ -34,7 +35,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | microbiocarly | 41 | Project Maintainer, ToIP |
-| 2 | [drummondreed](https://github.com/talltree) | 21 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
 | 3 | [firegod](https://github.com/wenjing) | 15 | Project Maintainer, ToIP |
 | 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 10 | Lab Leader |
 | 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 10 | Project Maintainer, ToIP |
@@ -44,7 +45,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | microbiocarly | 48 | Project Maintainer, ToIP |
-| 2 | [drummondreed](https://github.com/talltree) | 27 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 28 | Project Maintainer, ToIP |
 | 3 | [firegod](https://github.com/wenjing) | 21 | Project Maintainer, ToIP |
 | 4 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
 | 5 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 10 | Lab Leader |
@@ -53,14 +54,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 130 |
+| 2026 | 131 |
 | 2025 | 41 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 1 |
+| 2026-12 | 2 |
 | 2026-11 | 9 |
 | 2026-10 | 2 |
 | 2026-09 | 3 |
@@ -80,6 +81,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-07 | 1 |
 | 2026-12-04 | 1 |
 | 2026-11-30 | 1 |
 | 2026-11-03 | 8 |

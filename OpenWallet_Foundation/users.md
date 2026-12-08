@@ -5,7 +5,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 120
-- **Messages (365d):** 1,785
+- **Messages (365d):** 1,788
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -24,8 +24,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 13 | davidejalexander | 29 | SIG member |
 | 14 | Thomas Tran | 27 | Lab Maintainer |
 | 15 | Timbl | 25 | — |
-| 16 | ai Igor | 24 | — |
-| 17 | [swcurran](https://github.com/swcurran) | 22 | Lab Maintainer, TAC members, Project Maintainer |
+| 16 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
+| 17 | ai Igor | 24 | — |
 | 18 | [VishnuSanal](https://github.com/VishnuSanal) | 19 | multipaz maintainer, Project Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | Graham | 18 | — |
@@ -67,34 +67,34 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 56 | akishiseki | 3 | — |
 | 57 | Hassan | 3 | — |
 | 58 | [Gavinok](https://github.com/Gavinok) | 3 | — |
-| 59 | mashukur.rahman | 3 | — |
-| 60 | LukeBC | 3 | — |
-| 61 | ai-Igor | 3 | — |
-| 62 | Muhammad Ahmer Khan | 3 | — |
-| 63 | [alexander.shenshin](https://github.com/AlexanderShenshin) | 3 | Lab Maintainer |
-| 64 | marnix | 3 | — |
-| 65 | darrello | 3 | — |
-| 66 | [Sai Ranjit](https://github.com/sairanjit) | 3 | — |
-| 67 | [cvarjao](https://github.com/cvarjao) | 3 | bifold maintainers, Project Maintainer |
-| 68 | Alan poon | 3 | — |
-| 69 | André Engelhorn | 3 | — |
-| 70 | Bilal | 2 | — |
-| 71 | [esplinr](https://github.com/esplinr) | 2 | — |
-| 72 | Maticus | 2 | — |
-| 73 | Micah Peltier | 2 | — |
-| 74 | mobappdev | 2 | — |
-| 75 | Pratik | 2 | — |
-| 76 | Soloshade | 2 | — |
-| 77 | Gordito Ancestral | 2 | — |
-| 78 | Akshay Kurhekar | 2 | — |
-| 79 | nerio | 2 | — |
-| 80 | Thilina Senarath | 2 | — |
-| 81 | Harsh | 2 | — |
-| 82 | José Puma | 2 | — |
-| 83 | Jim Ezesinachi | 2 | — |
-| 84 | Thomas T | 2 | — |
-| 85 | KrishNa | 2 | — |
-| 86 | Damignos | 2 | — |
+| 59 | Eudo | 3 | — |
+| 60 | mashukur.rahman | 3 | — |
+| 61 | LukeBC | 3 | — |
+| 62 | ai-Igor | 3 | — |
+| 63 | Muhammad Ahmer Khan | 3 | — |
+| 64 | [alexander.shenshin](https://github.com/AlexanderShenshin) | 3 | Lab Maintainer |
+| 65 | marnix | 3 | — |
+| 66 | darrello | 3 | — |
+| 67 | [Sai Ranjit](https://github.com/sairanjit) | 3 | — |
+| 68 | [cvarjao](https://github.com/cvarjao) | 3 | bifold maintainers, Project Maintainer |
+| 69 | Alan poon | 3 | — |
+| 70 | André Engelhorn | 3 | — |
+| 71 | Bilal | 2 | — |
+| 72 | [esplinr](https://github.com/esplinr) | 2 | — |
+| 73 | Maticus | 2 | — |
+| 74 | Micah Peltier | 2 | — |
+| 75 | mobappdev | 2 | — |
+| 76 | Pratik | 2 | — |
+| 77 | Soloshade | 2 | — |
+| 78 | Gordito Ancestral | 2 | — |
+| 79 | Akshay Kurhekar | 2 | — |
+| 80 | nerio | 2 | — |
+| 81 | Thilina Senarath | 2 | — |
+| 82 | Harsh | 2 | — |
+| 83 | José Puma | 2 | — |
+| 84 | Jim Ezesinachi | 2 | — |
+| 85 | Thomas T | 2 | — |
+| 86 | KrishNa | 2 | — |
 | 87 | ademait | 2 | — |
 | 88 | tume2104 | 1 | — |
 | 89 | Sagara | 1 | Project Maintainer |
@@ -109,12 +109,12 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 98 | Siva | 1 | — |
 | 99 | Pankti | 1 | — |
 | 100 | Nahuel_NP | 1 | — |
-| 101 | Jessie | 1 | — |
-| 102 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
-| 103 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
-| 104 | anil.helvaci \| GMT +3 | 1 | — |
-| 105 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
-| 106 | Eudo | 1 | — |
+| 101 | Selix | 1 | — |
+| 102 | Jessie | 1 | — |
+| 103 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
+| 104 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
+| 105 | anil.helvaci \| GMT +3 | 1 | — |
+| 106 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
 | 107 | rosterbyte | 1 | — |
 | 108 | Alisson-Dev-Zolvency | 1 | — |
 | 109 | Daev Mithran | 1 | — |
