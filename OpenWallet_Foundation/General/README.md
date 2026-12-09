@@ -3,7 +3,7 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1022962884864643218
 - **Total Messages in Category:** 1,874
-- **Last 30 Days:** 7
+- **Last 30 Days:** 5
 - **Last 90 Days:** 15
 - **Last 365 Days:** 66
 - **First Message:** 2022-09-23
@@ -14,8 +14,8 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome-landing](welcome-landing_1022962884864643219.md) | 2026-07-30 | 0 | 0 | 1 | 1,077 |
-| [general](general_1023188132042133574.md) | 2026-12-07 | 5 | 12 | 53 | 385 |
-| [introductions](introductions_1023219299902570589.md) | 2026-11-08 | 1 | 1 | 3 | 100 |
+| [general](general_1023188132042133574.md) | 2026-12-07 | 4 | 12 | 53 | 385 |
+| [introductions](introductions_1023219299902570589.md) | 2026-11-08 | 0 | 1 | 3 | 100 |
 | [community-connect](community-connect_1022965117362634855.md) | 2025-10-25 | 0 | 0 | 0 | 90 |
 | [ideas-and-feedback](ideas-and-feedback_1022962884864643221.md) | 2025-11-11 | 0 | 0 | 0 | 54 |
 | [eudi-wallet-multistakeholder](eudi-wallet-multistakeholder_1128703082289692702.md) | 2024-10-09 | 0 | 0 | 0 | 50 |
@@ -34,8 +34,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | ZeroEpoch | 3 | — |
-| 2 | Eudo | 2 | — |
+| 1 | Eudo | 2 | — |
+| 2 | ZeroEpoch | 1 | — |
 | 3 | Selix | 1 | — |
 | 4 | Michael | 1 | — |
 

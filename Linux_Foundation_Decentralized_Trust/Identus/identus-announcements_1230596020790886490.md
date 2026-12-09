@@ -3,25 +3,28 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** Identus
 - **Channel ID:** 1230596020790886490
-- **Total Messages:** 30
-- **Last 30 Days:** 0
-- **Last 90 Days:** 7
-- **Last 365 Days:** 13
+- **Total Messages:** 32
+- **Last 30 Days:** 2
+- **Last 90 Days:** 9
+- **Last 365 Days:** 15
 - **First Message:** 2024-06-18
-- **Last Message:** 2026-10-20
+- **Last Message:** 2026-12-08
 
 ## Most Active Users
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | Yurii Shynbuiev | 1 | Identus Maintainer, Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Yurii Shynbuiev | 2 | Identus Maintainer, Project Maintainer |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
+| 1 | Yurii Shynbuiev | 3 | Identus Maintainer, Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
 | 3 | havy | 1 | Identus Maintainer, Project Maintainer |
 | 4 | jonbauer | 1 | Identus Maintainer, Project Maintainer |
 | 5 | pat_pat | 1 | Identus Maintainer, Project Maintainer |
@@ -30,8 +33,8 @@ _No activity in this period._
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Yurii Shynbuiev | 5 | Identus Maintainer, Project Maintainer |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
+| 1 | Yurii Shynbuiev | 6 | Identus Maintainer, Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
 | 3 | havy | 2 | Identus Maintainer, Project Maintainer |
 | 4 | pat_pat | 2 | Identus Maintainer, Project Maintainer |
 | 5 | jonbauer | 1 | Identus Maintainer, Project Maintainer |
@@ -41,16 +44,16 @@ _No activity in this period._
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Fay | 9 | Lab Leader |
-| 2 | Yurii Shynbuiev | 7 | Identus Maintainer, Project Maintainer |
-| 3 | havy | 4 | Identus Maintainer, Project Maintainer |
-| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
+| 2 | Yurii Shynbuiev | 8 | Identus Maintainer, Project Maintainer |
+| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 5 | lfdt-ca, LFDT Staff |
+| 4 | havy | 4 | Identus Maintainer, Project Maintainer |
 | 5 | essbante | 3 | — |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 13 |
+| 2026 | 15 |
 | 2025 | 3 |
 | 2024 | 14 |
 
@@ -58,6 +61,7 @@ _No activity in this period._
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 2 |
 | 2026-10 | 3 |
 | 2026-09 | 4 |
 | 2026-08 | 1 |
@@ -77,6 +81,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-08 | 2 |
 | 2026-10-20 | 2 |
 | 2026-10-13 | 1 |
 | 2026-09-30 | 1 |

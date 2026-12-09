@@ -4,7 +4,7 @@
 - **Category ID:** 905515688758751282
 - **Total Messages in Category:** 26,671
 - **Last 30 Days:** 12
-- **Last 90 Days:** 38
+- **Last 90 Days:** 34
 - **Last 365 Days:** 626
 - **First Message:** 2022-01-05
 - **Last Message:** 2026-12-03
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [firefly](firefly_928377875827154984.md) | 2026-12-03 | 12 | 21 | 108 | 25,528 |
-| [firefly-maintainers](firefly-maintainers_1151539141826322482.md) | 2026-09-15 | 0 | 17 | 518 | 973 |
+| [firefly-maintainers](firefly-maintainers_1151539141826322482.md) | 2026-09-15 | 0 | 13 | 518 | 973 |
 | [firefly-workshop](firefly-workshop_1063562168064282685.md) | 2025-08-28 | 0 | 0 | 0 | 169 |
 | [firefly-announcements](firefly-announcements_928380528422432769.md) | 2022-04-13 | 0 | 0 | 0 | 1 |
 
@@ -31,8 +31,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 14 | TAC member, Project Maintainer, Firefly Maintainer |
-| 2 | [SonicSwordcane](https://github.com/SupernaviX) | 13 | Project Maintainer, Firefly Maintainer |
+| 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 12 | TAC member, Project Maintainer, Firefly Maintainer |
+| 2 | [SonicSwordcane](https://github.com/SupernaviX) | 11 | Project Maintainer, Firefly Maintainer |
 | 3 | [Ry Jones](https://github.com/ryjones) | 8 | lfdt-ca, LFDT Staff |
 | 4 | [alexey_semenyuk](https://github.com/alex-semenyuk) | 2 | Project Maintainer, Firefly Maintainer |
 | 5 | 0xTemi Hardhek 🦀 | 1 | — |

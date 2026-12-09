@@ -4,7 +4,7 @@
 - **Category ID:** 1426221261826293800
 - **Total Messages in Category:** 37
 - **Last 30 Days:** 4
-- **Last 90 Days:** 19
+- **Last 90 Days:** 16
 - **Last 365 Days:** 35
 - **First Message:** 2025-11-05
 - **Last Message:** 2026-11-30
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [minokawa](minokawa_1426221491833409536.md) | 2026-11-30 | 4 | 19 | 35 | 37 |
+| [minokawa](minokawa_1426221491833409536.md) | 2026-11-30 | 4 | 16 | 35 | 37 |
 
 ## Most Active Users
 
@@ -28,8 +28,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Parisa Ataei](https://github.com/pataei) | 10 | Project Maintainer, Minokawa Maintainer |
-| 2 | [newton_meter (Kevin Millikin)](https://github.com/kmillikin) | 4 | TAC member, Project Maintainer, Minokawa Maintainer |
-| 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
+| 2 | [newton_meter (Kevin Millikin)](https://github.com/kmillikin) | 3 | TAC member, Project Maintainer, Minokawa Maintainer |
+| 3 | [Ry Jones](https://github.com/ryjones) | 2 | lfdt-ca, LFDT Staff |
 | 4 | Rodrigo Quelhas | 1 | — |
 
 ### Last 365 Days

@@ -4,8 +4,8 @@
 - **Category ID:** 1570380738673512528
 - **Total Messages in Category:** 490
 - **Last 30 Days:** 92
-- **Last 90 Days:** 139
-- **Last 365 Days:** 415
+- **Last 90 Days:** 129
+- **Last 365 Days:** 414
 - **First Message:** 2025-10-14
 - **Last Message:** 2026-12-04
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 8 | 27 | 303 | 378 |
+| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 8 | 17 | 302 | 378 |
 | [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-04 | 80 | 80 | 80 | 80 |
 | [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-11-20 | 4 | 32 | 32 | 32 |
 
@@ -33,8 +33,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 53 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 24 | TAC member, Project Maintainer, Fabric Maintainer |
+| 1 | [Ry Jones](https://github.com/ryjones) | 52 | lfdt-ca, LFDT Staff |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 21 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | [arner](https://github.com/arner) | 15 | Project Maintainer, Fabric Maintainer |
 | 4 | Storm1289 | 12 | — |
 | 5 | Siddhartha | 10 | — |

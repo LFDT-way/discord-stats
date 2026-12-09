@@ -4,7 +4,7 @@
 - **Category ID:** 1498775901532454942
 - **Total Messages in Category:** 49
 - **Last 30 Days:** 6
-- **Last 90 Days:** 12
+- **Last 90 Days:** 11
 - **Last 365 Days:** 49
 - **First Message:** 2026-05-11
 - **Last Message:** 2026-12-04
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [lineth-general](lineth-general_1498775958080065746.md) | 2026-12-04 | 6 | 12 | 45 | 45 |
+| [lineth-general](lineth-general_1498775958080065746.md) | 2026-12-04 | 6 | 11 | 45 | 45 |
 | [lineth-announcements](lineth-announcements_1499425506439729262.md) | 2026-06-26 | 0 | 0 | 2 | 2 |
 | [lineth-dev](lineth-dev_1509343096457134142.md) | 2026-06-25 | 0 | 0 | 2 | 2 |
 
@@ -33,8 +33,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 8 | lfdt-ca, LFDT Staff |
 | 2 | Le Chiffre | 2 | — |
-| 3 | Zidan | 1 | — |
-| 4 | Coenie | 1 | — |
+| 3 | Coenie | 1 | — |
 
 ### Last 365 Days
 

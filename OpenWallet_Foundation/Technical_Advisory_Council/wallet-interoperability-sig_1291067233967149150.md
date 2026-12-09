@@ -3,22 +3,26 @@
 - **Guild:** OpenWallet Foundation
 - **Category:** Technical Advisory Council
 - **Channel ID:** 1291067233967149150
-- **Total Messages:** 204
-- **Last 30 Days:** 0
-- **Last 90 Days:** 0
-- **Last 365 Days:** 26
+- **Total Messages:** 205
+- **Last 30 Days:** 1
+- **Last 90 Days:** 1
+- **Last 365 Days:** 27
 - **First Message:** 2024-10-02
-- **Last Message:** 2026-06-01
+- **Last Message:** 2026-12-09
 
 ## Most Active Users
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | develicit | 1 | — |
 
 ### Last 90 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | develicit | 1 | — |
 
 ### Last 365 Days
 
@@ -28,7 +32,7 @@ _No activity in this period._
 | 2 | Jim St.Clair | 5 | SIG member |
 | 3 | [swcurran](https://github.com/swcurran) | 2 | Lab Maintainer, TAC members, Project Maintainer |
 | 4 | davidejalexander | 2 | SIG member |
-| 5 | Samuel | 1 | SIG member |
+| 5 | develicit | 1 | — |
 
 ### All Time
 
@@ -44,7 +48,7 @@ _No activity in this period._
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 26 |
+| 2026 | 27 |
 | 2025 | 144 |
 | 2024 | 34 |
 
@@ -52,6 +56,7 @@ _No activity in this period._
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-06 | 1 |
 | 2026-05 | 4 |
 | 2026-04 | 1 |
@@ -77,6 +82,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-09 | 1 |
 | 2026-06-01 | 1 |
 | 2026-05-18 | 1 |
 | 2026-05-14 | 1 |

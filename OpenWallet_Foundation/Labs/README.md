@@ -3,9 +3,9 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1108449719212048556
 - **Total Messages in Category:** 863
-- **Last 30 Days:** 4
+- **Last 30 Days:** 3
 - **Last 90 Days:** 22
-- **Last 365 Days:** 256
+- **Last 365 Days:** 250
 - **First Message:** 2023-06-02
 - **Last Message:** 2026-11-25
 
@@ -14,9 +14,9 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [tsp](tsp_1240339063618277467.md) | 2026-09-10 | 0 | 6 | 32 | 268 |
-| [mdoc-ts](mdoc-ts_1251180041124053052.md) | 2026-04-01 | 0 | 0 | 93 | 172 |
-| [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 60 | 80 |
-| [sd-jwt-general](sd-jwt-general_1180161138030284910.md) | 2026-11-08 | 1 | 1 | 1 | 71 |
+| [mdoc-ts](mdoc-ts_1251180041124053052.md) | 2026-04-01 | 0 | 0 | 88 | 172 |
+| [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 59 | 80 |
+| [sd-jwt-general](sd-jwt-general_1180161138030284910.md) | 2026-11-08 | 0 | 1 | 1 | 71 |
 | [oid4vc-ts](oid4vc-ts_1326616895453007933.md) | 2026-08-12 | 0 | 0 | 9 | 62 |
 | [vc-api](vc-api_1157008901020073994.md) | 2025-10-24 | 0 | 0 | 0 | 39 |
 | [sd-jwt-rust](sd-jwt-rust_1174382048400654457.md) | 2026-08-18 | 0 | 0 | 21 | 28 |
@@ -42,8 +42,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [esplinr](https://github.com/esplinr) | 2 | — |
-| 2 | ZeroEpoch | 1 | — |
-| 3 | [Mirko](https://github.com/cre8) | 1 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 2 | [Mirko](https://github.com/cre8) | 1 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 
 ### Last 90 Days
 
@@ -60,9 +59,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones, OWF](https://github.com/ryjones) | 62 | Linux Foundation Staff |
-| 2 | [Lukas.J.Han](https://github.com/lukasjhan) | 51 | Lab Maintainer |
-| 3 | [Timo Glastra](https://github.com/TimoGlastra) | 36 | credo maintainers, Project Maintainer |
-| 4 | Thomas Tran | 27 | Lab Maintainer |
+| 2 | [Lukas.J.Han](https://github.com/lukasjhan) | 47 | Lab Maintainer |
+| 3 | [Timo Glastra](https://github.com/TimoGlastra) | 35 | credo maintainers, Project Maintainer |
+| 4 | Thomas Tran | 26 | Lab Maintainer |
 | 5 | [Mirko](https://github.com/cre8) | 17 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 
 ### All Time

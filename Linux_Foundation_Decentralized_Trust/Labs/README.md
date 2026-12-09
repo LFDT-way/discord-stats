@@ -4,7 +4,7 @@
 - **Category ID:** 1536679010086555709
 - **Total Messages in Category:** 21,641
 - **Last 30 Days:** 74
-- **Last 90 Days:** 289
+- **Last 90 Days:** 288
 - **Last 365 Days:** 968
 - **First Message:** 2021-11-05
 - **Last Message:** 2026-12-07
@@ -24,7 +24,7 @@
 | [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-11-19 | 3 | 10 | 58 | 160 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 76 | 148 |
 | [labs-governance](labs-governance_1182026443006414898.md) | 2026-11-19 | 1 | 10 | 13 | 110 |
-| [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-03 | 2 | 19 | 100 | 100 |
+| [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-03 | 2 | 18 | 100 | 100 |
 | [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-02 | 9 | 15 | 93 | 93 |
 | [fablo](fablo_1109190949394989127.md) | 2026-10-20 | 0 | 2 | 12 | 88 |
 | [general](general_988569914266775662.md) | 2026-07-30 | 0 | 0 | 10 | 72 |

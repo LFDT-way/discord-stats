@@ -81,26 +81,26 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 70 | Abacus | 1 | — |
 | 71 | sycramore | 1 | — |
 | 72 | Vijaya Bhasker Gandla | 1 | — |
-| 73 | Luke | 1 | — |
-| 74 | Kaartik Bhushan | 1 | — |
-| 75 | Vn | 1 | — |
-| 76 | arun | 1 | — |
-| 77 | Jim St.Clair | 1 | — |
-| 78 | Jappie | 1 | — |
-| 79 | [mikelodder](https://github.com/mikelodder) | 1 | — |
-| 80 | Ayush | 1 | — |
-| 81 | Jeffrey C. Rombough | 1 | — |
-| 82 | Rockster | 1 | — |
-| 83 | shauryaneel13 | 1 | — |
-| 84 | asxeem | 1 | — |
-| 85 | beafn28 | 1 | — |
-| 86 | manishtiwari | 1 | — |
-| 87 | Thomas Joshi | 1 | — |
-| 88 | Prince | 1 | — |
-| 89 | Jonutella | 1 | — |
-| 90 | rockpaperdev | 1 | — |
-| 91 | Arkariun | 1 | — |
-| 92 | Th3g3ntl3man1 | 1 | — |
+| 73 | Kaartik Bhushan | 1 | — |
+| 74 | Vn | 1 | — |
+| 75 | arun | 1 | — |
+| 76 | Jim St.Clair | 1 | — |
+| 77 | Jappie | 1 | — |
+| 78 | [mikelodder](https://github.com/mikelodder) | 1 | — |
+| 79 | Ayush | 1 | — |
+| 80 | Jeffrey C. Rombough | 1 | — |
+| 81 | Rockster | 1 | — |
+| 82 | shauryaneel13 | 1 | — |
+| 83 | asxeem | 1 | — |
+| 84 | beafn28 | 1 | — |
+| 85 | manishtiwari | 1 | — |
+| 86 | Thomas Joshi | 1 | — |
+| 87 | Prince | 1 | — |
+| 88 | Jonutella | 1 | — |
+| 89 | rockpaperdev | 1 | — |
+| 90 | Arkariun | 1 | — |
+| 91 | Th3g3ntl3man1 | 1 | — |
+| 92 | VedantGoyal | 1 | — |
 | 93 | T-P | 1 | — |
 | 94 | matu3ba | 1 | — |
 | 95 | ramuiruri | 1 | — |

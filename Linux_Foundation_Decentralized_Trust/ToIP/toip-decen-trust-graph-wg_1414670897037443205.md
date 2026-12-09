@@ -5,8 +5,8 @@
 - **Channel ID:** 1414670897037443205
 - **Total Messages:** 499
 - **Last 30 Days:** 26
-- **Last 90 Days:** 97
-- **Last 365 Days:** 370
+- **Last 90 Days:** 91
+- **Last 365 Days:** 369
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-08
 
@@ -26,8 +26,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 28 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 27 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 26 | Lab Leader |
+| 2 | [drummondreed](https://github.com/talltree) | 23 | Project Maintainer, ToIP |
 | 3 | Nicky H | 11 | Project Maintainer, ToIP |
 | 4 | microbiocarly | 5 | Project Maintainer, ToIP |
 | 5 | [firegod](https://github.com/wenjing) | 5 | Project Maintainer, ToIP |
@@ -37,7 +37,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 139 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 115 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 114 | Project Maintainer, ToIP |
 | 3 | Nicky H | 37 | Project Maintainer, ToIP |
 | 4 | microbiocarly | 15 | Project Maintainer, ToIP |
 | 5 | stevevitka | 14 | ToIP |

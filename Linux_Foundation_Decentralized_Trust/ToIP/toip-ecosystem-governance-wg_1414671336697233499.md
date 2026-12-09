@@ -5,7 +5,7 @@
 - **Channel ID:** 1414671336697233499
 - **Total Messages:** 277
 - **Last 30 Days:** 13
-- **Last 90 Days:** 161
+- **Last 90 Days:** 158
 - **Last 365 Days:** 263
 - **First Message:** 2025-09-30
 - **Last Message:** 2026-12-04
@@ -23,8 +23,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | microbiocarly | 58 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 56 | Lab Leader |
+| 1 | microbiocarly | 56 | Project Maintainer, ToIP |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 55 | Lab Leader |
 | 3 | [Ry Jones](https://github.com/ryjones) | 23 | lfdt-ca, LFDT Staff |
 | 4 | Manthan | 21 | — |
 | 5 | lyn brooks | 2 | Project Maintainer, ToIP |

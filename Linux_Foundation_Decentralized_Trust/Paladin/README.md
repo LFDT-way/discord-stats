@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1430941644034670794
-- **Total Messages in Category:** 1,786
-- **Last 30 Days:** 73
-- **Last 90 Days:** 141
-- **Last 365 Days:** 496
+- **Total Messages in Category:** 1,792
+- **Last 30 Days:** 78
+- **Last 90 Days:** 147
+- **Last 365 Days:** 502
 - **First Message:** 2024-07-08
-- **Last Message:** 2026-12-07
+- **Last Message:** 2026-12-08
 
 ## Channels in Category
 
@@ -16,7 +16,7 @@
 | [paladin](paladin_1303371167020879903.md) | 2026-11-02 | 0 | 7 | 62 | 636 |
 | [paladin-maintainers](paladin-maintainers_1332404027052392488.md) | 2026-12-01 | 1 | 5 | 116 | 508 |
 | [zeto](zeto_1259800071185367040.md) | 2026-09-04 | 0 | 0 | 19 | 326 |
-| [paladin-java-sdk](paladin-java-sdk_1513571876708810834.md) | 2026-12-07 | 52 | 109 | 233 | 233 |
+| [paladin-java-sdk](paladin-java-sdk_1513571876708810834.md) | 2026-12-08 | 57 | 115 | 239 | 239 |
 | [paladin-general](paladin-general_1430941784610963538.md) | 2026-11-25 | 20 | 20 | 59 | 65 |
 | [paladin-release](paladin-release_1435984838388875284.md) | 2026-06-25 | 0 | 0 | 6 | 17 |
 | [paladin-announce](paladin-announce_1430941736460484638.md) | 2026-06-25 | 0 | 0 | 1 | 1 |
@@ -27,18 +27,18 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | divyam-jha | 30 | — |
+| 1 | divyam-jha | 31 | — |
 | 2 | [Matthew Whitehead](https://github.com/matthew1001) | 24 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
-| 4 | [Anna McAllister](https://github.com/annamcallister) | 8 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 3 | [Anna McAllister](https://github.com/annamcallister) | 12 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 4 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | divyam-jha | 56 | — |
+| 1 | divyam-jha | 58 | — |
 | 2 | [Matthew Whitehead](https://github.com/matthew1001) | 55 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [Anna McAllister](https://github.com/annamcallister) | 14 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 3 | [Anna McAllister](https://github.com/annamcallister) | 18 | Paladin Maintainer, Project Maintainer, Lab Leader |
 | 4 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
 | 5 | gurbaj08 | 3 | — |
 
@@ -47,8 +47,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Matthew Whitehead](https://github.com/matthew1001) | 168 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 2 | divyam-jha | 135 | — |
-| 3 | [Anna McAllister](https://github.com/annamcallister) | 60 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 2 | divyam-jha | 137 | — |
+| 3 | [Anna McAllister](https://github.com/annamcallister) | 64 | Paladin Maintainer, Project Maintainer, Lab Leader |
 | 4 | [Ry Jones](https://github.com/ryjones) | 55 | lfdt-ca, LFDT Staff |
 | 5 | [jimthematrix](https://github.com/jimthematrix) | 11 | Lab Leader, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 
@@ -57,16 +57,16 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Matthew Whitehead](https://github.com/matthew1001) | 290 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 2 | [Anna McAllister](https://github.com/annamcallister) | 192 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 2 | [Anna McAllister](https://github.com/annamcallister) | 196 | Paladin Maintainer, Project Maintainer, Lab Leader |
 | 3 | [jimthematrix](https://github.com/jimthematrix) | 168 | Lab Leader, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 4 | [Ry Jones](https://github.com/ryjones) | 137 | lfdt-ca, LFDT Staff |
-| 5 | divyam-jha | 135 | — |
+| 5 | divyam-jha | 137 | — |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 458 |
+| 2026 | 464 |
 | 2025 | 1,056 |
 | 2024 | 272 |
 
@@ -74,7 +74,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 6 |
+| 2026-12 | 12 |
 | 2026-11 | 78 |
 | 2026-10 | 33 |
 | 2026-09 | 37 |
@@ -109,6 +109,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-08 | 6 |
 | 2026-12-07 | 3 |
 | 2026-12-01 | 3 |
 | 2026-11-26 | 4 |

@@ -4,7 +4,7 @@
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,201
 - **Last 30 Days:** 26
-- **Last 90 Days:** 154
+- **Last 90 Days:** 153
 - **Last 365 Days:** 1,488
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-07
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-11-17 | 6 | 16 | 310 | 537 |
 | [hiero-general](hiero-general_1289954446712770600.md) | 2026-11-16 | 2 | 15 | 251 | 303 |
-| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-07 | 5 | 49 | 162 | 221 |
+| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-07 | 5 | 48 | 162 | 221 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 4 | 16 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
@@ -57,7 +57,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 49 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 48 | lfdt-ca, LFDT Staff |
 | 2 | [Daniel Marvin](https://github.com/danielmarv) | 16 | Project Maintainer, Hiero maintainer |
 | 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 12 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
