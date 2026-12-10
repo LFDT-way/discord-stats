@@ -2,10 +2,10 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1331657844193231030
-- **Total Messages in Category:** 438
-- **Last 30 Days:** 17
-- **Last 90 Days:** 24
-- **Last 365 Days:** 166
+- **Total Messages in Category:** 440
+- **Last 30 Days:** 19
+- **Last 90 Days:** 26
+- **Last 365 Days:** 168
 - **First Message:** 2025-01-23
 - **Last Message:** 2026-12-09
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [credebl](credebl_1331657363161219082.md) | 2026-12-09 | 6 | 13 | 112 | 294 |
+| [credebl](credebl_1331657363161219082.md) | 2026-12-09 | 8 | 15 | 114 | 296 |
 | [credebl-maintainers](credebl-maintainers_1354091009813905488.md) | 2026-12-08 | 11 | 11 | 50 | 69 |
 | [credebl-platform](credebl-platform_1354090545043210362.md) | 2025-09-30 | 0 | 0 | 0 | 61 |
 | [credebl-announcement](credebl-announcement_1354090474654404660.md) | 2026-04-09 | 0 | 0 | 4 | 14 |
@@ -24,21 +24,21 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ajay Jadhav](https://github.com/ajile-in) | 5 | Credebl maintainer, Project Maintainer |
+| 1 | [Ajay Jadhav](https://github.com/ajile-in) | 6 | Credebl maintainer, Project Maintainer |
 | 2 | amitthosare | 4 | Credebl maintainer, Project Maintainer |
 | 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
-| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
-| 5 | Ankita | 1 | Credebl maintainer, Project Maintainer |
+| 4 | Hitarth | 2 | — |
+| 5 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | amitthosare | 9 | Credebl maintainer, Project Maintainer |
-| 2 | [Ajay Jadhav](https://github.com/ajile-in) | 6 | Credebl maintainer, Project Maintainer |
+| 2 | [Ajay Jadhav](https://github.com/ajile-in) | 7 | Credebl maintainer, Project Maintainer |
 | 3 | [Ry Jones](https://github.com/ryjones) | 4 | lfdt-ca, LFDT Staff |
-| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
-| 5 | Ankita | 2 | Credebl maintainer, Project Maintainer |
+| 4 | Hitarth | 2 | — |
+| 5 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 
 ### Last 365 Days
 
@@ -47,8 +47,8 @@
 | 1 | amitthosare | 32 | Credebl maintainer, Project Maintainer |
 | 2 | Ankita | 21 | Credebl maintainer, Project Maintainer |
 | 3 | PriyanshuZone | 19 | — |
-| 4 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
-| 5 | tsheringgyeltshen | 13 | — |
+| 4 | [Ajay Jadhav](https://github.com/ajile-in) | 13 | Credebl maintainer, Project Maintainer |
+| 5 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
 
 ### All Time
 
@@ -57,21 +57,21 @@
 | 1 | amitthosare | 62 | Credebl maintainer, Project Maintainer |
 | 2 | KrishNa | 53 | Credebl maintainer, Project Maintainer |
 | 3 | [Ry Jones](https://github.com/ryjones) | 47 | lfdt-ca, LFDT Staff |
-| 4 | [Ajay Jadhav](https://github.com/ajile-in) | 41 | Credebl maintainer, Project Maintainer |
+| 4 | [Ajay Jadhav](https://github.com/ajile-in) | 42 | Credebl maintainer, Project Maintainer |
 | 5 | Ankita | 34 | Credebl maintainer, Project Maintainer |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 162 |
+| 2026 | 164 |
 | 2025 | 276 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 10 |
+| 2026-12 | 12 |
 | 2026-11 | 7 |
 | 2026-10 | 5 |
 | 2026-09 | 3 |
@@ -99,7 +99,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 3 |
 | 2026-12-08 | 5 |
 | 2026-12-07 | 1 |
 | 2026-12-02 | 3 |

@@ -2,19 +2,19 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1022962884864643218
-- **Total Messages in Category:** 1,874
+- **Total Messages in Category:** 1,875
 - **Last 30 Days:** 5
-- **Last 90 Days:** 15
-- **Last 365 Days:** 66
+- **Last 90 Days:** 16
+- **Last 365 Days:** 67
 - **First Message:** 2022-09-23
-- **Last Message:** 2026-12-07
+- **Last Message:** 2026-12-09
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome-landing](welcome-landing_1022962884864643219.md) | 2026-07-30 | 0 | 0 | 1 | 1,077 |
-| [general](general_1023188132042133574.md) | 2026-12-07 | 4 | 12 | 53 | 385 |
+| [general](general_1023188132042133574.md) | 2026-12-09 | 4 | 13 | 54 | 386 |
 | [introductions](introductions_1023219299902570589.md) | 2026-11-08 | 0 | 1 | 3 | 100 |
 | [community-connect](community-connect_1022965117362634855.md) | 2025-10-25 | 0 | 0 | 0 | 90 |
 | [ideas-and-feedback](ideas-and-feedback_1022962884864643221.md) | 2025-11-11 | 0 | 0 | 0 | 54 |
@@ -34,20 +34,19 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Eudo | 2 | — |
-| 2 | ZeroEpoch | 1 | — |
-| 3 | Selix | 1 | — |
-| 4 | Michael | 1 | — |
+| 1 | Eudo | 3 | — |
+| 2 | Selix | 1 | — |
+| 3 | Michael | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | ZeroEpoch | 3 | — |
-| 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 2 | Linux Foundation Staff |
-| 3 | Ginga | 2 | — |
-| 4 | [drummondreed](https://github.com/talltree) | 2 | — |
-| 5 | Eudo | 2 | — |
+| 1 | Eudo | 3 | — |
+| 2 | ZeroEpoch | 3 | — |
+| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 2 | Linux Foundation Staff |
+| 4 | Ginga | 2 | — |
+| 5 | [drummondreed](https://github.com/talltree) | 2 | — |
 
 ### Last 365 Days
 
@@ -57,7 +56,7 @@
 | 2 | [Mirko](https://github.com/cre8) | 10 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 3 | sirawt | 8 | — |
 | 4 | [drummondreed](https://github.com/talltree) | 8 | — |
-| 5 | ZeroEpoch | 3 | — |
+| 5 | Eudo | 3 | — |
 
 ### All Time
 
@@ -73,7 +72,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 50 |
+| 2026 | 51 |
 | 2025 | 150 |
 | 2024 | 226 |
 | 2023 | 842 |
@@ -83,7 +82,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 3 |
+| 2026-12 | 4 |
 | 2026-11 | 5 |
 | 2026-10 | 3 |
 | 2026-09 | 4 |
@@ -139,6 +138,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-09 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-03 | 1 |
 | 2026-11-12 | 1 |

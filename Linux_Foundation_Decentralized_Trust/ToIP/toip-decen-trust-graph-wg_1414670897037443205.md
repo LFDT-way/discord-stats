@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 499
-- **Last 30 Days:** 26
+- **Total Messages:** 500
+- **Last 30 Days:** 27
 - **Last 90 Days:** 91
 - **Last 365 Days:** 369
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-08
+- **Last Message:** 2026-12-09
 
 ## Most Active Users
 
@@ -18,9 +18,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 9 | Project Maintainer, ToIP |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 8 | Lab Leader |
-| 3 | Skvjold | 2 | — |
-| 4 | Mateus Sousa | 2 | — |
-| 5 | Nicky H | 2 | Project Maintainer, ToIP |
+| 3 | Nicky H | 3 | Project Maintainer, ToIP |
+| 4 | Skvjold | 2 | — |
+| 5 | Mateus Sousa | 2 | — |
 
 ### Last 90 Days
 
@@ -28,9 +28,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 26 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 23 | Project Maintainer, ToIP |
-| 3 | Nicky H | 11 | Project Maintainer, ToIP |
+| 3 | Nicky H | 12 | Project Maintainer, ToIP |
 | 4 | microbiocarly | 5 | Project Maintainer, ToIP |
-| 5 | [firegod](https://github.com/wenjing) | 5 | Project Maintainer, ToIP |
+| 5 | [firegod](https://github.com/wenjing) | 4 | Project Maintainer, ToIP |
 
 ### Last 365 Days
 
@@ -48,7 +48,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 165 | Project Maintainer, ToIP |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 145 | Lab Leader |
-| 3 | Nicky H | 40 | Project Maintainer, ToIP |
+| 3 | Nicky H | 41 | Project Maintainer, ToIP |
 | 4 | Jonathan Bellack | 16 | Project Maintainer, ToIP |
 | 5 | microbiocarly | 15 | Project Maintainer, ToIP |
 
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 357 |
+| 2026 | 358 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 7 |
+| 2026-12 | 8 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,6 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-09 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-06 | 1 |

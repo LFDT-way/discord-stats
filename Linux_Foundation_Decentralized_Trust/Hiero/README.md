@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
-- **Total Messages in Category:** 2,201
-- **Last 30 Days:** 26
+- **Total Messages in Category:** 2,204
+- **Last 30 Days:** 29
 - **Last 90 Days:** 153
-- **Last 365 Days:** 1,488
+- **Last 365 Days:** 1,490
 - **First Message:** 2024-09-11
-- **Last Message:** 2026-12-07
+- **Last Message:** 2026-12-10
 
 ## Channels in Category
 
@@ -17,7 +17,7 @@
 | [hiero-general](hiero-general_1289954446712770600.md) | 2026-11-16 | 2 | 15 | 251 | 303 |
 | [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-07 | 5 | 48 | 162 | 221 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
-| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 4 | 16 | 108 | 172 |
+| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 4 | 13 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
 | [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 2 | 40 | 108 |
 | [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 7 | 77 | 77 |
@@ -25,7 +25,7 @@
 | [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 4 | 60 | 65 |
 | [hiero-hackers](hiero-hackers_1471877661856104649.md) | 2026-12-07 | 3 | 23 | 56 | 56 |
 | [hiero-sdk-js](hiero-sdk-js_1337424656138899537.md) | 2026-11-21 | 3 | 5 | 34 | 37 |
-| [hiero-enterprise-java](hiero-enterprise-java_1370373361942663178.md) | 2026-08-10 | 0 | 0 | 32 | 34 |
+| [hiero-enterprise-java](hiero-enterprise-java_1370373361942663178.md) | 2026-12-10 | 3 | 3 | 35 | 37 |
 | [hiero-sdk-rust](hiero-sdk-rust_1400196736244518982.md) | 2026-09-07 | 0 | 0 | 32 | 32 |
 | [heka-identity-platform](heka-identity-platform_1474117589692317823.md) | 2026-05-18 | 0 | 0 | 31 | 31 |
 | [hiero-did-sdk-python](hiero-did-sdk-python_1339549374782378027.md) | 2026-09-17 | 0 | 4 | 15 | 27 |
@@ -38,7 +38,7 @@
 | [hiero-gfi](hiero-gfi_1466829260919673056.md) | 2026-02-12 | 0 | 0 | 9 | 9 |
 | [hiero-sdk-v3-playground](hiero-sdk-v3-playground_1441095054944112710.md) | 2026-06-25 | 0 | 0 | 4 | 6 |
 | [hiero-sdk-tck](hiero-sdk-tck_1336034637310464031.md) | 2025-04-29 | 0 | 0 | 0 | 4 |
-| [hedera-dev-announcements-xp](hedera-dev-announcements-xp_1444905832025423892.md) | 2025-12-09 | 0 | 0 | 1 | 2 |
+| [hedera-dev-announcements-xp](hedera-dev-announcements-xp_1444905832025423892.md) | 2025-12-09 | 0 | 0 | 0 | 2 |
 | [hiero-sdk-swift](hiero-sdk-swift_1337424716238946344.md) | 2025-03-06 | 0 | 0 | 0 | 1 |
 
 ## Most Active Users
@@ -57,10 +57,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 48 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 46 | lfdt-ca, LFDT Staff |
 | 2 | [Daniel Marvin](https://github.com/danielmarv) | 16 | Project Maintainer, Hiero maintainer |
 | 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
-| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 12 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 11 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 5 | [Roger](https://github.com/rbarker-dev) | 11 | Project Maintainer, Hiero maintainer |
 
 ### Last 365 Days
@@ -71,7 +71,7 @@
 | 2 | [JessicaG](https://github.com/jwagantall) | 174 | lfdt-ca, LFDT Staff |
 | 3 | Ang | 107 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 54 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
-| 5 | [Roger](https://github.com/rbarker-dev) | 51 | Project Maintainer, Hiero maintainer |
+| 5 | [Roger](https://github.com/rbarker-dev) | 50 | Project Maintainer, Hiero maintainer |
 
 ### All Time
 
@@ -87,7 +87,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,468 |
+| 2026 | 1,471 |
 | 2025 | 709 |
 | 2024 | 24 |
 
@@ -95,7 +95,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 5 |
+| 2026-12 | 8 |
 | 2026-11 | 32 |
 | 2026-10 | 82 |
 | 2026-09 | 53 |
@@ -127,6 +127,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-10 | 3 |
 | 2026-12-07 | 4 |
 | 2026-12-01 | 1 |
 | 2026-11-30 | 3 |

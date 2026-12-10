@@ -4,7 +4,7 @@
 - **Category ID:** 1108449719212048556
 - **Total Messages in Category:** 863
 - **Last 30 Days:** 3
-- **Last 90 Days:** 22
+- **Last 90 Days:** 16
 - **Last 365 Days:** 250
 - **First Message:** 2023-06-02
 - **Last Message:** 2026-11-25
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [tsp](tsp_1240339063618277467.md) | 2026-09-10 | 0 | 6 | 32 | 268 |
+| [tsp](tsp_1240339063618277467.md) | 2026-09-10 | 0 | 0 | 32 | 268 |
 | [mdoc-ts](mdoc-ts_1251180041124053052.md) | 2026-04-01 | 0 | 0 | 88 | 172 |
 | [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 59 | 80 |
 | [sd-jwt-general](sd-jwt-general_1180161138030284910.md) | 2026-11-08 | 0 | 1 | 1 | 71 |
@@ -49,10 +49,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 5 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | Manthan | 5 | — |
-| 3 | [firegod](https://github.com/wenjing) | 3 | — |
-| 4 | [esplinr](https://github.com/esplinr) | 2 | — |
-| 5 | [swcurran](https://github.com/swcurran) | 2 | Lab Maintainer, TAC members, Project Maintainer |
+| 2 | [esplinr](https://github.com/esplinr) | 2 | — |
+| 3 | [swcurran](https://github.com/swcurran) | 2 | Lab Maintainer, TAC members, Project Maintainer |
+| 4 | Manthan | 2 | — |
+| 5 | [Ry Jones, OWF](https://github.com/ryjones) | 2 | Linux Foundation Staff |
 
 ### Last 365 Days
 

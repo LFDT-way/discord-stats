@@ -1,10 +1,10 @@
 # Guild Report: Post-Quantum Cryptography Alliance
 
 - **Guild ID:** 1202723482224295936
-- **Total Messages:** 4,635
-- **Last 30 Days:** 28
-- **Last 90 Days:** 178
-- **Last 365 Days:** 1,100 — [active users](users.md)
+- **Total Messages:** 4,637
+- **Last 30 Days:** 30
+- **Last 90 Days:** 180
+- **Last 365 Days:** 1,099 — [active users](users.md)
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-09
 - **Role Holders:** [inactivity roster](role_holders.md)
@@ -13,9 +13,9 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,669 | 14 | 105 | 853 | 2024-02-03 | 2026-12-07 |
-| [Welcome](Welcome/README.md) | 529 | 11 | 50 | 146 | 2024-02-01 | 2026-12-09 |
-| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 289 | 0 | 17 | 73 | 2024-02-03 | 2026-11-02 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,669 | 14 | 105 | 852 | 2024-02-03 | 2026-12-07 |
+| [Welcome](Welcome/README.md) | 530 | 12 | 51 | 145 | 2024-02-01 | 2026-12-09 |
+| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 290 | 1 | 18 | 74 | 2024-02-03 | 2026-12-09 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 53 | 2 | 5 | 15 | 2025-05-06 | 2026-12-01 |
 | [Uncategorized](Uncategorized/README.md) | 11 | 0 | 0 | 6 | 2024-02-03 | 2026-05-18 |
@@ -30,9 +30,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 8 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | Celso Arruda | 3 | — |
-| 3 | Manuel Echepares | 2 | — |
-| 4 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
-| 5 | [Matthias Kannwischer](https://github.com/mkannwischer) | 2 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | Brenewal | 2 | — |
+| 4 | Manuel Echepares | 2 | — |
+| 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
 
 ### Last 90 Days
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,009 |
+| 2026 | 1,011 |
 | 2025 | 2,683 |
 | 2024 | 944 |
 | 2023 | 3 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 8 |
+| 2026-12 | 10 |
 | 2026-11 | 57 |
 | 2026-10 | 62 |
 | 2026-09 | 109 |
@@ -125,7 +125,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 3 |
 | 2026-12-07 | 3 |
 | 2026-12-04 | 1 |
 | 2026-12-02 | 1 |

@@ -5,20 +5,20 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 121
-- **Messages (365d):** 1,789
+- **Messages (365d):** 1,784
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 375 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 123 | Linux Foundation Staff |
+| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 122 | Linux Foundation Staff |
 | 4 | Cyril | 116 | — |
 | 5 | [davidz25](https://github.com/davidz25) | 116 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 6 | [Lukas.J.Han](https://github.com/lukasjhan) | 63 | Lab Maintainer |
 | 7 | [Timo Glastra](https://github.com/TimoGlastra) | 62 | credo maintainers, Project Maintainer |
 | 8 | birte_lr | 61 | — |
 | 9 | espuni | 45 | — |
-| 10 | RMLearney | 32 | — |
+| 10 | RMLearney | 33 | — |
 | 11 | PStLouis | 31 | Lab Maintainer, Project Maintainer |
 | 12 | thidalgo | 31 | — |
 | 13 | davidejalexander | 27 | SIG member |
@@ -28,21 +28,21 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 17 | ai Igor | 24 | — |
 | 18 | [VishnuSanal](https://github.com/VishnuSanal) | 22 | multipaz maintainer, Project Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
-| 20 | Graham | 18 | — |
-| 21 | kukgini | 18 | — |
-| 22 | [bryce-mcmath](https://github.com/bryce-mcmath) | 18 | bifold maintainers, Project Maintainer |
-| 23 | [GenAris](https://github.com/genaris) | 15 | credo maintainers, Project Maintainer |
-| 24 | diegoz (OpenMobileHub, Multipaz) | 15 | Lab Maintainer, multipaz maintainer |
-| 25 | Manthan | 15 | — |
-| 26 | [firegod](https://github.com/wenjing) | 14 | — |
-| 27 | [jamshale](https://github.com/jamshale) | 12 | Project Maintainer |
-| 28 | Sodium | 12 | — |
-| 29 | Amine | 11 | — |
-| 30 | Jason | 11 | bifold maintainers, Project Maintainer |
-| 31 | MostafaGamal | 11 | — |
-| 32 | Jonas Hoffmann (FU Berlin) | 10 | — |
-| 33 | [gmulhearn](https://github.com/gmulhearn) | 9 | vcx maintainer, Project Maintainer |
-| 34 | Thiago Romano | 9 | — |
+| 20 | kukgini | 18 | — |
+| 21 | [bryce-mcmath](https://github.com/bryce-mcmath) | 18 | bifold maintainers, Project Maintainer |
+| 22 | Graham | 17 | — |
+| 23 | diegoz (OpenMobileHub, Multipaz) | 15 | Lab Maintainer, multipaz maintainer |
+| 24 | Manthan | 15 | — |
+| 25 | [firegod](https://github.com/wenjing) | 14 | — |
+| 26 | [GenAris](https://github.com/genaris) | 14 | credo maintainers, Project Maintainer |
+| 27 | Sodium | 12 | — |
+| 28 | Amine | 11 | — |
+| 29 | Jason | 11 | bifold maintainers, Project Maintainer |
+| 30 | [jamshale](https://github.com/jamshale) | 11 | Project Maintainer |
+| 31 | Jonas Hoffmann (FU Berlin) | 10 | — |
+| 32 | [gmulhearn](https://github.com/gmulhearn) | 9 | vcx maintainer, Project Maintainer |
+| 33 | Thiago Romano | 9 | — |
+| 34 | MostafaGamal | 9 | — |
 | 35 | [drummondreed](https://github.com/talltree) | 9 | — |
 | 36 | Jim St.Clair | 8 | SIG member |
 | 37 | Samuel | 8 | SIG member |
@@ -61,13 +61,13 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 50 | ZeroEpoch | 5 | — |
 | 51 | Ginga | 5 | — |
 | 52 | geertdoornbos | 4 | — |
-| 53 | [amanji](https://github.com/amanji) | 4 | — |
+| 53 | Eudo | 4 | — |
 | 54 | [Daniel Marvin](https://github.com/danielmarv) | 4 | — |
 | 55 | aaron | 4 | — |
 | 56 | akishiseki | 3 | — |
 | 57 | Hassan | 3 | — |
 | 58 | [Gavinok](https://github.com/Gavinok) | 3 | — |
-| 59 | Eudo | 3 | — |
+| 59 | [amanji](https://github.com/amanji) | 3 | — |
 | 60 | mashukur.rahman | 3 | — |
 | 61 | LukeBC | 3 | — |
 | 62 | ai-Igor | 3 | — |

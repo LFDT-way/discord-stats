@@ -6,7 +6,7 @@
 - **Total Messages:** 2
 - **Last 30 Days:** 0
 - **Last 90 Days:** 0
-- **Last 365 Days:** 1
+- **Last 365 Days:** 0
 - **First Message:** 2025-12-01
 - **Last Message:** 2025-12-09
 
@@ -22,9 +22,7 @@ _No activity in this period._
 
 ### Last 365 Days
 
-| Rank | User | Messages | Roles |
-| ---: | :--- | ---: | :--- |
-| 1 | [Roger](https://github.com/rbarker-dev) | 1 | Project Maintainer, Hiero maintainer |
+_No activity in this period._
 
 ### All Time
 

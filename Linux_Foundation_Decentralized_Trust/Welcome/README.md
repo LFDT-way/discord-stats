@@ -2,10 +2,10 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 948958931512873030
-- **Total Messages in Category:** 14,194
-- **Last 30 Days:** 19
-- **Last 90 Days:** 89
-- **Last 365 Days:** 335
+- **Total Messages in Category:** 14,196
+- **Last 30 Days:** 20
+- **Last 90 Days:** 91
+- **Last 365 Days:** 336
 - **First Message:** 2022-03-03
 - **Last Message:** 2026-12-09
 
@@ -14,12 +14,12 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome](welcome_948959099842883654.md) | 2026-08-12 | 0 | 0 | 33 | 10,733 |
-| [general](general_1021077182501621830.md) | 2026-12-09 | 16 | 69 | 175 | 1,946 |
+| [general](general_1021077182501621830.md) | 2026-12-09 | 17 | 70 | 176 | 1,947 |
 | [job-postings](job-postings_1050607623566802984.md) | 2026-12-07 | 2 | 5 | 59 | 452 |
 | [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 13 | 421 |
-| [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 7 | 16 | 375 |
+| [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 7 | 15 | 375 |
 | [looking-for-work](looking-for-work_1061698556483883138.md) | 2026-10-27 | 0 | 1 | 26 | 192 |
-| [announcements](announcements_953133039372877844.md) | 2026-11-09 | 1 | 2 | 10 | 41 |
+| [announcements](announcements_953133039372877844.md) | 2026-12-09 | 1 | 3 | 11 | 42 |
 | [git-help](git-help_1098621099681513492.md) | 2026-10-19 | 0 | 1 | 3 | 34 |
 
 ## Most Active Users
@@ -29,8 +29,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 5 | lfdt-ca, LFDT Staff |
-| 2 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 3 | Project Maintainer, ToIP |
-| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
+| 3 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 3 | Project Maintainer, ToIP |
 | 4 | Sora Tanaka | 1 | — |
 | 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 1 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 
@@ -39,7 +39,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 15 | lfdt-ca, LFDT Staff |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 11 | lfdt-ca, LFDT Staff |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 13 | lfdt-ca, LFDT Staff |
 | 3 | Duan | 6 | — |
 | 4 | Rowan | 5 | — |
 | 5 | Vale | 4 | — |
@@ -48,8 +48,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 32 | lfdt-ca, LFDT Staff |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 30 | lfdt-ca, LFDT Staff |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 32 | lfdt-ca, LFDT Staff |
+| 2 | [Ry Jones](https://github.com/ryjones) | 32 | lfdt-ca, LFDT Staff |
 | 3 | varun | 15 | — |
 | 4 | Zion'sEarthlyPrince | 13 | — |
 | 5 | Duan | 6 | — |
@@ -60,7 +60,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Deleted User | 699 | — |
 | 2 | [Ry Jones](https://github.com/ryjones) | 459 | lfdt-ca, LFDT Staff |
-| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 444 | lfdt-ca, LFDT Staff |
+| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 446 | lfdt-ca, LFDT Staff |
 | 4 | tobytobias | 40 | — |
 | 5 | liger | 29 | — |
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 322 |
+| 2026 | 324 |
 | 2025 | 523 |
 | 2024 | 1,379 |
 | 2023 | 7,571 |
@@ -78,7 +78,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 6 |
+| 2026-12 | 8 |
 | 2026-11 | 22 |
 | 2026-10 | 34 |
 | 2026-09 | 28 |
@@ -141,7 +141,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 3 |
 | 2026-12-08 | 2 |
 | 2026-12-07 | 3 |
 | 2026-11-26 | 1 |

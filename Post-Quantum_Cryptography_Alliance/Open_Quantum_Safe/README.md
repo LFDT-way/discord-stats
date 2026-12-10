@@ -2,18 +2,18 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395822390083676
-- **Total Messages in Category:** 289
-- **Last 30 Days:** 0
-- **Last 90 Days:** 17
-- **Last 365 Days:** 73
+- **Total Messages in Category:** 290
+- **Last 30 Days:** 1
+- **Last 90 Days:** 18
+- **Last 365 Days:** 74
 - **First Message:** 2024-02-03
-- **Last Message:** 2026-11-02
+- **Last Message:** 2026-12-09
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [oqs-general](oqs-general_1203395992003678238.md) | 2026-11-02 | 0 | 17 | 66 | 274 |
+| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-09 | 1 | 18 | 67 | 275 |
 | [oqs-call](oqs-call_1214590815695933470.md) | 2026-06-13 | 0 | 0 | 7 | 13 |
 | [oqs-github](oqs-github_1214605403527184394.md) | 2024-12-23 | 0 | 0 | 0 | 2 |
 
@@ -21,7 +21,9 @@
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | Brenewal | 1 | — |
 
 ### Last 90 Days
 
@@ -31,7 +33,7 @@ _No activity in this period._
 | 2 | RGM-Core | 4 | — |
 | 3 | Silent58 | 3 | — |
 | 4 | Meerkatdev | 2 | — |
-| 5 | .ᙁᥱᥴtᥲɾᙅoᑯᥱɾ. | 1 | — |
+| 5 | Brenewal | 1 | — |
 
 ### Last 365 Days
 
@@ -41,7 +43,7 @@ _No activity in this period._
 | 2 | brent | 10 | — |
 | 3 | Ben | 6 | — |
 | 4 | θρπχι | 6 | — |
-| 5 | Loganaden | 6 | — |
+| 5 | Lv | 6 | — |
 
 ### All Time
 
@@ -57,7 +59,7 @@ _No activity in this period._
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 71 |
+| 2026 | 72 |
 | 2025 | 46 |
 | 2024 | 172 |
 
@@ -65,6 +67,7 @@ _No activity in this period._
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 5 |
 | 2026-10 | 3 |
 | 2026-09 | 9 |
@@ -100,6 +103,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-09 | 1 |
 | 2026-11-02 | 1 |
 | 2026-11-01 | 4 |
 | 2026-10-31 | 1 |

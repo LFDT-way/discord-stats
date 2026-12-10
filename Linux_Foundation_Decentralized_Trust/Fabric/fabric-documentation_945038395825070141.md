@@ -6,7 +6,7 @@
 - **Total Messages:** 274
 - **Last 30 Days:** 2
 - **Last 90 Days:** 2
-- **Last 365 Days:** 23
+- **Last 365 Days:** 22
 - **First Message:** 2022-03-16
 - **Last Message:** 2026-11-25
 
@@ -28,7 +28,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | JRM | 6 | — |
+| 1 | JRM | 5 | — |
 | 2 | ZenDox.X | 4 | — |
 | 3 | Ali | 4 | — |
 | 4 | [jtonline](https://github.com/jt-nti) | 4 | Project Maintainer, Fabric Maintainer |

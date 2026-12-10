@@ -5,8 +5,8 @@
 - **Channel ID:** 1414671863057223820
 - **Total Messages:** 68
 - **Last 30 Days:** 1
-- **Last 90 Days:** 15
-- **Last 365 Days:** 63
+- **Last 90 Days:** 14
+- **Last 365 Days:** 62
 - **First Message:** 2025-10-05
 - **Last Message:** 2026-11-30
 
@@ -22,7 +22,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [firegod](https://github.com/wenjing) | 8 | Project Maintainer, ToIP |
+| 1 | [firegod](https://github.com/wenjing) | 7 | Project Maintainer, ToIP |
 | 2 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
 
@@ -30,7 +30,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [drummondreed](https://github.com/talltree) | 28 | Project Maintainer, ToIP |
+| 1 | [drummondreed](https://github.com/talltree) | 27 | Project Maintainer, ToIP |
 | 2 | [firegod](https://github.com/wenjing) | 21 | Project Maintainer, ToIP |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 7 | Lab Leader |
 | 4 | microbiocarly | 4 | Project Maintainer, ToIP |

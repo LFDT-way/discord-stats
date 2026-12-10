@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1430941644034670794
 - **Total Messages in Category:** 1,792
-- **Last 30 Days:** 78
-- **Last 90 Days:** 147
-- **Last 365 Days:** 502
+- **Last 30 Days:** 73
+- **Last 90 Days:** 146
+- **Last 365 Days:** 497
 - **First Message:** 2024-07-08
 - **Last Message:** 2026-12-08
 
@@ -14,9 +14,9 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [paladin](paladin_1303371167020879903.md) | 2026-11-02 | 0 | 7 | 62 | 636 |
-| [paladin-maintainers](paladin-maintainers_1332404027052392488.md) | 2026-12-01 | 1 | 5 | 116 | 508 |
+| [paladin-maintainers](paladin-maintainers_1332404027052392488.md) | 2026-12-01 | 1 | 5 | 111 | 508 |
 | [zeto](zeto_1259800071185367040.md) | 2026-09-04 | 0 | 0 | 19 | 326 |
-| [paladin-java-sdk](paladin-java-sdk_1513571876708810834.md) | 2026-12-08 | 57 | 115 | 239 | 239 |
+| [paladin-java-sdk](paladin-java-sdk_1513571876708810834.md) | 2026-12-08 | 52 | 114 | 239 | 239 |
 | [paladin-general](paladin-general_1430941784610963538.md) | 2026-11-25 | 20 | 20 | 59 | 65 |
 | [paladin-release](paladin-release_1435984838388875284.md) | 2026-06-25 | 0 | 0 | 6 | 17 |
 | [paladin-announce](paladin-announce_1430941736460484638.md) | 2026-06-25 | 0 | 0 | 1 | 1 |
@@ -27,16 +27,16 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | divyam-jha | 31 | — |
-| 2 | [Matthew Whitehead](https://github.com/matthew1001) | 24 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [Anna McAllister](https://github.com/annamcallister) | 12 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 1 | divyam-jha | 28 | — |
+| 2 | [Matthew Whitehead](https://github.com/matthew1001) | 23 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 3 | [Anna McAllister](https://github.com/annamcallister) | 11 | Paladin Maintainer, Project Maintainer, Lab Leader |
 | 4 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | divyam-jha | 58 | — |
+| 1 | divyam-jha | 57 | — |
 | 2 | [Matthew Whitehead](https://github.com/matthew1001) | 55 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 3 | [Anna McAllister](https://github.com/annamcallister) | 18 | Paladin Maintainer, Project Maintainer, Lab Leader |
 | 4 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
@@ -46,9 +46,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Matthew Whitehead](https://github.com/matthew1001) | 168 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 1 | [Matthew Whitehead](https://github.com/matthew1001) | 164 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 2 | divyam-jha | 137 | — |
-| 3 | [Anna McAllister](https://github.com/annamcallister) | 64 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 3 | [Anna McAllister](https://github.com/annamcallister) | 63 | Paladin Maintainer, Project Maintainer, Lab Leader |
 | 4 | [Ry Jones](https://github.com/ryjones) | 55 | lfdt-ca, LFDT Staff |
 | 5 | [jimthematrix](https://github.com/jimthematrix) | 11 | Lab Leader, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 

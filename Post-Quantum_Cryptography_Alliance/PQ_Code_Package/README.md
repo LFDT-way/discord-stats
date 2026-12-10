@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 3,669
 - **Last 30 Days:** 14
 - **Last 90 Days:** 105
-- **Last 365 Days:** 853
+- **Last 365 Days:** 852
 - **First Message:** 2024-02-03
 - **Last Message:** 2026-12-07
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-07 | 3 | 12 | 348 | 2,206 |
+| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-07 | 3 | 12 | 347 | 2,206 |
 | [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-11-24 | 8 | 86 | 459 | 1,011 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
 | [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-07 | 3 | 7 | 43 | 177 |

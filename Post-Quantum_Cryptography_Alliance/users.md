@@ -5,7 +5,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Guild ID:** 1202723482224295936
 - **Active Users (365d):** 101
-- **Messages (365d):** 1,100
+- **Messages (365d):** 1,099
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -18,11 +18,11 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 7 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |
 | 8 | Ben | 13 | — |
 | 9 | brent | 13 | — |
-| 10 | hatz | 12 | — |
-| 11 | θρπχι | 12 | — |
+| 10 | θρπχι | 12 | — |
+| 11 | hatz | 11 | — |
 | 12 | Ishan | 10 | — |
 | 13 | Dadofpips | 9 | — |
-| 14 | Loganaden | 8 | — |
+| 14 | Lv | 8 | — |
 | 15 | Jarek Duda | 6 | — |
 | 16 | f15hr | 6 | — |
 | 17 | Lucifer | 5 | — |
@@ -51,17 +51,17 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 40 | Dhananjay | 3 | — |
 | 41 | isolinear | 3 | — |
 | 42 | Ahmed Mohammed Umar | 2 | — |
-| 43 | Daniella | 2 | — |
-| 44 | Ben Knill | 2 | — |
-| 45 | Marc1 | 2 | — |
-| 46 | shubham17 | 2 | — |
-| 47 | mjmalone | 2 | — |
-| 48 | Vishnu Ajith | 2 | — |
-| 49 | [Andreas Schade](https://github.com/san-zrl) | 2 | CBOM maintainer, Project Maintainer |
-| 50 | MK | 2 | — |
-| 51 | Tim | 2 | — |
-| 52 | Connor 🇺🇸 AF | 2 | — |
-| 53 | SAM | 2 | — |
+| 43 | Brenewal | 2 | — |
+| 44 | Daniella | 2 | — |
+| 45 | Ben Knill | 2 | — |
+| 46 | Marc1 | 2 | — |
+| 47 | shubham17 | 2 | — |
+| 48 | mjmalone | 2 | — |
+| 49 | Vishnu Ajith | 2 | — |
+| 50 | [Andreas Schade](https://github.com/san-zrl) | 2 | CBOM maintainer, Project Maintainer |
+| 51 | MK | 2 | — |
+| 52 | Tim | 2 | — |
+| 53 | Connor 🇺🇸 AF | 2 | — |
 | 54 | Deepak Chauhan | 2 | — |
 | 55 | graingert | 2 | — |
 | 56 | Spartan | 2 | — |

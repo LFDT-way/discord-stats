@@ -6,6 +6,6 @@ Per-guild Discord activity reports. Each guild has its own report one level down
 
 | Guild | Total Messages | Last 30 Days | Last 90 Days | Last 365 Days |
 | :--- | ---: | ---: | ---: | ---: |
-| [Linux Foundation Decentralized Trust](Linux_Foundation_Decentralized_Trust/README.md) | 169,967 | 1,032 | 2,752 | 11,409 |
-| [OpenWallet Foundation](OpenWallet_Foundation/README.md) | 9,864 | 43 | 369 | 1,795 |
-| [Post-Quantum Cryptography Alliance](Post-Quantum_Cryptography_Alliance/README.md) | 4,635 | 28 | 178 | 1,100 |
+| [Linux Foundation Decentralized Trust](Linux_Foundation_Decentralized_Trust/README.md) | 170,011 | 1,049 | 2,768 | 11,416 |
+| [OpenWallet Foundation](OpenWallet_Foundation/README.md) | 9,867 | 44 | 363 | 1,790 |
+| [Post-Quantum Cryptography Alliance](Post-Quantum_Cryptography_Alliance/README.md) | 4,637 | 30 | 180 | 1,099 |
