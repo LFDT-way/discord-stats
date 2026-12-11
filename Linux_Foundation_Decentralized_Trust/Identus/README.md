@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1226983696306012181
-- **Total Messages in Category:** 817
-- **Last 30 Days:** 4
-- **Last 90 Days:** 17
-- **Last 365 Days:** 108
+- **Total Messages in Category:** 819
+- **Last 30 Days:** 6
+- **Last 90 Days:** 19
+- **Last 365 Days:** 110
 - **First Message:** 2024-06-18
-- **Last Message:** 2026-12-08
+- **Last Message:** 2026-12-11
 
 ## Channels in Category
 
@@ -15,10 +15,10 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [sdk-ts](sdk-ts_1252629747389829152.md) | 2026-06-16 | 0 | 0 | 19 | 219 |
 | [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 0 | 213 |
-| [general](general_1252630735269925057.md) | 2026-12-03 | 2 | 5 | 68 | 195 |
+| [general](general_1252630735269925057.md) | 2026-12-10 | 3 | 6 | 69 | 196 |
 | [sdk-swift](sdk-swift_1252629844718649468.md) | 2025-07-18 | 0 | 0 | 0 | 65 |
 | [identus-faq](identus-faq_1252622748073853083.md) | 2025-11-29 | 0 | 0 | 0 | 46 |
-| [identus-announcements](identus-announcements_1230596020790886490.md) | 2026-12-08 | 2 | 9 | 15 | 32 |
+| [identus-announcements](identus-announcements_1230596020790886490.md) | 2026-12-11 | 3 | 10 | 16 | 33 |
 | [mediator](mediator_1252629675943919679.md) | 2026-07-07 | 0 | 0 | 3 | 22 |
 | [meeting-minutes](meeting-minutes_1252982706212438016.md) | 2025-06-18 | 0 | 0 | 0 | 12 |
 | [sdk-kmp](sdk-kmp_1252629800372408330.md) | 2026-09-28 | 0 | 3 | 3 | 9 |
@@ -31,16 +31,17 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Emil | 2 | — |
-| 2 | Yurii Shynbuiev | 1 | Identus Maintainer, Project Maintainer |
+| 2 | Yurii Shynbuiev | 2 | Identus Maintainer, Project Maintainer |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
+| 4 | Irix | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | jonbauer | 6 | Identus Maintainer, Project Maintainer |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
-| 3 | Yurii Shynbuiev | 3 | Identus Maintainer, Project Maintainer |
+| 2 | Yurii Shynbuiev | 4 | Identus Maintainer, Project Maintainer |
+| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
 | 4 | Emil | 2 | — |
 | 5 | havy | 1 | Identus Maintainer, Project Maintainer |
 
@@ -52,7 +53,7 @@
 | 2 | Prince Yarjack | 14 | — |
 | 3 | Zion'sEarthlyPrince | 11 | — |
 | 4 | Abhigyan | 9 | — |
-| 5 | Yurii Shynbuiev | 7 | Identus Maintainer, Project Maintainer |
+| 5 | Yurii Shynbuiev | 8 | Identus Maintainer, Project Maintainer |
 
 ### All Time
 
@@ -61,14 +62,14 @@
 | 1 | roberto | 169 | — |
 | 2 | jonbauer | 79 | Identus Maintainer, Project Maintainer |
 | 3 | havy | 60 | Identus Maintainer, Project Maintainer |
-| 4 | Yurii Shynbuiev | 57 | Identus Maintainer, Project Maintainer |
+| 4 | Yurii Shynbuiev | 58 | Identus Maintainer, Project Maintainer |
 | 5 | grokism | 55 | — |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 108 |
+| 2026 | 110 |
 | 2025 | 535 |
 | 2024 | 174 |
 
@@ -76,7 +77,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 6 |
 | 2026-10 | 4 |
 | 2026-09 | 9 |
 | 2026-08 | 18 |
@@ -110,6 +111,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-11 | 1 |
+| 2026-12-10 | 1 |
 | 2026-12-08 | 2 |
 | 2026-12-03 | 1 |
 | 2026-12-02 | 1 |

@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 500
-- **Last 30 Days:** 27
-- **Last 90 Days:** 91
-- **Last 365 Days:** 369
+- **Total Messages:** 503
+- **Last 30 Days:** 26
+- **Last 90 Days:** 94
+- **Last 365 Days:** 368
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-09
+- **Last Message:** 2026-12-10
 
 ## Most Active Users
 
@@ -16,21 +16,21 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [drummondreed](https://github.com/talltree) | 9 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 8 | Lab Leader |
-| 3 | Nicky H | 3 | Project Maintainer, ToIP |
-| 4 | Skvjold | 2 | — |
-| 5 | Mateus Sousa | 2 | — |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 8 | Lab Leader |
+| 2 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
+| 3 | stevevitka | 3 | ToIP |
+| 4 | Nicky H | 3 | Project Maintainer, ToIP |
+| 5 | Skvjold | 2 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 26 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 27 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 23 | Project Maintainer, ToIP |
 | 3 | Nicky H | 12 | Project Maintainer, ToIP |
-| 4 | microbiocarly | 5 | Project Maintainer, ToIP |
-| 5 | [firegod](https://github.com/wenjing) | 4 | Project Maintainer, ToIP |
+| 4 | stevevitka | 6 | ToIP |
+| 5 | microbiocarly | 5 | Project Maintainer, ToIP |
 
 ### Last 365 Days
 
@@ -39,31 +39,31 @@
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 139 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 114 | Project Maintainer, ToIP |
 | 3 | Nicky H | 37 | Project Maintainer, ToIP |
-| 4 | microbiocarly | 15 | Project Maintainer, ToIP |
-| 5 | stevevitka | 14 | ToIP |
+| 4 | stevevitka | 16 | ToIP |
+| 5 | microbiocarly | 15 | Project Maintainer, ToIP |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 165 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 145 | Lab Leader |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 146 | Lab Leader |
 | 3 | Nicky H | 41 | Project Maintainer, ToIP |
 | 4 | Jonathan Bellack | 16 | Project Maintainer, ToIP |
-| 5 | microbiocarly | 15 | Project Maintainer, ToIP |
+| 5 | stevevitka | 16 | ToIP |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 358 |
+| 2026 | 361 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 8 |
+| 2026-12 | 11 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,6 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-10 | 3 |
 | 2026-12-09 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-07 | 1 |

@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
 - **Total Messages in Category:** 19,703
-- **Last 30 Days:** 16
-- **Last 90 Days:** 55
-- **Last 365 Days:** 281
+- **Last 30 Days:** 14
+- **Last 90 Days:** 53
+- **Last 365 Days:** 280
 - **First Message:** 2021-11-07
 - **Last Message:** 2026-12-08
 
@@ -13,10 +13,10 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-12-08 | 9 | 27 | 128 | 10,177 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-08 | 9 | 25 | 128 | 10,177 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-12-02 | 1 | 16 | 28 | 1,646 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
-| [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 2 | 2 | 11 | 1,302 |
+| [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 0 | 2 | 11 | 1,302 |
 | [fabric-peer](fabric-peer_945037339170836501.md) | 2026-04-10 | 0 | 0 | 6 | 1,084 |
 | [fabric-private-chaincode](fabric-private-chaincode_943059293765267497.md) | 2026-08-14 | 0 | 0 | 28 | 1,075 |
 | [fabric-orderer](fabric-orderer_945037581500940298.md) | 2026-11-20 | 1 | 1 | 6 | 818 |
@@ -29,7 +29,7 @@
 | [fabric-certified-practitioner](fabric-certified-practitioner_1158754773026222130.md) | 2026-08-04 | 0 | 0 | 13 | 70 |
 | [fabric-code-reviews](fabric-code-reviews_960583805708664882.md) | 2026-09-24 | 0 | 1 | 3 | 41 |
 | [fabric-docs-i18n](fabric-docs-i18n_963703552352587786.md) | 2023-08-11 | 0 | 0 | 0 | 41 |
-| [fabric-announcements](fabric-announcements_941415351474880532.md) | 2026-02-25 | 0 | 0 | 2 | 15 |
+| [fabric-announcements](fabric-announcements_941415351474880532.md) | 2026-02-25 | 0 | 0 | 1 | 15 |
 | [fabric-hacktoberfest](fabric-hacktoberfest_1024609249927634997.md) | 2022-10-13 | 0 | 0 | 0 | 10 |
 
 ## Most Active Users
@@ -42,7 +42,7 @@
 | 2 | [davidwboswell](https://github.com/davidwboswell) | 2 | lfdt-ca, LFDT Staff |
 | 3 | S | 2 | — |
 | 4 | Vishva | 2 | — |
-| 5 | snowski555 | 2 | — |
+| 5 | [jtonline](https://github.com/jt-nti) | 1 | Project Maintainer, Fabric Maintainer |
 
 ### Last 90 Days
 
@@ -58,7 +58,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 36 | Project Maintainer, Fabric Maintainer |
+| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 35 | Project Maintainer, Fabric Maintainer |
 | 2 | Frank_The_Fish | 25 | Lab Leader |
 | 3 | [jtonline](https://github.com/jt-nti) | 21 | Project Maintainer, Fabric Maintainer |
 | 4 | JRM | 16 | — |

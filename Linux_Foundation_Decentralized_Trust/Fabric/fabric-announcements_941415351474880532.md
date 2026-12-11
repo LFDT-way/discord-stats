@@ -6,7 +6,7 @@
 - **Total Messages:** 15
 - **Last 30 Days:** 0
 - **Last 90 Days:** 0
-- **Last 365 Days:** 2
+- **Last 365 Days:** 1
 - **First Message:** 2022-06-17
 - **Last Message:** 2026-02-25
 
@@ -24,7 +24,7 @@ _No activity in this period._
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 2 | Project Maintainer, Fabric Maintainer |
+| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 1 | Project Maintainer, Fabric Maintainer |
 
 ### All Time
 

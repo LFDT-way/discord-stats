@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 863
 - **Last 30 Days:** 3
 - **Last 90 Days:** 16
-- **Last 365 Days:** 250
+- **Last 365 Days:** 245
 - **First Message:** 2023-06-02
 - **Last Message:** 2026-11-25
 
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [tsp](tsp_1240339063618277467.md) | 2026-09-10 | 0 | 0 | 32 | 268 |
 | [mdoc-ts](mdoc-ts_1251180041124053052.md) | 2026-04-01 | 0 | 0 | 88 | 172 |
-| [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 59 | 80 |
+| [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 55 | 80 |
 | [sd-jwt-general](sd-jwt-general_1180161138030284910.md) | 2026-11-08 | 0 | 1 | 1 | 71 |
 | [oid4vc-ts](oid4vc-ts_1326616895453007933.md) | 2026-08-12 | 0 | 0 | 9 | 62 |
 | [vc-api](vc-api_1157008901020073994.md) | 2025-10-24 | 0 | 0 | 0 | 39 |
@@ -31,7 +31,7 @@
 | [sd-jwt-kotlin](sd-jwt-kotlin_1108449794831159397.md) | 2024-06-24 | 0 | 0 | 0 | 7 |
 | [sd-jwt-python](sd-jwt-python_1108449835176169513.md) | 2025-03-10 | 0 | 0 | 0 | 5 |
 | [multiformat-vc-ios](multiformat-vc-ios_1199766370880069762.md) | 2024-02-05 | 0 | 0 | 0 | 3 |
-| [build-wallet-core](build-wallet-core_1268222388982775879.md) | 2025-12-10 | 0 | 0 | 1 | 2 |
+| [build-wallet-core](build-wallet-core_1268222388982775879.md) | 2025-12-10 | 0 | 0 | 0 | 2 |
 | [trs](trs_1379838543823900773.md) | 2025-06-04 | 0 | 0 | 0 | 2 |
 | [openid-federation-ts](openid-federation-ts_1326618196245221426.md) | 2025-10-23 | 0 | 0 | 0 | 2 |
 
@@ -61,7 +61,7 @@
 | 1 | [Ry Jones, OWF](https://github.com/ryjones) | 62 | Linux Foundation Staff |
 | 2 | [Lukas.J.Han](https://github.com/lukasjhan) | 47 | Lab Maintainer |
 | 3 | [Timo Glastra](https://github.com/TimoGlastra) | 35 | credo maintainers, Project Maintainer |
-| 4 | Thomas Tran | 26 | Lab Maintainer |
+| 4 | Thomas Tran | 24 | Lab Maintainer |
 | 5 | [Mirko](https://github.com/cre8) | 17 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 
 ### All Time

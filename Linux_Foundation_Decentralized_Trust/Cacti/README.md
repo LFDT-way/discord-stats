@@ -2,21 +2,21 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515538766254102
-- **Total Messages in Category:** 2,406
-- **Last 30 Days:** 35
+- **Total Messages in Category:** 2,407
+- **Last 30 Days:** 36
 - **Last 90 Days:** 59
-- **Last 365 Days:** 261
+- **Last 365 Days:** 262
 - **First Message:** 2021-11-11
-- **Last Message:** 2026-12-10
+- **Last Message:** 2026-12-11
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-10 | 34 | 54 | 199 | 1,842 |
+| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-11 | 35 | 55 | 200 | 1,843 |
 | [cacti-users](cacti-users_908379366650703943.md) | 2026-10-02 | 0 | 2 | 48 | 510 |
 | [cacti-resources](cacti-resources_908349711537299497.md) | 2026-04-03 | 0 | 0 | 1 | 26 |
-| [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-12-03 | 1 | 3 | 9 | 18 |
+| [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-12-03 | 1 | 2 | 9 | 18 |
 | [cacti-pull-requests](cacti-pull-requests_1430250991206400040.md) | 2025-11-14 | 0 | 0 | 0 | 6 |
 | [call-room](call-room_1468936160255410373.md) | 2026-02-05 | 0 | 0 | 4 | 4 |
 
@@ -29,16 +29,16 @@
 | 1 | [rafaelapb](https://github.com/RafaelAPB) | 11 | Project Maintainer, Cacti Maintainer |
 | 2 | AgrimTawani \| Cryptobazaar | 11 | — |
 | 3 | yash | 10 | — |
-| 4 | divyesh_exe | 3 | — |
+| 4 | divyesh_exe | 4 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [rafaelapb](https://github.com/RafaelAPB) | 21 | Project Maintainer, Cacti Maintainer |
+| 1 | [rafaelapb](https://github.com/RafaelAPB) | 20 | Project Maintainer, Cacti Maintainer |
 | 2 | AgrimTawani \| Cryptobazaar | 20 | — |
 | 3 | yash | 11 | — |
-| 4 | divyesh_exe | 3 | — |
+| 4 | divyesh_exe | 4 | — |
 | 5 | Humayun | 2 | — |
 
 ### Last 365 Days
@@ -65,7 +65,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 260 |
+| 2026 | 261 |
 | 2025 | 463 |
 | 2024 | 480 |
 | 2023 | 429 |
@@ -76,7 +76,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 13 |
+| 2026-12 | 14 |
 | 2026-11 | 27 |
 | 2026-10 | 13 |
 | 2026-09 | 7 |
@@ -141,6 +141,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-11 | 1 |
 | 2026-12-10 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-08 | 1 |

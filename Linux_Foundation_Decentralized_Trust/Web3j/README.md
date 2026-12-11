@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
-- **Total Messages in Category:** 1,447
-- **Last 30 Days:** 13
-- **Last 90 Days:** 72
-- **Last 365 Days:** 204
+- **Total Messages in Category:** 1,449
+- **Last 30 Days:** 15
+- **Last 90 Days:** 74
+- **Last 365 Days:** 205
 - **First Message:** 2024-01-11
-- **Last Message:** 2026-12-02
+- **Last Message:** 2026-12-10
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-01 | 10 | 67 | 153 | 900 |
-| [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-02 | 3 | 5 | 51 | 547 |
+| [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-10 | 5 | 7 | 52 | 549 |
 
 ## Most Active Users
 
@@ -24,9 +24,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | George Tebrean | 6 | Project Maintainer, Web3j Maintainer |
 | 2 | Morrison | 2 | — |
-| 3 | Saurav | 1 | — |
-| 4 | divyesh_exe | 1 | — |
-| 5 | Emil | 1 | — |
+| 3 | Irix | 1 | — |
+| 4 | Saurav | 1 | — |
+| 5 | divyesh_exe | 1 | — |
 
 ### Last 90 Days
 
@@ -62,7 +62,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 203 |
+| 2026 | 205 |
 | 2025 | 341 |
 | 2024 | 903 |
 
@@ -70,7 +70,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 3 |
+| 2026-12 | 5 |
 | 2026-11 | 11 |
 | 2026-10 | 38 |
 | 2026-09 | 27 |
@@ -109,6 +109,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-10 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-01 | 2 |
 | 2026-11-26 | 1 |

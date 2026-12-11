@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 948958931512873030
-- **Total Messages in Category:** 14,196
+- **Total Messages in Category:** 14,197
 - **Last 30 Days:** 20
-- **Last 90 Days:** 91
-- **Last 365 Days:** 336
+- **Last 90 Days:** 92
+- **Last 365 Days:** 333
 - **First Message:** 2022-03-03
-- **Last Message:** 2026-12-09
+- **Last Message:** 2026-12-10
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome](welcome_948959099842883654.md) | 2026-08-12 | 0 | 0 | 33 | 10,733 |
-| [general](general_1021077182501621830.md) | 2026-12-09 | 17 | 70 | 176 | 1,947 |
-| [job-postings](job-postings_1050607623566802984.md) | 2026-12-07 | 2 | 5 | 59 | 452 |
+| [general](general_1021077182501621830.md) | 2026-12-10 | 17 | 71 | 176 | 1,948 |
+| [job-postings](job-postings_1050607623566802984.md) | 2026-12-07 | 2 | 5 | 56 | 452 |
 | [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 13 | 421 |
 | [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 7 | 15 | 375 |
 | [looking-for-work](looking-for-work_1061698556483883138.md) | 2026-10-27 | 0 | 1 | 26 | 192 |
@@ -31,8 +31,8 @@
 | 1 | [Ry Jones](https://github.com/ryjones) | 5 | lfdt-ca, LFDT Staff |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
 | 3 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 3 | Project Maintainer, ToIP |
-| 4 | Sora Tanaka | 1 | — |
-| 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 1 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 4 | Irix | 1 | — |
+| 5 | Sora Tanaka | 1 | — |
 
 ### Last 90 Days
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 324 |
+| 2026 | 325 |
 | 2025 | 523 |
 | 2024 | 1,379 |
 | 2023 | 7,571 |
@@ -78,7 +78,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 8 |
+| 2026-12 | 9 |
 | 2026-11 | 22 |
 | 2026-10 | 34 |
 | 2026-09 | 28 |
@@ -141,6 +141,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-10 | 1 |
 | 2026-12-09 | 3 |
 | 2026-12-08 | 2 |
 | 2026-12-07 | 3 |

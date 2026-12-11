@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1570380738673512528
-- **Total Messages in Category:** 490
-- **Last 30 Days:** 92
-- **Last 90 Days:** 129
-- **Last 365 Days:** 414
+- **Total Messages in Category:** 492
+- **Last 30 Days:** 94
+- **Last 90 Days:** 131
+- **Last 365 Days:** 416
 - **First Message:** 2025-10-14
-- **Last Message:** 2026-12-04
+- **Last Message:** 2026-12-11
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 8 | 17 | 302 | 378 |
-| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-04 | 80 | 80 | 80 | 80 |
-| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-11-20 | 4 | 32 | 32 | 32 |
+| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-10 | 81 | 81 | 81 | 81 |
+| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-11 | 5 | 33 | 33 | 33 |
 
 ## Most Active Users
 
@@ -37,7 +37,7 @@
 | 2 | [Yoav Tock](https://github.com/tock-ibm) | 21 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | [arner](https://github.com/arner) | 15 | Project Maintainer, Fabric Maintainer |
 | 4 | Storm1289 | 12 | — |
-| 5 | Siddhartha | 10 | — |
+| 5 | Siddhartha | 11 | — |
 
 ### Last 365 Days
 
@@ -63,14 +63,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 403 |
+| 2026 | 405 |
 | 2025 | 87 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 5 |
+| 2026-12 | 7 |
 | 2026-11 | 87 |
 | 2026-10 | 14 |
 | 2026-09 | 42 |
@@ -90,6 +90,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-11 | 1 |
+| 2026-12-10 | 1 |
 | 2026-12-04 | 2 |
 | 2026-12-03 | 1 |
 | 2026-12-01 | 2 |

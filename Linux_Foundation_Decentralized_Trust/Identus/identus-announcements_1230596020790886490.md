@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** Identus
 - **Channel ID:** 1230596020790886490
-- **Total Messages:** 32
-- **Last 30 Days:** 2
-- **Last 90 Days:** 9
-- **Last 365 Days:** 15
+- **Total Messages:** 33
+- **Last 30 Days:** 3
+- **Last 90 Days:** 10
+- **Last 365 Days:** 16
 - **First Message:** 2024-06-18
-- **Last Message:** 2026-12-08
+- **Last Message:** 2026-12-11
 
 ## Most Active Users
 
@@ -16,14 +16,14 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Yurii Shynbuiev | 1 | Identus Maintainer, Project Maintainer |
+| 1 | Yurii Shynbuiev | 2 | Identus Maintainer, Project Maintainer |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Yurii Shynbuiev | 3 | Identus Maintainer, Project Maintainer |
+| 1 | Yurii Shynbuiev | 4 | Identus Maintainer, Project Maintainer |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
 | 3 | havy | 1 | Identus Maintainer, Project Maintainer |
 | 4 | jonbauer | 1 | Identus Maintainer, Project Maintainer |
@@ -33,7 +33,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Yurii Shynbuiev | 6 | Identus Maintainer, Project Maintainer |
+| 1 | Yurii Shynbuiev | 7 | Identus Maintainer, Project Maintainer |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
 | 3 | havy | 2 | Identus Maintainer, Project Maintainer |
 | 4 | pat_pat | 2 | Identus Maintainer, Project Maintainer |
@@ -43,8 +43,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Fay | 9 | Lab Leader |
-| 2 | Yurii Shynbuiev | 8 | Identus Maintainer, Project Maintainer |
+| 1 | Yurii Shynbuiev | 9 | Identus Maintainer, Project Maintainer |
+| 2 | Fay | 9 | Lab Leader |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 5 | lfdt-ca, LFDT Staff |
 | 4 | havy | 4 | Identus Maintainer, Project Maintainer |
 | 5 | essbante | 3 | — |
@@ -53,7 +53,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 15 |
+| 2026 | 16 |
 | 2025 | 3 |
 | 2024 | 14 |
 
@@ -61,7 +61,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 3 |
 | 2026-10 | 3 |
 | 2026-09 | 4 |
 | 2026-08 | 1 |
@@ -81,6 +81,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-11 | 1 |
 | 2026-12-08 | 2 |
 | 2026-10-20 | 2 |
 | 2026-10-13 | 1 |

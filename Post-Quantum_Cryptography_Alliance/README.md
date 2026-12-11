@@ -1,20 +1,20 @@
 # Guild Report: Post-Quantum Cryptography Alliance
 
 - **Guild ID:** 1202723482224295936
-- **Total Messages:** 4,637
-- **Last 30 Days:** 30
-- **Last 90 Days:** 180
-- **Last 365 Days:** 1,099 — [active users](users.md)
+- **Total Messages:** 4,640
+- **Last 30 Days:** 28
+- **Last 90 Days:** 182
+- **Last 365 Days:** 1,102 — [active users](users.md)
 - **First Message:** 2024-02-01
-- **Last Message:** 2026-12-09
+- **Last Message:** 2026-12-10
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,669 | 14 | 105 | 852 | 2024-02-03 | 2026-12-07 |
-| [Welcome](Welcome/README.md) | 530 | 12 | 51 | 145 | 2024-02-01 | 2026-12-09 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,671 | 11 | 106 | 854 | 2024-02-03 | 2026-12-10 |
+| [Welcome](Welcome/README.md) | 531 | 13 | 52 | 146 | 2024-02-01 | 2026-12-10 |
 | [Open Quantum Safe](Open_Quantum_Safe/README.md) | 290 | 1 | 18 | 74 | 2024-02-03 | 2026-12-09 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 53 | 2 | 5 | 15 | 2025-05-06 | 2026-12-01 |
@@ -28,7 +28,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 8 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 5 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | Celso Arruda | 3 | — |
 | 3 | Brenewal | 2 | — |
 | 4 | Manuel Echepares | 2 | — |
@@ -39,7 +39,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 55 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 29 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 28 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | θρπχι | 12 | — |
 | 4 | Hanno | 8 | PQ Code Package Maintainer |
 | 5 | Severus Snape | 6 | — |
@@ -51,7 +51,7 @@
 | 1 | Rod | 373 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 281 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 68 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 48 | LF Staff |
+| 4 | [RyJones](https://github.com/ryjones) | 49 | LF Staff |
 | 5 | Severus Snape | 23 | — |
 
 ### All Time
@@ -61,14 +61,14 @@
 | 1 | Rod | 1,325 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 1,167 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 413 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 323 | LF Staff |
+| 4 | [RyJones](https://github.com/ryjones) | 324 | LF Staff |
 | 5 | [Nigel Jones](https://github.com/planetf1) | 182 | PQ Code Package Maintainer, Project Maintainer |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,011 |
+| 2026 | 1,014 |
 | 2025 | 2,683 |
 | 2024 | 944 |
 | 2023 | 3 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 10 |
+| 2026-12 | 13 |
 | 2026-11 | 57 |
 | 2026-10 | 62 |
 | 2026-09 | 109 |
@@ -125,6 +125,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-10 | 3 |
 | 2026-12-09 | 3 |
 | 2026-12-07 | 3 |
 | 2026-12-04 | 1 |

@@ -6,7 +6,7 @@
 - **Total Messages:** 172
 - **Last 30 Days:** 3
 - **Last 90 Days:** 16
-- **Last 365 Days:** 138
+- **Last 365 Days:** 134
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-07
 
@@ -34,7 +34,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | microbiocarly | 40 | Project Maintainer, ToIP |
+| 1 | microbiocarly | 38 | Project Maintainer, ToIP |
 | 2 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
 | 3 | [firegod](https://github.com/wenjing) | 15 | Project Maintainer, ToIP |
 | 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 10 | Lab Leader |
