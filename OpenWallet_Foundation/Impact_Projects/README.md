@@ -3,9 +3,9 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1285999377751736443
 - **Total Messages in Category:** 885
-- **Last 30 Days:** 5
+- **Last 30 Days:** 4
 - **Last 90 Days:** 18
-- **Last 365 Days:** 125
+- **Last 365 Days:** 115
 - **First Message:** 2024-09-26
 - **Last Message:** 2026-12-07
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [aca-py](aca-py_1286299858994462842.md) | 2026-12-07 | 5 | 18 | 125 | 824 |
+| [aca-py](aca-py_1286299858994462842.md) | 2026-12-07 | 4 | 18 | 115 | 824 |
 | [acapy-did-registration](acapy-did-registration_1303470616581509130.md) | 2025-10-25 | 0 | 0 | 0 | 61 |
 
 ## Most Active Users
@@ -23,8 +23,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [swcurran](https://github.com/swcurran) | 3 | Lab Maintainer, TAC members, Project Maintainer |
-| 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 1 | Linux Foundation Staff |
-| 3 | Pragya Jain | 1 | — |
+| 2 | Pragya Jain | 1 | — |
 
 ### Last 90 Days
 
@@ -40,7 +39,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | PStLouis | 25 | Lab Maintainer, Project Maintainer |
+| 1 | PStLouis | 20 | Lab Maintainer, Project Maintainer |
 | 2 | [swcurran](https://github.com/swcurran) | 17 | Lab Maintainer, TAC members, Project Maintainer |
 | 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 17 | Linux Foundation Staff |
 | 4 | Timbl | 9 | — |

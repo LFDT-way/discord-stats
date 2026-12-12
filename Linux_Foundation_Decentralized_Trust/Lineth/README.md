@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1498775901532454942
 - **Total Messages in Category:** 50
-- **Last 30 Days:** 7
+- **Last 30 Days:** 5
 - **Last 90 Days:** 12
 - **Last 365 Days:** 50
 - **First Message:** 2026-05-11
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [lineth-general](lineth-general_1498775958080065746.md) | 2026-12-10 | 7 | 12 | 46 | 46 |
+| [lineth-general](lineth-general_1498775958080065746.md) | 2026-12-10 | 5 | 12 | 46 | 46 |
 | [lineth-announcements](lineth-announcements_1499425506439729262.md) | 2026-06-26 | 0 | 0 | 2 | 2 |
 | [lineth-dev](lineth-dev_1509343096457134142.md) | 2026-06-25 | 0 | 0 | 2 | 2 |
 
@@ -23,10 +23,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
-| 2 | Le Chiffre | 2 | — |
+| 1 | Le Chiffre | 2 | — |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 | 3 | Irix | 1 | — |
-| 4 | Coenie | 1 | — |
 
 ### Last 90 Days
 

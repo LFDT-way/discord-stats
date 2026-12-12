@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 440
 - **Last 30 Days:** 19
 - **Last 90 Days:** 26
-- **Last 365 Days:** 167
+- **Last 365 Days:** 166
 - **First Message:** 2025-01-23
 - **Last Message:** 2026-12-09
 
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [credebl](credebl_1331657363161219082.md) | 2026-12-09 | 8 | 15 | 113 | 296 |
-| [credebl-maintainers](credebl-maintainers_1354091009813905488.md) | 2026-12-08 | 11 | 11 | 50 | 69 |
+| [credebl-maintainers](credebl-maintainers_1354091009813905488.md) | 2026-12-08 | 11 | 11 | 49 | 69 |
 | [credebl-platform](credebl-platform_1354090545043210362.md) | 2025-09-30 | 0 | 0 | 0 | 61 |
 | [credebl-announcement](credebl-announcement_1354090474654404660.md) | 2026-04-09 | 0 | 0 | 4 | 14 |
 

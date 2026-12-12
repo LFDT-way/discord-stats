@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1155727691216076911
-- **Total Messages in Category:** 2,386
-- **Last 30 Days:** 1
-- **Last 90 Days:** 20
+- **Total Messages in Category:** 2,387
+- **Last 30 Days:** 2
+- **Last 90 Days:** 15
 - **Last 365 Days:** 108
 - **First Message:** 2023-09-10
-- **Last Message:** 2026-11-30
+- **Last Message:** 2026-12-12
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-11-30 | 1 | 4 | 70 | 1,961 |
-| [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 16 | 38 | 425 |
+| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 2 | 5 | 70 | 1,962 |
+| [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 10 | 38 | 425 |
 
 ## Most Active Users
 
@@ -23,22 +23,23 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Tuanlo123 | 1 | — |
+| 2 | noberto | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 6 | TAC member, Project Maintainer, Firefly Maintainer |
-| 2 | 0xTemi Hardhek 🦀 | 6 | — |
-| 3 | [SonicSwordcane](https://github.com/SupernaviX) | 4 | Project Maintainer, Firefly Maintainer |
-| 4 | snowski555 | 3 | — |
-| 5 | Tuanlo123 | 1 | — |
+| 2 | snowski555 | 3 | — |
+| 3 | 0xTemi Hardhek 🦀 | 3 | — |
+| 4 | Tuanlo123 | 1 | — |
+| 5 | noberto | 1 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 20 | Project Maintainer, Fabric Maintainer |
+| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 19 | Project Maintainer, Fabric Maintainer |
 | 2 | [Enrique Lacal](https://github.com/EnriqueL8) | 11 | TAC member, Project Maintainer, Firefly Maintainer |
 | 3 | [SonicSwordcane](https://github.com/SupernaviX) | 10 | Project Maintainer, Firefly Maintainer |
 | 4 | 0xTemi Hardhek 🦀 | 7 | — |
@@ -58,7 +59,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 92 |
+| 2026 | 93 |
 | 2025 | 767 |
 | 2024 | 1,224 |
 | 2023 | 303 |
@@ -67,6 +68,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 4 |
 | 2026-09 | 23 |
 | 2026-07 | 8 |
@@ -109,6 +111,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-12 | 1 |
 | 2026-11-30 | 1 |
 | 2026-11-10 | 3 |
 | 2026-09-16 | 5 |

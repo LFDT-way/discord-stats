@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1570380738673512528
 - **Total Messages in Category:** 492
-- **Last 30 Days:** 94
+- **Last 30 Days:** 93
 - **Last 90 Days:** 131
 - **Last 365 Days:** 416
 - **First Message:** 2025-10-14
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 8 | 17 | 302 | 378 |
 | [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-10 | 81 | 81 | 81 | 81 |
-| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-11 | 5 | 33 | 33 | 33 |
+| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-11 | 4 | 33 | 33 | 33 |
 
 ## Most Active Users
 

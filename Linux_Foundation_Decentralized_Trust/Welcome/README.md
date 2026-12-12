@@ -4,7 +4,7 @@
 - **Category ID:** 948958931512873030
 - **Total Messages in Category:** 14,197
 - **Last 30 Days:** 20
-- **Last 90 Days:** 92
+- **Last 90 Days:** 91
 - **Last 365 Days:** 333
 - **First Message:** 2022-03-03
 - **Last Message:** 2026-12-10
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome](welcome_948959099842883654.md) | 2026-08-12 | 0 | 0 | 33 | 10,733 |
-| [general](general_1021077182501621830.md) | 2026-12-10 | 17 | 71 | 176 | 1,948 |
+| [general](general_1021077182501621830.md) | 2026-12-10 | 17 | 70 | 176 | 1,948 |
 | [job-postings](job-postings_1050607623566802984.md) | 2026-12-07 | 2 | 5 | 56 | 452 |
 | [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 13 | 421 |
 | [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 7 | 15 | 375 |

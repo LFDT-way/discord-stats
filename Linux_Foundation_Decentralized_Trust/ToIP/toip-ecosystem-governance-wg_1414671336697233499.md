@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414671336697233499
-- **Total Messages:** 278
-- **Last 30 Days:** 14
-- **Last 90 Days:** 159
-- **Last 365 Days:** 263
+- **Total Messages:** 295
+- **Last 30 Days:** 31
+- **Last 90 Days:** 176
+- **Last 365 Days:** 276
 - **First Message:** 2025-09-30
-- **Last Message:** 2026-12-11
+- **Last Message:** 2026-12-12
 
 ## Most Active Users
 
@@ -16,15 +16,17 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 12 | Lab Leader |
-| 2 | Manthan | 2 | — |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 21 | Lab Leader |
+| 2 | microbiocarly | 7 | Project Maintainer, ToIP |
+| 3 | Manthan | 2 | — |
+| 4 | Eric Drury | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 56 | Lab Leader |
-| 2 | microbiocarly | 56 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 65 | Lab Leader |
+| 2 | microbiocarly | 63 | Project Maintainer, ToIP |
 | 3 | [Ry Jones](https://github.com/ryjones) | 23 | lfdt-ca, LFDT Staff |
 | 4 | Manthan | 21 | — |
 | 5 | lyn brooks | 2 | Project Maintainer, ToIP |
@@ -33,18 +35,18 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | microbiocarly | 89 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 82 | Lab Leader |
+| 1 | microbiocarly | 96 | Project Maintainer, ToIP |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 89 | Lab Leader |
 | 3 | [Ry Jones](https://github.com/ryjones) | 23 | lfdt-ca, LFDT Staff |
 | 4 | Manthan | 21 | — |
-| 5 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
+| 5 | [drummondreed](https://github.com/talltree) | 14 | Project Maintainer, ToIP |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | microbiocarly | 97 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 83 | Lab Leader |
+| 1 | microbiocarly | 104 | Project Maintainer, ToIP |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 92 | Lab Leader |
 | 3 | [Ry Jones](https://github.com/ryjones) | 23 | lfdt-ca, LFDT Staff |
 | 4 | Manthan | 21 | — |
 | 5 | [drummondreed](https://github.com/talltree) | 16 | Project Maintainer, ToIP |
@@ -53,14 +55,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 259 |
+| 2026 | 276 |
 | 2025 | 19 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 19 |
 | 2026-11 | 23 |
 | 2026-10 | 130 |
 | 2026-09 | 22 |
@@ -81,7 +83,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-11 | 1 |
+| 2026-12-12 | 2 |
+| 2026-12-11 | 16 |
 | 2026-12-04 | 1 |
 | 2026-11-25 | 2 |
 | 2026-11-19 | 2 |

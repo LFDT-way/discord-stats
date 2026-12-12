@@ -4,7 +4,7 @@
 - **Category:** Labs
 - **Channel ID:** 1502324614204752155
 - **Total Messages:** 93
-- **Last 30 Days:** 9
+- **Last 30 Days:** 8
 - **Last 90 Days:** 15
 - **Last 365 Days:** 93
 - **First Message:** 2026-05-08
@@ -16,7 +16,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [OA](https://github.com/pv-sarvesh) | 7 | Lab Leader |
+| 1 | [OA](https://github.com/pv-sarvesh) | 6 | Lab Leader |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days

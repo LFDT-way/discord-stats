@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
-- **Total Messages in Category:** 2,213
+- **Total Messages in Category:** 2,214
 - **Last 30 Days:** 36
-- **Last 90 Days:** 162
-- **Last 365 Days:** 1,499
+- **Last 90 Days:** 163
+- **Last 365 Days:** 1,500
 - **First Message:** 2024-09-11
-- **Last Message:** 2026-12-10
+- **Last Message:** 2026-12-12
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 10 | 20 | 314 | 541 |
-| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-10 | 3 | 16 | 252 | 304 |
+| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 4 | 17 | 253 | 305 |
 | [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-10 | 5 | 49 | 163 | 222 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 3 | 13 | 108 | 172 |
@@ -29,7 +29,7 @@
 | [hiero-sdk-rust](hiero-sdk-rust_1400196736244518982.md) | 2026-09-07 | 0 | 0 | 32 | 32 |
 | [heka-identity-platform](heka-identity-platform_1474117589692317823.md) | 2026-05-18 | 0 | 0 | 31 | 31 |
 | [hiero-did-sdk-python](hiero-did-sdk-python_1339549374782378027.md) | 2026-09-17 | 0 | 4 | 15 | 27 |
-| [hiero-consensus-node](hiero-consensus-node_1380936805897080862.md) | 2026-11-12 | 3 | 3 | 6 | 22 |
+| [hiero-consensus-node](hiero-consensus-node_1380936805897080862.md) | 2026-11-12 | 2 | 3 | 6 | 22 |
 | [hiero-identity-collaboration-hub](hiero-identity-collaboration-hub_1448622189011144847.md) | 2026-03-11 | 0 | 0 | 21 | 21 |
 | [hiero-community-management](hiero-community-management_1469079849158049933.md) | 2026-05-05 | 0 | 0 | 16 | 16 |
 | [hiero-hips](hiero-hips_1354514446898430032.md) | 2026-10-14 | 0 | 2 | 7 | 12 |
@@ -48,7 +48,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [JessicaG](https://github.com/jwagantall) | 9 | lfdt-ca, LFDT Staff |
-| 2 | Subham | 4 | — |
+| 2 | Subham | 5 | — |
 | 3 | Shinzo aabe | 4 | — |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 5 | Derik Muñoz | 3 | — |
@@ -87,7 +87,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,480 |
+| 2026 | 1,481 |
 | 2025 | 709 |
 | 2024 | 24 |
 
@@ -95,7 +95,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 17 |
+| 2026-12 | 18 |
 | 2026-11 | 32 |
 | 2026-10 | 82 |
 | 2026-09 | 53 |
@@ -127,6 +127,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-12 | 1 |
 | 2026-12-10 | 12 |
 | 2026-12-07 | 4 |
 | 2026-12-01 | 1 |

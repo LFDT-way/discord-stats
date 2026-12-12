@@ -4,9 +4,9 @@
 - **Category:** PQ Code Package
 - **Channel ID:** 1339067141269229652
 - **Total Messages:** 2,208
-- **Last 30 Days:** 5
+- **Last 30 Days:** 4
 - **Last 90 Days:** 14
-- **Last 365 Days:** 349
+- **Last 365 Days:** 347
 - **First Message:** 2025-02-12
 - **Last Message:** 2026-12-10
 
@@ -16,7 +16,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 3 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 2 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [RyJones](https://github.com/ryjones) | 1 | LF Staff |
 | 3 | Sai_Sindhush | 1 | — |
 
@@ -34,8 +34,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 151 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | Rod | 111 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 150 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | Rod | 110 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | [RyJones](https://github.com/ryjones) | 26 | LF Staff |
 | 4 | Hanno | 23 | PQ Code Package Maintainer |
 | 5 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |

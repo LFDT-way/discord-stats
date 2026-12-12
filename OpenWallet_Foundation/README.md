@@ -1,23 +1,23 @@
 # Guild Report: OpenWallet Foundation
 
 - **Guild ID:** 1022962884864643214
-- **Total Messages:** 9,869
-- **Last 30 Days:** 46
-- **Last 90 Days:** 360
-- **Last 365 Days:** 1,779 — [active users](users.md)
+- **Total Messages:** 9,874
+- **Last 30 Days:** 48
+- **Last 90 Days:** 365
+- **Last 365 Days:** 1,759 — [active users](users.md)
 - **First Message:** 2022-09-23
-- **Last Message:** 2026-12-10
+- **Last Message:** 2026-12-12
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 3,991 | 30 | 292 | 1,248 | 2023-11-08 | 2026-12-10 |
-| [General](General/README.md) | 1,875 | 5 | 16 | 67 | 2022-09-23 | 2026-12-09 |
-| [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,839 | 3 | 15 | 85 | 2022-09-28 | 2026-12-09 |
-| [Impact Projects](Impact_Projects/README.md) | 885 | 5 | 18 | 125 | 2024-09-26 | 2026-12-07 |
-| [Labs](Labs/README.md) | 863 | 3 | 16 | 245 | 2023-06-02 | 2026-11-25 |
+| [Growth Projects](Growth_Projects/README.md) | 3,996 | 33 | 297 | 1,249 | 2023-11-08 | 2026-12-12 |
+| [General](General/README.md) | 1,875 | 5 | 16 | 63 | 2022-09-23 | 2026-12-09 |
+| [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,839 | 3 | 15 | 83 | 2022-09-28 | 2026-12-09 |
+| [Impact Projects](Impact_Projects/README.md) | 885 | 4 | 18 | 115 | 2024-09-26 | 2026-12-07 |
+| [Labs](Labs/README.md) | 863 | 3 | 16 | 240 | 2023-06-02 | 2026-11-25 |
 | [Archive](Archive/README.md) | 345 | 0 | 0 | 0 | 2022-09-23 | 2025-10-23 |
 | [Information](Information/README.md) | 71 | 0 | 3 | 3 | 2022-09-28 | 2026-11-05 |
 | [Uncategorized](Uncategorized/README.md) | 0 | 0 | 0 | 6 | None | None |
@@ -28,11 +28,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [davidz25](https://github.com/davidz25) | 10 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 2 | [VishnuSanal](https://github.com/VishnuSanal) | 5 | multipaz maintainer, Project Maintainer |
-| 3 | [Mirko](https://github.com/cre8) | 4 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 4 | Eudo | 4 | — |
-| 5 | [swcurran](https://github.com/swcurran) | 3 | Lab Maintainer, TAC members, Project Maintainer |
+| 1 | [davidz25](https://github.com/davidz25) | 14 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | [VishnuSanal](https://github.com/VishnuSanal) | 6 | multipaz maintainer, Project Maintainer |
+| 3 | Eudo | 4 | — |
+| 4 | [swcurran](https://github.com/swcurran) | 3 | Lab Maintainer, TAC members, Project Maintainer |
+| 5 | [Mirko](https://github.com/cre8) | 3 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 
 ### Last 90 Days
 
@@ -40,7 +40,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 68 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | birte_lr | 61 | — |
-| 3 | [davidz25](https://github.com/davidz25) | 39 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | [davidz25](https://github.com/davidz25) | 43 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | [esune](https://github.com/esune) | 17 | Project Maintainer |
 | 5 | Cyril | 15 | — |
 
@@ -50,9 +50,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 375 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 122 | Linux Foundation Staff |
-| 4 | Cyril | 116 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 115 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 120 | Linux Foundation Staff |
+| 4 | [davidz25](https://github.com/davidz25) | 118 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 5 | Cyril | 116 | — |
 
 ### All Time
 
@@ -62,13 +62,13 @@
 | 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 502 | Linux Foundation Staff |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 402 | Linux Foundation Staff |
 | 4 | Tracy | 399 | — |
-| 5 | [davidz25](https://github.com/davidz25) | 331 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 5 | [davidz25](https://github.com/davidz25) | 335 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,668 |
+| 2026 | 1,673 |
 | 2025 | 2,834 |
 | 2024 | 2,598 |
 | 2023 | 1,598 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 26 |
+| 2026-12 | 31 |
 | 2026-11 | 49 |
 | 2026-10 | 161 |
 | 2026-09 | 166 |
@@ -140,6 +140,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-12 | 1 |
+| 2026-12-11 | 4 |
 | 2026-12-10 | 2 |
 | 2026-12-09 | 7 |
 | 2026-12-08 | 7 |
