@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
 - **Total Messages in Category:** 47,994
-- **Last 30 Days:** 122
-- **Last 90 Days:** 429
-- **Last 365 Days:** 1,740
+- **Last 30 Days:** 102
+- **Last 90 Days:** 428
+- **Last 365 Days:** 1,737
 - **First Message:** 2021-11-09
 - **Last Message:** 2026-12-11
 
@@ -13,20 +13,20 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-12-03 | 31 | 133 | 640 | 33,906 |
-| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-11 | 54 | 154 | 543 | 6,787 |
-| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-07 | 23 | 69 | 269 | 2,430 |
+| [besu](besu_938504958909747250.md) | 2026-12-03 | 25 | 132 | 640 | 33,906 |
+| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-11 | 51 | 154 | 541 | 6,787 |
+| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-07 | 15 | 69 | 269 | 2,430 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-12-07 | 3 | 17 | 140 | 1,817 |
-| [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 3 | 5 | 59 | 1,795 |
+| [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 2 | 5 | 59 | 1,795 |
 | [besu-performance](besu-performance_1129455688255553717.md) | 2026-10-12 | 0 | 12 | 19 | 457 |
 | [besu-workshop](besu-workshop_974732102450970654.md) | 2026-09-18 | 0 | 8 | 9 | 218 |
-| [besu-announce](besu-announce_906266945614135356.md) | 2026-11-27 | 4 | 11 | 24 | 157 |
-| [besu-verkle](besu-verkle_1207729310534737920.md) | 2026-11-12 | 1 | 1 | 1 | 108 |
+| [besu-announce](besu-announce_906266945614135356.md) | 2026-11-27 | 4 | 11 | 23 | 157 |
+| [besu-verkle](besu-verkle_1207729310534737920.md) | 2026-11-12 | 0 | 1 | 1 | 108 |
 | [besu-modularity](besu-modularity_1134521811388870676.md) | 2026-01-26 | 0 | 0 | 1 | 71 |
 | [besu-portal](besu-portal_1326322164118458452.md) | 2025-12-15 | 0 | 0 | 1 | 64 |
 | [besu-docs](besu-docs_1354548845438177432.md) | 2026-11-11 | 0 | 1 | 15 | 55 |
 | [besu-for-finance-wg](besu-for-finance-wg_1214946534962241618.md) | 2026-10-26 | 0 | 6 | 6 | 48 |
-| [besu-fusaka](besu-fusaka_1217892754949017701.md) | 2026-11-12 | 1 | 1 | 1 | 47 |
+| [besu-fusaka](besu-fusaka_1217892754949017701.md) | 2026-11-12 | 0 | 1 | 1 | 47 |
 | [besu-github](besu-github_943169992436887632.md) | 2026-10-28 | 0 | 2 | 3 | 25 |
 | [besu-ci-alert](besu-ci-alert_1555194115828875374.md) | 2026-11-25 | 2 | 9 | 9 | 9 |
 
@@ -36,10 +36,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [fab10](https://github.com/fab-10) | 24 | Project Maintainer, Besu Maintainer |
-| 2 | [Matthew Whitehead](https://github.com/matthew1001) | 22 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 21 | Project Maintainer, Besu Maintainer |
-| 4 | Mimanshu Maheshwari | 11 | — |
+| 1 | [macfarla \| Besu](https://github.com/macfarla) | 19 | Project Maintainer, Besu Maintainer |
+| 2 | [fab10](https://github.com/fab-10) | 18 | Project Maintainer, Besu Maintainer |
+| 3 | [Matthew Whitehead](https://github.com/matthew1001) | 17 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 4 | Mimanshu Maheshwari | 10 | — |
 | 5 | shubham_5080 \| shubham5080 | 6 | — |
 
 ### Last 90 Days
@@ -58,7 +58,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Matthew Whitehead](https://github.com/matthew1001) | 238 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 2 | [Simon Dudley](https://github.com/siladu) | 203 | Project Maintainer, Besu Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 188 | Project Maintainer, Besu Maintainer |
+| 3 | [macfarla \| Besu](https://github.com/macfarla) | 187 | Project Maintainer, Besu Maintainer |
 | 4 | [fab10](https://github.com/fab-10) | 96 | Project Maintainer, Besu Maintainer |
 | 5 | yorick | 77 | — |
 

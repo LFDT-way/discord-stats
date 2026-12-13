@@ -2,9 +2,9 @@
 
 - **Guild ID:** 1022962884864643214
 - **Total Messages:** 9,874
-- **Last 30 Days:** 48
+- **Last 30 Days:** 47
 - **Last 90 Days:** 365
-- **Last 365 Days:** 1,759 — [active users](users.md)
+- **Last 365 Days:** 1,755 — [active users](users.md)
 - **First Message:** 2022-09-23
 - **Last Message:** 2026-12-12
 - **Role Holders:** [inactivity roster](role_holders.md)
@@ -13,8 +13,8 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 3,996 | 33 | 297 | 1,249 | 2023-11-08 | 2026-12-12 |
-| [General](General/README.md) | 1,875 | 5 | 16 | 63 | 2022-09-23 | 2026-12-09 |
+| [Growth Projects](Growth_Projects/README.md) | 3,996 | 33 | 297 | 1,246 | 2023-11-08 | 2026-12-12 |
+| [General](General/README.md) | 1,875 | 4 | 16 | 62 | 2022-09-23 | 2026-12-09 |
 | [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,839 | 3 | 15 | 83 | 2022-09-28 | 2026-12-09 |
 | [Impact Projects](Impact_Projects/README.md) | 885 | 4 | 18 | 115 | 2024-09-26 | 2026-12-07 |
 | [Labs](Labs/README.md) | 863 | 3 | 16 | 240 | 2023-06-02 | 2026-11-25 |

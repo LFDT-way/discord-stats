@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 2,387
 - **Last 30 Days:** 2
 - **Last 90 Days:** 15
-- **Last 365 Days:** 108
+- **Last 365 Days:** 106
 - **First Message:** 2023-09-10
 - **Last Message:** 2026-12-12
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 2 | 5 | 70 | 1,962 |
+| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 2 | 5 | 68 | 1,962 |
 | [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 10 | 38 | 425 |
 
 ## Most Active Users
@@ -39,7 +39,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 19 | Project Maintainer, Fabric Maintainer |
+| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 18 | Project Maintainer, Fabric Maintainer |
 | 2 | [Enrique Lacal](https://github.com/EnriqueL8) | 11 | TAC member, Project Maintainer, Firefly Maintainer |
 | 3 | [SonicSwordcane](https://github.com/SupernaviX) | 10 | Project Maintainer, Firefly Maintainer |
 | 4 | 0xTemi Hardhek 🦀 | 7 | — |

@@ -3,9 +3,9 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1022962884864643218
 - **Total Messages in Category:** 1,875
-- **Last 30 Days:** 5
+- **Last 30 Days:** 4
 - **Last 90 Days:** 16
-- **Last 365 Days:** 63
+- **Last 365 Days:** 62
 - **First Message:** 2022-09-23
 - **Last Message:** 2026-12-09
 
@@ -14,13 +14,13 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome-landing](welcome-landing_1022962884864643219.md) | 2026-07-30 | 0 | 0 | 1 | 1,077 |
-| [general](general_1023188132042133574.md) | 2026-12-09 | 4 | 13 | 50 | 386 |
+| [general](general_1023188132042133574.md) | 2026-12-09 | 4 | 13 | 49 | 386 |
 | [introductions](introductions_1023219299902570589.md) | 2026-11-08 | 0 | 1 | 3 | 100 |
 | [community-connect](community-connect_1022965117362634855.md) | 2025-10-25 | 0 | 0 | 0 | 90 |
 | [ideas-and-feedback](ideas-and-feedback_1022962884864643221.md) | 2025-11-11 | 0 | 0 | 0 | 54 |
 | [eudi-wallet-multistakeholder](eudi-wallet-multistakeholder_1128703082289692702.md) | 2024-10-09 | 0 | 0 | 0 | 50 |
 | [business-use-cases](business-use-cases_1024844107656478760.md) | 2023-12-01 | 0 | 0 | 0 | 43 |
-| [events](events_1022962884864643220.md) | 2026-11-12 | 1 | 2 | 6 | 31 |
+| [events](events_1022962884864643220.md) | 2026-11-12 | 0 | 2 | 6 | 31 |
 | [iiw-planning](iiw-planning_1222549866094395477.md) | 2025-04-02 | 0 | 0 | 0 | 17 |
 | [eic-planning](eic-planning_1224727458037764191.md) | 2024-06-03 | 0 | 0 | 0 | 13 |
 | [job-postings](job-postings_1357624384160006265.md) | 2025-07-28 | 0 | 0 | 0 | 5 |
@@ -36,7 +36,6 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Eudo | 3 | — |
 | 2 | Selix | 1 | — |
-| 3 | Michael | 1 | — |
 
 ### Last 90 Days
 

@@ -2,18 +2,18 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395822390083676
-- **Total Messages in Category:** 290
-- **Last 30 Days:** 1
-- **Last 90 Days:** 18
-- **Last 365 Days:** 74
+- **Total Messages in Category:** 291
+- **Last 30 Days:** 2
+- **Last 90 Days:** 19
+- **Last 365 Days:** 75
 - **First Message:** 2024-02-03
-- **Last Message:** 2026-12-09
+- **Last Message:** 2026-12-13
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-09 | 1 | 18 | 67 | 275 |
+| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-13 | 2 | 19 | 68 | 276 |
 | [oqs-call](oqs-call_1214590815695933470.md) | 2026-06-13 | 0 | 0 | 7 | 13 |
 | [oqs-github](oqs-github_1214605403527184394.md) | 2024-12-23 | 0 | 0 | 0 | 2 |
 
@@ -24,6 +24,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Brenewal | 1 | — |
+| 2 | Simon | 1 | — |
 
 ### Last 90 Days
 
@@ -59,7 +60,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 72 |
+| 2026 | 73 |
 | 2025 | 46 |
 | 2024 | 172 |
 
@@ -67,7 +68,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 1 |
+| 2026-12 | 2 |
 | 2026-11 | 5 |
 | 2026-10 | 3 |
 | 2026-09 | 9 |
@@ -103,6 +104,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-13 | 1 |
 | 2026-12-09 | 1 |
 | 2026-11-02 | 1 |
 | 2026-11-01 | 4 |

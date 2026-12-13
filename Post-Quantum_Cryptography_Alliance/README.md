@@ -1,23 +1,23 @@
 # Guild Report: Post-Quantum Cryptography Alliance
 
 - **Guild ID:** 1202723482224295936
-- **Total Messages:** 4,641
-- **Last 30 Days:** 27
-- **Last 90 Days:** 181
-- **Last 365 Days:** 1,089 — [active users](users.md)
+- **Total Messages:** 4,643
+- **Last 30 Days:** 28
+- **Last 90 Days:** 183
+- **Last 365 Days:** 1,070 — [active users](users.md)
 - **First Message:** 2024-02-01
-- **Last Message:** 2026-12-11
+- **Last Message:** 2026-12-13
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,671 | 9 | 106 | 841 | 2024-02-03 | 2026-12-10 |
-| [Welcome](Welcome/README.md) | 532 | 14 | 51 | 146 | 2024-02-01 | 2026-12-11 |
-| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 290 | 1 | 18 | 74 | 2024-02-03 | 2026-12-09 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,671 | 9 | 106 | 820 | 2024-02-03 | 2026-12-10 |
+| [Welcome](Welcome/README.md) | 532 | 13 | 51 | 146 | 2024-02-01 | 2026-12-11 |
+| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 291 | 2 | 19 | 75 | 2024-02-03 | 2026-12-13 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
-| [CBOMKit](CBOMKit/README.md) | 53 | 2 | 5 | 15 | 2025-05-06 | 2026-12-01 |
+| [CBOMKit](CBOMKit/README.md) | 54 | 3 | 6 | 16 | 2025-05-06 | 2026-12-13 |
 | [Uncategorized](Uncategorized/README.md) | 11 | 0 | 0 | 6 | 2024-02-03 | 2026-05-18 |
 | [WORKING GROUPS](WORKING_GROUPS/README.md) | 2 | 0 | 0 | 0 | 2024-04-30 | 2024-09-11 |
 | [Longfellow](Longfellow/README.md) | 1 | 1 | 1 | 1 | 2026-11-25 | 2026-11-25 |
@@ -31,8 +31,8 @@
 | 1 | Celso Arruda | 3 | — |
 | 2 | Rod | 3 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Brenewal | 2 | — |
-| 4 | Manuel Echepares | 2 | — |
-| 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
+| 4 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
+| 5 | graingert | 2 | — |
 
 ### Last 90 Days
 
@@ -48,10 +48,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 365 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 277 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 358 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 266 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 67 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 49 | LF Staff |
+| 4 | [RyJones](https://github.com/ryjones) | 46 | LF Staff |
 | 5 | Severus Snape | 23 | — |
 
 ### All Time
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,015 |
+| 2026 | 1,017 |
 | 2025 | 2,683 |
 | 2024 | 944 |
 | 2023 | 3 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 14 |
+| 2026-12 | 16 |
 | 2026-11 | 57 |
 | 2026-10 | 62 |
 | 2026-09 | 109 |
@@ -125,6 +125,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-13 | 2 |
 | 2026-12-11 | 1 |
 | 2026-12-10 | 3 |
 | 2026-12-09 | 3 |

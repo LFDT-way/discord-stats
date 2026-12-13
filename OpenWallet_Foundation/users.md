@@ -4,8 +4,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
-- **Active Users (365d):** 119
-- **Messages (365d):** 1,753
+- **Active Users (365d):** 118
+- **Messages (365d):** 1,749
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -15,7 +15,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 4 | [davidz25](https://github.com/davidz25) | 118 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 5 | Cyril | 116 | — |
 | 6 | birte_lr | 61 | — |
-| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 61 | credo maintainers, Project Maintainer |
+| 7 | [Timo Glastra](https://github.com/TimoGlastra) | 60 | credo maintainers, Project Maintainer |
 | 8 | [Lukas.J.Han](https://github.com/lukasjhan) | 57 | Lab Maintainer |
 | 9 | espuni | 45 | — |
 | 10 | RMLearney | 33 | — |
@@ -24,8 +24,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 13 | PStLouis | 26 | Lab Maintainer, Project Maintainer |
 | 14 | Timbl | 25 | — |
 | 15 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
-| 16 | [VishnuSanal](https://github.com/VishnuSanal) | 24 | multipaz maintainer, Project Maintainer |
-| 17 | ai Igor | 24 | — |
+| 16 | ai Igor | 24 | — |
+| 17 | [VishnuSanal](https://github.com/VishnuSanal) | 23 | multipaz maintainer, Project Maintainer |
 | 18 | Thomas Tran | 21 | Lab Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | kukgini | 18 | — |
@@ -52,11 +52,11 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 41 | [drummondreed](https://github.com/talltree) | 7 | — |
 | 42 | Pragya Jain | 7 | — |
 | 43 | jarosss_ | 6 | — |
-| 44 | albertoleon_7794 | 6 | — |
-| 45 | sirawt | 6 | — |
-| 46 | vivek | 6 | — |
-| 47 | gr0 | 5 | — |
-| 48 | Pragya Jain | 5 | — |
+| 44 | sirawt | 6 | — |
+| 45 | vivek | 6 | — |
+| 46 | gr0 | 5 | — |
+| 47 | Pragya Jain | 5 | — |
+| 48 | albertoleon_7794 | 5 | — |
 | 49 | ZeroEpoch | 5 | — |
 | 50 | Ginga | 5 | — |
 | 51 | Eudo | 4 | — |
@@ -121,10 +121,9 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 110 | Thomas T | 1 | — |
 | 111 | Arsalan Shahzad | 1 | — |
 | 112 | trinityinvestor | 1 | — |
-| 113 | sherri58 | 1 | — |
-| 114 | Michael | 1 | — |
-| 115 | latika_04_17594 | 1 | — |
-| 116 | michkauf | 1 | — |
-| 117 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
-| 118 | Aaron | 1 | — |
-| 119 | ζατch bell | 1 | — |
+| 113 | Michael | 1 | — |
+| 114 | latika_04_17594 | 1 | — |
+| 115 | michkauf | 1 | — |
+| 116 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
+| 117 | Aaron | 1 | — |
+| 118 | ζατch bell | 1 | — |

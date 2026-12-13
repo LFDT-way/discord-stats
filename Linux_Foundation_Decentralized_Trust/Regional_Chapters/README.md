@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 890
 - **Last 30 Days:** 2
 - **Last 90 Days:** 5
-- **Last 365 Days:** 55
+- **Last 365 Days:** 54
 - **First Message:** 2022-02-15
 - **Last Message:** 2026-12-03
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [india-chapter](india-chapter_942822085917556777.md) | 2026-11-02 | 0 | 3 | 28 | 458 |
+| [india-chapter](india-chapter_942822085917556777.md) | 2026-11-02 | 0 | 3 | 27 | 458 |
 | [brasil-chapter](brasil-chapter_943207619508723723.md) | 2026-12-03 | 2 | 2 | 10 | 279 |
 | [european-chapter](european-chapter_1289237830081581158.md) | 2026-08-19 | 0 | 0 | 16 | 132 |
 | [japan-chapter-🇯🇵](japan-chapter-🇯🇵_956727657884692550.md) | 2026-06-17 | 0 | 0 | 1 | 21 |

@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1414671405383159808
 - **Total Messages:** 190
-- **Last 30 Days:** 5
+- **Last 30 Days:** 2
 - **Last 90 Days:** 24
 - **Last 365 Days:** 137
 - **First Message:** 2025-09-24
@@ -16,8 +16,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
-| 2 | John Phillips | 1 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 2 | Lab Leader |
 
 ### Last 90 Days
 

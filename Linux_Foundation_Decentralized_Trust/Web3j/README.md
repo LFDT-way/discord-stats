@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
 - **Total Messages in Category:** 1,449
-- **Last 30 Days:** 15
+- **Last 30 Days:** 13
 - **Last 90 Days:** 74
 - **Last 365 Days:** 205
 - **First Message:** 2024-01-11
@@ -13,8 +13,8 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-01 | 10 | 67 | 153 | 900 |
-| [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-10 | 5 | 7 | 52 | 549 |
+| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-01 | 9 | 67 | 153 | 900 |
+| [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-10 | 4 | 7 | 52 | 549 |
 
 ## Most Active Users
 
@@ -22,11 +22,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | George Tebrean | 6 | Project Maintainer, Web3j Maintainer |
+| 1 | George Tebrean | 5 | Project Maintainer, Web3j Maintainer |
 | 2 | Morrison | 2 | — |
 | 3 | Irix | 1 | — |
 | 4 | Saurav | 1 | — |
-| 5 | divyesh_exe | 1 | — |
+| 5 | Emil | 1 | — |
 
 ### Last 90 Days
 

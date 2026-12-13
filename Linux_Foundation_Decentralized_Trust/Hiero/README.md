@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,214
-- **Last 30 Days:** 36
+- **Last 30 Days:** 34
 - **Last 90 Days:** 163
 - **Last 365 Days:** 1,500
 - **First Message:** 2024-09-11
@@ -29,7 +29,7 @@
 | [hiero-sdk-rust](hiero-sdk-rust_1400196736244518982.md) | 2026-09-07 | 0 | 0 | 32 | 32 |
 | [heka-identity-platform](heka-identity-platform_1474117589692317823.md) | 2026-05-18 | 0 | 0 | 31 | 31 |
 | [hiero-did-sdk-python](hiero-did-sdk-python_1339549374782378027.md) | 2026-09-17 | 0 | 4 | 15 | 27 |
-| [hiero-consensus-node](hiero-consensus-node_1380936805897080862.md) | 2026-11-12 | 2 | 3 | 6 | 22 |
+| [hiero-consensus-node](hiero-consensus-node_1380936805897080862.md) | 2026-11-12 | 0 | 3 | 6 | 22 |
 | [hiero-identity-collaboration-hub](hiero-identity-collaboration-hub_1448622189011144847.md) | 2026-03-11 | 0 | 0 | 21 | 21 |
 | [hiero-community-management](hiero-community-management_1469079849158049933.md) | 2026-05-05 | 0 | 0 | 16 | 16 |
 | [hiero-hips](hiero-hips_1354514446898430032.md) | 2026-10-14 | 0 | 2 | 7 | 12 |
@@ -47,7 +47,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 9 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 8 | lfdt-ca, LFDT Staff |
 | 2 | Subham | 5 | — |
 | 3 | Shinzo aabe | 4 | — |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
