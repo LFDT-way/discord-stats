@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 941383941217222708
-- **Total Messages in Category:** 2,680
+- **Total Messages in Category:** 2,681
 - **Last 30 Days:** 23
-- **Last 90 Days:** 124
-- **Last 365 Days:** 386
+- **Last 90 Days:** 125
+- **Last 365 Days:** 387
 - **First Message:** 2022-02-10
-- **Last Message:** 2026-12-10
+- **Last Message:** 2026-12-14
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [tac](tac_941384040316018790.md) | 2026-12-10 | 23 | 124 | 368 | 2,627 |
+| [tac](tac_941384040316018790.md) | 2026-12-14 | 23 | 125 | 369 | 2,628 |
 | [automated-pipelines](automated-pipelines_1156961689971998782.md) | 2026-04-15 | 0 | 0 | 18 | 52 |
 | [tac-announcements](tac-announcements_941399554731966564.md) | 2022-02-17 | 0 | 0 | 0 | 1 |
 
@@ -23,7 +23,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 7 | lfdt-ca, LFDT Staff |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 2 | [Arun S M](https://github.com/arsulegai) | 4 | TAC member, Chapter Leader |
 | 3 | [davidwboswell](https://github.com/davidwboswell) | 3 | lfdt-ca, LFDT Staff |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
@@ -63,7 +63,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 375 |
+| 2026 | 376 |
 | 2025 | 400 |
 | 2024 | 501 |
 | 2023 | 816 |
@@ -73,7 +73,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 8 |
+| 2026-12 | 9 |
 | 2026-11 | 35 |
 | 2026-10 | 47 |
 | 2026-09 | 54 |
@@ -137,6 +137,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-14 | 1 |
 | 2026-12-10 | 3 |
 | 2026-12-09 | 1 |
 | 2026-12-07 | 1 |

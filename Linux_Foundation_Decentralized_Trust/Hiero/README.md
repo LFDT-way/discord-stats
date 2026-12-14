@@ -3,8 +3,8 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,214
-- **Last 30 Days:** 34
-- **Last 90 Days:** 163
+- **Last 30 Days:** 31
+- **Last 90 Days:** 161
 - **Last 365 Days:** 1,500
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-12
@@ -13,13 +13,13 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 10 | 20 | 314 | 541 |
+| [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 7 | 20 | 314 | 541 |
 | [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 4 | 17 | 253 | 305 |
 | [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-10 | 5 | 49 | 163 | 222 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 3 | 13 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
-| [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 2 | 40 | 108 |
+| [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 0 | 40 | 108 |
 | [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 7 | 77 | 77 |
 | [hiero-did-sdk-js](hiero-did-sdk-js_1403132892007366806.md) | 2026-05-06 | 0 | 0 | 15 | 75 |
 | [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 4 | 60 | 65 |
@@ -51,7 +51,7 @@
 | 2 | Subham | 5 | — |
 | 3 | Shinzo aabe | 4 | — |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
-| 5 | Derik Muñoz | 3 | — |
+| 5 | Phillip | 3 | — |
 
 ### Last 90 Days
 

@@ -4,7 +4,7 @@
 - **Category ID:** 1155727691216076911
 - **Total Messages in Category:** 2,387
 - **Last 30 Days:** 2
-- **Last 90 Days:** 15
+- **Last 90 Days:** 14
 - **Last 365 Days:** 106
 - **First Message:** 2023-09-10
 - **Last Message:** 2026-12-12
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 2 | 5 | 68 | 1,962 |
-| [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 10 | 38 | 425 |
+| [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 9 | 38 | 425 |
 
 ## Most Active Users
 

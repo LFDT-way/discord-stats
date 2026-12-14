@@ -4,12 +4,12 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
-- **Active Users (365d):** 118
-- **Messages (365d):** 1,749
+- **Active Users (365d):** 117
+- **Messages (365d):** 1,744
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 375 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 374 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
 | 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 120 | Linux Foundation Staff |
 | 4 | [davidz25](https://github.com/davidz25) | 118 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
@@ -52,14 +52,14 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 41 | [drummondreed](https://github.com/talltree) | 7 | — |
 | 42 | Pragya Jain | 7 | — |
 | 43 | jarosss_ | 6 | — |
-| 44 | sirawt | 6 | — |
-| 45 | vivek | 6 | — |
-| 46 | gr0 | 5 | — |
-| 47 | Pragya Jain | 5 | — |
-| 48 | albertoleon_7794 | 5 | — |
-| 49 | ZeroEpoch | 5 | — |
-| 50 | Ginga | 5 | — |
-| 51 | Eudo | 4 | — |
+| 44 | vivek | 6 | — |
+| 45 | gr0 | 5 | — |
+| 46 | Pragya Jain | 5 | — |
+| 47 | albertoleon_7794 | 5 | — |
+| 48 | ZeroEpoch | 5 | — |
+| 49 | Ginga | 5 | — |
+| 50 | Eudo | 4 | — |
+| 51 | sirawt | 4 | — |
 | 52 | [Daniel Marvin](https://github.com/danielmarv) | 4 | — |
 | 53 | aaron | 4 | — |
 | 54 | Neha | 3 | — |
@@ -89,41 +89,40 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 78 | Thilina Senarath | 2 | — |
 | 79 | Harsh | 2 | — |
 | 80 | José Puma | 2 | — |
-| 81 | Jim Ezesinachi | 2 | — |
-| 82 | KrishNa | 2 | — |
-| 83 | ademait | 2 | — |
-| 84 | develicit | 1 | — |
-| 85 | tume2104 | 1 | — |
-| 86 | Sagara | 1 | Project Maintainer |
-| 87 | feldim2425 | 1 | — |
-| 88 | Sagar Khole | 1 | — |
-| 89 | amanda | 1 | — |
-| 90 | senu | 1 | — |
-| 91 | BrunoM | 1 | — |
-| 92 | Jazz | 1 | — |
-| 93 | Yunna | 1 | — |
-| 94 | LukeBC | 1 | — |
-| 95 | Ankita | 1 | — |
-| 96 | Pankti | 1 | — |
-| 97 | Nahuel_NP | 1 | — |
-| 98 | Selix | 1 | — |
-| 99 | Jessie | 1 | — |
-| 100 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
-| 101 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
-| 102 | anil.helvaci \| GMT +3 | 1 | — |
-| 103 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
-| 104 | rosterbyte | 1 | — |
-| 105 | Alisson-Dev-Zolvency | 1 | — |
-| 106 | geertdoornbos | 1 | — |
-| 107 | Daev Mithran | 1 | — |
-| 108 | SRellihan.Phinxlab | 1 | — |
-| 109 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
-| 110 | Thomas T | 1 | — |
-| 111 | Arsalan Shahzad | 1 | — |
-| 112 | trinityinvestor | 1 | — |
-| 113 | Michael | 1 | — |
-| 114 | latika_04_17594 | 1 | — |
-| 115 | michkauf | 1 | — |
-| 116 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
-| 117 | Aaron | 1 | — |
-| 118 | ζατch bell | 1 | — |
+| 81 | KrishNa | 2 | — |
+| 82 | ademait | 2 | — |
+| 83 | develicit | 1 | — |
+| 84 | tume2104 | 1 | — |
+| 85 | Sagara | 1 | Project Maintainer |
+| 86 | feldim2425 | 1 | — |
+| 87 | Sagar Khole | 1 | — |
+| 88 | amanda | 1 | — |
+| 89 | senu | 1 | — |
+| 90 | BrunoM | 1 | — |
+| 91 | Jazz | 1 | — |
+| 92 | Yunna | 1 | — |
+| 93 | LukeBC | 1 | — |
+| 94 | Ankita | 1 | — |
+| 95 | Pankti | 1 | — |
+| 96 | Nahuel_NP | 1 | — |
+| 97 | Selix | 1 | — |
+| 98 | Jessie | 1 | — |
+| 99 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
+| 100 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
+| 101 | anil.helvaci \| GMT +3 | 1 | — |
+| 102 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
+| 103 | rosterbyte | 1 | — |
+| 104 | Alisson-Dev-Zolvency | 1 | — |
+| 105 | geertdoornbos | 1 | — |
+| 106 | Daev Mithran | 1 | — |
+| 107 | SRellihan.Phinxlab | 1 | — |
+| 108 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
+| 109 | Thomas T | 1 | — |
+| 110 | Arsalan Shahzad | 1 | — |
+| 111 | trinityinvestor | 1 | — |
+| 112 | Michael | 1 | — |
+| 113 | latika_04_17594 | 1 | — |
+| 114 | michkauf | 1 | — |
+| 115 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
+| 116 | Aaron | 1 | — |
+| 117 | ζατch bell | 1 | — |

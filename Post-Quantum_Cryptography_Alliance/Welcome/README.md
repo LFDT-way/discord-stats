@@ -4,7 +4,7 @@
 - **Category ID:** 1202723483289780234
 - **Total Messages in Category:** 532
 - **Last 30 Days:** 13
-- **Last 90 Days:** 51
+- **Last 90 Days:** 48
 - **Last 365 Days:** 146
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-11
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [general](general_1202723483289780236.md) | 2026-12-11 | 12 | 50 | 143 | 493 |
+| [general](general_1202723483289780236.md) | 2026-12-11 | 12 | 47 | 143 | 493 |
 | [linkedin](linkedin_1205645746192261220.md) | 2026-12-09 | 1 | 1 | 3 | 34 |
 | [links](links_1205170239436754974.md) | 2024-02-13 | 0 | 0 | 0 | 4 |
 | [events](events_1214569223012089878.md) | 2025-03-11 | 0 | 0 | 0 | 1 |
@@ -34,11 +34,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | θρπχι | 6 | — |
-| 2 | Severus Snape | 5 | — |
-| 3 | Jarek Duda | 5 | — |
-| 4 | Manuel Echepares | 3 | — |
-| 5 | Umk.Jr | 3 | — |
+| 1 | Severus Snape | 5 | — |
+| 2 | Jarek Duda | 5 | — |
+| 3 | Manuel Echepares | 3 | — |
+| 4 | Umk.Jr | 3 | — |
+| 5 | θρπχι | 3 | — |
 
 ### Last 365 Days
 

@@ -1,10 +1,10 @@
 # Guild Report: Post-Quantum Cryptography Alliance
 
 - **Guild ID:** 1202723482224295936
-- **Total Messages:** 4,643
-- **Last 30 Days:** 28
-- **Last 90 Days:** 183
-- **Last 365 Days:** 1,070 — [active users](users.md)
+- **Total Messages:** 4,644
+- **Last 30 Days:** 29
+- **Last 90 Days:** 180
+- **Last 365 Days:** 1,071 — [active users](users.md)
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-13
 - **Role Holders:** [inactivity roster](role_holders.md)
@@ -13,8 +13,8 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,671 | 9 | 106 | 820 | 2024-02-03 | 2026-12-10 |
-| [Welcome](Welcome/README.md) | 532 | 13 | 51 | 146 | 2024-02-01 | 2026-12-11 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,672 | 10 | 106 | 821 | 2024-02-03 | 2026-12-13 |
+| [Welcome](Welcome/README.md) | 532 | 13 | 48 | 146 | 2024-02-01 | 2026-12-11 |
 | [Open Quantum Safe](Open_Quantum_Safe/README.md) | 291 | 2 | 19 | 75 | 2024-02-03 | 2026-12-13 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 54 | 3 | 6 | 16 | 2025-05-06 | 2026-12-13 |
@@ -38,9 +38,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 55 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 54 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 28 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | θρπχι | 12 | — |
+| 3 | θρπχι | 9 | — |
 | 4 | Hanno | 8 | PQ Code Package Maintainer |
 | 5 | Severus Snape | 6 | — |
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,017 |
+| 2026 | 1,018 |
 | 2025 | 2,683 |
 | 2024 | 944 |
 | 2023 | 3 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 16 |
+| 2026-12 | 17 |
 | 2026-11 | 57 |
 | 2026-10 | 62 |
 | 2026-09 | 109 |
@@ -125,7 +125,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-13 | 2 |
+| 2026-12-13 | 3 |
 | 2026-12-11 | 1 |
 | 2026-12-10 | 3 |
 | 2026-12-09 | 3 |

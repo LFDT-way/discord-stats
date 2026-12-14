@@ -3,12 +3,12 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category:** PQ Code Package
 - **Channel ID:** 1249565286638682122
-- **Total Messages:** 1,011
-- **Last 30 Days:** 2
+- **Total Messages:** 1,012
+- **Last 30 Days:** 3
 - **Last 90 Days:** 85
-- **Last 365 Days:** 448
+- **Last 365 Days:** 449
 - **First Message:** 2024-06-10
-- **Last Message:** 2026-11-24
+- **Last Message:** 2026-12-13
 
 ## Most Active Users
 
@@ -16,17 +16,19 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Hanno | 1 | PQ Code Package Maintainer |
-| 2 | Rod | 1 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Taylor | 1 | — |
+| 2 | Hanno | 1 | PQ Code Package Maintainer |
+| 3 | Rod | 1 | PQ Code Package Maintainer, Project Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 50 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 49 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 26 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 8 | PQ Code Package Maintainer |
-| 4 | Ben | 1 | — |
+| 4 | Taylor | 1 | — |
+| 5 | Ben | 1 | — |
 
 ### Last 365 Days
 
@@ -52,7 +54,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 427 |
+| 2026 | 428 |
 | 2025 | 397 |
 | 2024 | 187 |
 
@@ -60,6 +62,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 32 |
 | 2026-10 | 37 |
 | 2026-09 | 66 |
@@ -92,6 +95,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-13 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-16 | 1 |
 | 2026-11-11 | 1 |

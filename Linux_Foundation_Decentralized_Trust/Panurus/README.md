@@ -4,7 +4,7 @@
 - **Category ID:** 1518924075123081246
 - **Total Messages in Category:** 752
 - **Last 30 Days:** 42
-- **Last 90 Days:** 75
+- **Last 90 Days:** 74
 - **Last 365 Days:** 219
 - **First Message:** 2022-03-02
 - **Last Message:** 2026-12-10
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [panurus](panurus_945691840110272522.md) | 2026-12-10 | 42 | 75 | 219 | 752 |
+| [panurus](panurus_945691840110272522.md) | 2026-12-10 | 42 | 74 | 219 | 752 |
 
 ## Most Active Users
 
@@ -31,7 +31,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Angelo De Caro](https://github.com/adecaro) | 38 | Lab Leader, Fabric Maintainer, Project Maintainer |
+| 1 | [Angelo De Caro](https://github.com/adecaro) | 37 | Lab Leader, Fabric Maintainer, Project Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 15 | lfdt-ca, LFDT Staff |
 | 3 | ⛅CloudEllie | 13 | — |
 | 4 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 3 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |

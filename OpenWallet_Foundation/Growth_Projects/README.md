@@ -4,8 +4,8 @@
 - **Category ID:** 1179453189368586260
 - **Total Messages in Category:** 3,996
 - **Last 30 Days:** 33
-- **Last 90 Days:** 297
-- **Last 365 Days:** 1,246
+- **Last 90 Days:** 290
+- **Last 365 Days:** 1,244
 - **First Message:** 2023-11-08
 - **Last Message:** 2026-12-12
 
@@ -13,9 +13,9 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [credo](credo_1179453305856991263.md) | 2026-12-09 | 3 | 23 | 126 | 1,109 |
+| [credo](credo_1179453305856991263.md) | 2026-12-09 | 3 | 23 | 124 | 1,109 |
 | [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 2 | 11 | 118 | 920 |
-| [multipaz](multipaz_1179828955717574707.md) | 2026-12-12 | 23 | 68 | 229 | 700 |
+| [multipaz](multipaz_1179828955717574707.md) | 2026-12-12 | 23 | 61 | 229 | 700 |
 | [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 4 | 167 | 647 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
 | [askar](askar_1286299889961009293.md) | 2026-12-07 | 1 | 1 | 2 | 106 |
@@ -43,7 +43,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | birte_lr | 61 | — |
 | 2 | [Mirko](https://github.com/cre8) | 57 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 3 | [davidz25](https://github.com/davidz25) | 43 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | [davidz25](https://github.com/davidz25) | 37 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | [esune](https://github.com/esune) | 16 | Project Maintainer |
 | 5 | Cyril | 15 | — |
 

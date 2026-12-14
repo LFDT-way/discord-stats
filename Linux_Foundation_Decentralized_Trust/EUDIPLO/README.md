@@ -2,10 +2,10 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1569436680417444051
-- **Total Messages in Category:** 74
-- **Last 30 Days:** 68
-- **Last 90 Days:** 74
-- **Last 365 Days:** 74
+- **Total Messages in Category:** 83
+- **Last 30 Days:** 77
+- **Last 90 Days:** 83
+- **Last 365 Days:** 83
 - **First Message:** 2026-11-09
 - **Last Message:** 2026-12-13
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-13 | 64 | 70 | 70 | 70 |
+| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-13 | 73 | 79 | 79 | 79 |
 | [eudiplo-announcements](eudiplo-announcements_1569436996013785158.md) | 2026-12-11 | 4 | 4 | 4 | 4 |
 
 ## Most Active Users
@@ -22,8 +22,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 27 | Project Maintainer |
-| 2 | birte_lr | 18 | — |
+| 1 | [Mirko](https://github.com/cre8) | 31 | Project Maintainer |
+| 2 | birte_lr | 23 | — |
 | 3 | Jonas Hoffmann (FU Berlin) | 7 | — |
 | 4 | [Daniel Marvin](https://github.com/danielmarv) | 5 | Project Maintainer, Hiero maintainer |
 | 5 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
@@ -32,8 +32,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 28 | Project Maintainer |
-| 2 | birte_lr | 18 | — |
+| 1 | [Mirko](https://github.com/cre8) | 32 | Project Maintainer |
+| 2 | birte_lr | 23 | — |
 | 3 | Jonas Hoffmann (FU Berlin) | 7 | — |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 5 | [Daniel Marvin](https://github.com/danielmarv) | 5 | Project Maintainer, Hiero maintainer |
@@ -42,8 +42,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 28 | Project Maintainer |
-| 2 | birte_lr | 18 | — |
+| 1 | [Mirko](https://github.com/cre8) | 32 | Project Maintainer |
+| 2 | birte_lr | 23 | — |
 | 3 | Jonas Hoffmann (FU Berlin) | 7 | — |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 5 | [Daniel Marvin](https://github.com/danielmarv) | 5 | Project Maintainer, Hiero maintainer |
@@ -52,8 +52,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 28 | Project Maintainer |
-| 2 | birte_lr | 18 | — |
+| 1 | [Mirko](https://github.com/cre8) | 32 | Project Maintainer |
+| 2 | birte_lr | 23 | — |
 | 3 | Jonas Hoffmann (FU Berlin) | 7 | — |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 | 5 | [Daniel Marvin](https://github.com/danielmarv) | 5 | Project Maintainer, Hiero maintainer |
@@ -62,20 +62,20 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 74 |
+| 2026 | 83 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 42 |
+| 2026-12 | 51 |
 | 2026-11 | 32 |
 
 ## Daily Traffic
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-13 | 10 |
+| 2026-12-13 | 19 |
 | 2026-12-12 | 2 |
 | 2026-12-11 | 5 |
 | 2026-12-10 | 10 |

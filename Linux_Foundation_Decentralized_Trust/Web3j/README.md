@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
-- **Total Messages in Category:** 1,449
-- **Last 30 Days:** 13
-- **Last 90 Days:** 74
-- **Last 365 Days:** 205
+- **Total Messages in Category:** 1,451
+- **Last 30 Days:** 14
+- **Last 90 Days:** 76
+- **Last 365 Days:** 207
 - **First Message:** 2024-01-11
-- **Last Message:** 2026-12-10
+- **Last Message:** 2026-12-14
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-01 | 9 | 67 | 153 | 900 |
+| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-14 | 10 | 69 | 155 | 902 |
 | [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-10 | 4 | 7 | 52 | 549 |
 
 ## Most Active Users
@@ -22,11 +22,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | George Tebrean | 5 | Project Maintainer, Web3j Maintainer |
+| 1 | George Tebrean | 4 | Project Maintainer, Web3j Maintainer |
 | 2 | Morrison | 2 | — |
-| 3 | Irix | 1 | — |
-| 4 | Saurav | 1 | — |
-| 5 | Emil | 1 | — |
+| 3 | Conor | 2 | Project Maintainer, Web3j Maintainer |
+| 4 | Irix | 1 | — |
+| 5 | Saurav | 1 | — |
 
 ### Last 90 Days
 
@@ -62,7 +62,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 205 |
+| 2026 | 207 |
 | 2025 | 341 |
 | 2024 | 903 |
 
@@ -70,7 +70,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 5 |
+| 2026-12 | 7 |
 | 2026-11 | 11 |
 | 2026-10 | 38 |
 | 2026-09 | 27 |
@@ -109,6 +109,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-14 | 2 |
 | 2026-12-10 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-01 | 2 |
