@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
-- **Total Messages in Category:** 2,214
+- **Total Messages in Category:** 2,215
 - **Last 30 Days:** 31
-- **Last 90 Days:** 161
-- **Last 365 Days:** 1,500
+- **Last 90 Days:** 162
+- **Last 365 Days:** 1,501
 - **First Message:** 2024-09-11
-- **Last Message:** 2026-12-12
+- **Last Message:** 2026-12-14
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 7 | 20 | 314 | 541 |
-| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 4 | 17 | 253 | 305 |
-| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-10 | 5 | 49 | 163 | 222 |
+| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 3 | 17 | 253 | 305 |
+| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-14 | 6 | 50 | 164 | 223 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 3 | 13 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
@@ -47,7 +47,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 8 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 9 | lfdt-ca, LFDT Staff |
 | 2 | Subham | 5 | — |
 | 3 | Shinzo aabe | 4 | — |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
@@ -57,7 +57,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 49 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 50 | lfdt-ca, LFDT Staff |
 | 2 | [Daniel Marvin](https://github.com/danielmarv) | 16 | Project Maintainer, Hiero maintainer |
 | 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 11 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
@@ -68,7 +68,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [explorer3](https://github.com/exploreriii) | 433 | Project Maintainer, Hiero maintainer |
-| 2 | [JessicaG](https://github.com/jwagantall) | 177 | lfdt-ca, LFDT Staff |
+| 2 | [JessicaG](https://github.com/jwagantall) | 178 | lfdt-ca, LFDT Staff |
 | 3 | Ang | 107 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 54 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 5 | [Roger](https://github.com/rbarker-dev) | 50 | Project Maintainer, Hiero maintainer |
@@ -78,7 +78,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [explorer3](https://github.com/exploreriii) | 521 | Project Maintainer, Hiero maintainer |
-| 2 | [JessicaG](https://github.com/jwagantall) | 247 | lfdt-ca, LFDT Staff |
+| 2 | [JessicaG](https://github.com/jwagantall) | 248 | lfdt-ca, LFDT Staff |
 | 3 | [hendrik.ebbers](https://github.com/hendrikebbers) | 191 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 4 | [Roger](https://github.com/rbarker-dev) | 112 | Project Maintainer, Hiero maintainer |
 | 5 | Ang | 107 | Project Maintainer, Hiero maintainer |
@@ -87,7 +87,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,481 |
+| 2026 | 1,482 |
 | 2025 | 709 |
 | 2024 | 24 |
 
@@ -95,7 +95,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 18 |
+| 2026-12 | 19 |
 | 2026-11 | 32 |
 | 2026-10 | 82 |
 | 2026-09 | 53 |
@@ -127,6 +127,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-14 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-10 | 12 |
 | 2026-12-07 | 4 |

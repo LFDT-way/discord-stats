@@ -5,13 +5,13 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 117
-- **Messages (365d):** 1,744
+- **Messages (365d):** 1,748
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 374 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 120 | Linux Foundation Staff |
+| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 121 | Linux Foundation Staff |
 | 4 | [davidz25](https://github.com/davidz25) | 118 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 5 | Cyril | 116 | — |
 | 6 | birte_lr | 61 | — |
@@ -23,9 +23,9 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 12 | davidejalexander | 27 | SIG member |
 | 13 | PStLouis | 26 | Lab Maintainer, Project Maintainer |
 | 14 | Timbl | 25 | — |
-| 15 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
-| 16 | ai Igor | 24 | — |
-| 17 | [VishnuSanal](https://github.com/VishnuSanal) | 23 | multipaz maintainer, Project Maintainer |
+| 15 | [VishnuSanal](https://github.com/VishnuSanal) | 25 | multipaz maintainer, Project Maintainer |
+| 16 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
+| 17 | ai Igor | 24 | — |
 | 18 | Thomas Tran | 21 | Lab Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | kukgini | 18 | — |
@@ -46,9 +46,9 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 35 | Jim St.Clair | 8 | SIG member |
 | 36 | Samuel | 8 | SIG member |
 | 37 | Ever | 8 | multipaz maintainer |
-| 38 | Anshulip | 8 | — |
-| 39 | Abhi | 7 | — |
-| 40 | Aftab Saraz | 7 | — |
+| 38 | Aftab Saraz | 8 | — |
+| 39 | Anshulip | 8 | — |
+| 40 | Abhi | 7 | — |
 | 41 | [drummondreed](https://github.com/talltree) | 7 | — |
 | 42 | Pragya Jain | 7 | — |
 | 43 | jarosss_ | 6 | — |

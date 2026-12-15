@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 7,188
 - **Last 30 Days:** 0
 - **Last 90 Days:** 1
-- **Last 365 Days:** 29
+- **Last 365 Days:** 28
 - **First Message:** 2022-02-12
 - **Last Message:** 2026-09-24
 
@@ -32,7 +32,7 @@
 | [onboarding-content-task-force](onboarding-content-task-force_1070733078772854856.md) | 2025-11-07 | 0 | 0 | 0 | 94 |
 | [learning-materials-development](learning-materials-development_943951538345377832.md) | 2024-06-10 | 0 | 0 | 0 | 86 |
 | [healthcare-sig](healthcare-sig_943951175634550874.md) | 2026-04-22 | 0 | 0 | 2 | 83 |
-| [private-data-objects](private-data-objects_1195066449685905548.md) | 2025-12-14 | 0 | 0 | 1 | 83 |
+| [private-data-objects](private-data-objects_1195066449685905548.md) | 2025-12-14 | 0 | 0 | 0 | 83 |
 | [bevel-workshops](bevel-workshops_1016315449681641502.md) | 2025-08-13 | 0 | 0 | 0 | 78 |
 | [perun](perun_955484679635632148.md) | 2024-12-03 | 0 | 0 | 0 | 77 |
 | [blockchain-explorer-maintainers](blockchain-explorer-maintainers_1117849577534525510.md) | 2025-07-24 | 0 | 0 | 0 | 75 |

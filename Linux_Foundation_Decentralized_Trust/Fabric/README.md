@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
-- **Total Messages in Category:** 19,704
-- **Last 30 Days:** 15
-- **Last 90 Days:** 53
-- **Last 365 Days:** 278
+- **Total Messages in Category:** 19,705
+- **Last 30 Days:** 16
+- **Last 90 Days:** 54
+- **Last 365 Days:** 279
 - **First Message:** 2021-11-07
-- **Last Message:** 2026-12-11
+- **Last Message:** 2026-12-14
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-12-11 | 10 | 26 | 127 | 10,178 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-14 | 11 | 27 | 128 | 10,179 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-12-02 | 1 | 16 | 28 | 1,646 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 0 | 2 | 11 | 1,302 |
@@ -40,9 +40,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Abhinag Vangala | 4 | — |
 | 2 | [davidwboswell](https://github.com/davidwboswell) | 2 | lfdt-ca, LFDT Staff |
-| 3 | S | 2 | — |
-| 4 | Vishva | 2 | — |
-| 5 | [jtonline](https://github.com/jt-nti) | 1 | Project Maintainer, Fabric Maintainer |
+| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
+| 4 | S | 2 | — |
+| 5 | Vishva | 2 | — |
 
 ### Last 90 Days
 
@@ -78,7 +78,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 252 |
+| 2026 | 253 |
 | 2025 | 1,509 |
 | 2024 | 3,365 |
 | 2023 | 7,203 |
@@ -89,7 +89,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 5 |
 | 2026-11 | 16 |
 | 2026-10 | 26 |
 | 2026-09 | 12 |
@@ -154,6 +154,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-14 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-02 | 1 |

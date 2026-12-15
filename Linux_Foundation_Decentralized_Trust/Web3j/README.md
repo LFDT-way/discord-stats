@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
-- **Total Messages in Category:** 1,451
-- **Last 30 Days:** 14
-- **Last 90 Days:** 76
-- **Last 365 Days:** 207
+- **Total Messages in Category:** 1,453
+- **Last 30 Days:** 16
+- **Last 90 Days:** 75
+- **Last 365 Days:** 209
 - **First Message:** 2024-01-11
-- **Last Message:** 2026-12-14
+- **Last Message:** 2026-12-15
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-14 | 10 | 69 | 155 | 902 |
+| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-15 | 12 | 68 | 157 | 904 |
 | [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-10 | 4 | 7 | 52 | 549 |
 
 ## Most Active Users
@@ -22,39 +22,39 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | George Tebrean | 4 | Project Maintainer, Web3j Maintainer |
+| 1 | George Tebrean | 4 | — |
 | 2 | Morrison | 2 | — |
 | 3 | Conor | 2 | Project Maintainer, Web3j Maintainer |
-| 4 | Irix | 1 | — |
-| 5 | Saurav | 1 | — |
+| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
+| 5 | Irix | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | George Tebrean | 24 | Project Maintainer, Web3j Maintainer |
+| 1 | George Tebrean | 24 | — |
 | 2 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 17 | Project Maintainer, Web3j Maintainer |
-| 3 | Saurav | 11 | — |
+| 3 | Saurav | 10 | — |
 | 4 | toji | 6 | — |
-| 5 | Dev | 5 | — |
+| 5 | Dev | 4 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | George Tebrean | 55 | Project Maintainer, Web3j Maintainer |
+| 1 | George Tebrean | 55 | — |
 | 2 | Dev | 46 | — |
-| 3 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 41 | Project Maintainer, Web3j Maintainer |
+| 3 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 42 | Project Maintainer, Web3j Maintainer |
 | 4 | Saurav | 19 | — |
-| 5 | toji | 6 | — |
+| 5 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 363 | Project Maintainer, Web3j Maintainer |
+| 1 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 364 | Project Maintainer, Web3j Maintainer |
 | 2 | Shashank Kumar | 289 | — |
-| 3 | George Tebrean | 288 | Project Maintainer, Web3j Maintainer |
+| 3 | George Tebrean | 288 | — |
 | 4 | Deleted User | 65 | — |
 | 5 | [Ry Jones](https://github.com/ryjones) | 54 | lfdt-ca, LFDT Staff |
 
@@ -62,7 +62,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 207 |
+| 2026 | 209 |
 | 2025 | 341 |
 | 2024 | 903 |
 
@@ -70,7 +70,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 7 |
+| 2026-12 | 9 |
 | 2026-11 | 11 |
 | 2026-10 | 38 |
 | 2026-09 | 27 |
@@ -109,7 +109,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-14 | 2 |
+| 2026-12-15 | 1 |
+| 2026-12-14 | 3 |
 | 2026-12-10 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-01 | 2 |

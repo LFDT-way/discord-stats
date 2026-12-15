@@ -4,8 +4,8 @@
 - **Category ID:** 1155727691216076911
 - **Total Messages in Category:** 2,387
 - **Last 30 Days:** 2
-- **Last 90 Days:** 14
-- **Last 365 Days:** 106
+- **Last 90 Days:** 10
+- **Last 365 Days:** 100
 - **First Message:** 2023-09-10
 - **Last Message:** 2026-12-12
 
@@ -13,8 +13,8 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 2 | 5 | 68 | 1,962 |
-| [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 9 | 38 | 425 |
+| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 2 | 5 | 62 | 1,962 |
+| [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 5 | 38 | 425 |
 
 ## Most Active Users
 
@@ -29,9 +29,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 6 | TAC member, Project Maintainer, Firefly Maintainer |
-| 2 | snowski555 | 3 | — |
-| 3 | 0xTemi Hardhek 🦀 | 3 | — |
+| 1 | snowski555 | 3 | — |
+| 2 | 0xTemi Hardhek 🦀 | 3 | — |
+| 3 | [Enrique Lacal](https://github.com/EnriqueL8) | 2 | TAC member, Project Maintainer, Firefly Maintainer |
 | 4 | Tuanlo123 | 1 | — |
 | 5 | noberto | 1 | — |
 
@@ -39,7 +39,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 18 | Project Maintainer, Fabric Maintainer |
+| 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 17 | Project Maintainer, Fabric Maintainer |
 | 2 | [Enrique Lacal](https://github.com/EnriqueL8) | 11 | TAC member, Project Maintainer, Firefly Maintainer |
 | 3 | [SonicSwordcane](https://github.com/SupernaviX) | 10 | Project Maintainer, Firefly Maintainer |
 | 4 | 0xTemi Hardhek 🦀 | 7 | — |

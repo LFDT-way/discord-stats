@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1426221261826293800
-- **Total Messages in Category:** 37
-- **Last 30 Days:** 3
-- **Last 90 Days:** 13
-- **Last 365 Days:** 35
+- **Total Messages in Category:** 38
+- **Last 30 Days:** 4
+- **Last 90 Days:** 14
+- **Last 365 Days:** 36
 - **First Message:** 2025-11-05
-- **Last Message:** 2026-11-30
+- **Last Message:** 2026-12-14
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [minokawa](minokawa_1426221491833409536.md) | 2026-11-30 | 3 | 13 | 35 | 37 |
+| [minokawa](minokawa_1426221491833409536.md) | 2026-12-14 | 4 | 14 | 36 | 38 |
 
 ## Most Active Users
 
@@ -22,6 +22,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Parisa Ataei](https://github.com/pataei) | 3 | Project Maintainer, Minokawa Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
@@ -30,6 +31,7 @@
 | 1 | [Parisa Ataei](https://github.com/pataei) | 10 | Project Maintainer, Minokawa Maintainer |
 | 2 | [newton_meter (Kevin Millikin)](https://github.com/kmillikin) | 2 | TAC member, Project Maintainer, Minokawa Maintainer |
 | 3 | Rodrigo Quelhas | 1 | — |
+| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 365 Days
 
@@ -55,13 +57,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 34 |
+| 2026 | 35 |
 | 2025 | 3 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 1 |
 | 2026-11 | 5 |
 | 2026-10 | 1 |
 | 2026-09 | 16 |
@@ -76,6 +79,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-14 | 1 |
 | 2026-11-30 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-18 | 1 |
