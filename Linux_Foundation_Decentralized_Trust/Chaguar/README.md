@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1570380738673512528
 - **Total Messages in Category:** 496
-- **Last 30 Days:** 87
+- **Last 30 Days:** 73
 - **Last 90 Days:** 131
-- **Last 365 Days:** 418
+- **Last 365 Days:** 416
 - **First Message:** 2025-10-14
 - **Last Message:** 2026-12-15
 
@@ -13,8 +13,8 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 8 | 13 | 300 | 378 |
-| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-10 | 71 | 81 | 81 | 81 |
+| [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 6 | 13 | 298 | 378 |
+| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-10 | 59 | 81 | 81 | 81 |
 | [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-15 | 8 | 37 | 37 | 37 |
 
 ## Most Active Users
@@ -23,8 +23,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 43 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 16 | TAC member, Project Maintainer, Fabric Maintainer |
+| 1 | [Ry Jones](https://github.com/ryjones) | 36 | lfdt-ca, LFDT Staff |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 9 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | paskelo95 | 8 | — |
 | 4 | Siddhartha | 6 | — |
 | 5 | [arner](https://github.com/arner) | 5 | Project Maintainer, Fabric Maintainer |
@@ -44,7 +44,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Ry Jones](https://github.com/ryjones) | 70 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 59 | TAC member, Project Maintainer, Fabric Maintainer |
+| 2 | [Yoav Tock](https://github.com/tock-ibm) | 58 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | EliMbadi | 39 | — |
 | 4 | [arner](https://github.com/arner) | 33 | Project Maintainer, Fabric Maintainer |
 | 5 | Aaradhy Chinche | 31 | — |

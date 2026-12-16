@@ -4,7 +4,7 @@
 - **Category ID:** 1426221261826293800
 - **Total Messages in Category:** 38
 - **Last 30 Days:** 4
-- **Last 90 Days:** 14
+- **Last 90 Days:** 13
 - **Last 365 Days:** 36
 - **First Message:** 2025-11-05
 - **Last Message:** 2026-12-14
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [minokawa](minokawa_1426221491833409536.md) | 2026-12-14 | 4 | 14 | 36 | 38 |
+| [minokawa](minokawa_1426221491833409536.md) | 2026-12-14 | 4 | 13 | 36 | 38 |
 
 ## Most Active Users
 
@@ -28,7 +28,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Parisa Ataei](https://github.com/pataei) | 10 | Project Maintainer, Minokawa Maintainer |
+| 1 | [Parisa Ataei](https://github.com/pataei) | 9 | Project Maintainer, Minokawa Maintainer |
 | 2 | [newton_meter (Kevin Millikin)](https://github.com/kmillikin) | 2 | TAC member, Project Maintainer, Minokawa Maintainer |
 | 3 | Rodrigo Quelhas | 1 | — |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |

@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 890
 - **Last 30 Days:** 2
 - **Last 90 Days:** 5
-- **Last 365 Days:** 54
+- **Last 365 Days:** 53
 - **First Message:** 2022-02-15
 - **Last Message:** 2026-12-03
 
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [india-chapter](india-chapter_942822085917556777.md) | 2026-11-02 | 0 | 3 | 27 | 458 |
 | [brasil-chapter](brasil-chapter_943207619508723723.md) | 2026-12-03 | 2 | 2 | 10 | 279 |
-| [european-chapter](european-chapter_1289237830081581158.md) | 2026-08-19 | 0 | 0 | 16 | 132 |
+| [european-chapter](european-chapter_1289237830081581158.md) | 2026-08-19 | 0 | 0 | 15 | 132 |
 | [japan-chapter-🇯🇵](japan-chapter-🇯🇵_956727657884692550.md) | 2026-06-17 | 0 | 0 | 1 | 21 |
 
 ## Most Active Users
@@ -44,8 +44,8 @@
 | 1 | amitthosare | 13 | Credebl maintainer, Project Maintainer |
 | 2 | Ankita | 12 | Credebl maintainer, Project Maintainer |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 6 | lfdt-ca, LFDT Staff |
-| 4 | MH | 6 | Chapter Leader |
-| 5 | joselio.teider | 5 | — |
+| 4 | joselio.teider | 5 | — |
+| 5 | MH | 5 | Chapter Leader |
 
 ### All Time
 

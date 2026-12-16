@@ -2,18 +2,18 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395822390083676
-- **Total Messages in Category:** 295
-- **Last 30 Days:** 6
-- **Last 90 Days:** 23
-- **Last 365 Days:** 78
+- **Total Messages in Category:** 297
+- **Last 30 Days:** 8
+- **Last 90 Days:** 25
+- **Last 365 Days:** 80
 - **First Message:** 2024-02-03
-- **Last Message:** 2026-12-15
+- **Last Message:** 2026-12-16
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-15 | 6 | 23 | 71 | 280 |
+| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-16 | 8 | 25 | 73 | 282 |
 | [oqs-call](oqs-call_1214590815695933470.md) | 2026-06-13 | 0 | 0 | 7 | 13 |
 | [oqs-github](oqs-github_1214605403527184394.md) | 2024-12-23 | 0 | 0 | 0 | 2 |
 
@@ -23,10 +23,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Ben | 2 | — |
-| 2 | kstzv | 2 | — |
-| 3 | Brenewal | 1 | — |
-| 4 | Simon | 1 | — |
+| 1 | kstzv | 3 | — |
+| 2 | Ben | 2 | — |
+| 3 | 4334 | 1 | — |
+| 4 | Brenewal | 1 | — |
+| 5 | Simon | 1 | — |
 
 ### Last 90 Days
 
@@ -35,8 +36,8 @@
 | 1 | θρπχι | 6 | — |
 | 2 | RGM-Core | 4 | — |
 | 3 | Silent58 | 3 | — |
-| 4 | Ben | 2 | — |
-| 5 | kstzv | 2 | — |
+| 4 | kstzv | 3 | — |
+| 5 | Ben | 2 | — |
 
 ### Last 365 Days
 
@@ -45,7 +46,7 @@
 | 1 | chozorho | 14 | — |
 | 2 | brent | 10 | — |
 | 3 | Ben | 8 | — |
-| 4 | kstzv | 7 | — |
+| 4 | kstzv | 8 | — |
 | 5 | θρπχι | 6 | — |
 
 ### All Time
@@ -62,7 +63,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 77 |
+| 2026 | 79 |
 | 2025 | 46 |
 | 2024 | 172 |
 
@@ -70,7 +71,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 6 |
+| 2026-12 | 8 |
 | 2026-11 | 5 |
 | 2026-10 | 3 |
 | 2026-09 | 9 |
@@ -106,6 +107,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-16 | 2 |
 | 2026-12-15 | 3 |
 | 2026-12-14 | 1 |
 | 2026-12-13 | 1 |

@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205653801431081
-- **Total Messages in Category:** 6,283
-- **Last 30 Days:** 0
-- **Last 90 Days:** 5
+- **Total Messages in Category:** 6,286
+- **Last 30 Days:** 3
+- **Last 90 Days:** 8
 - **Last 365 Days:** 51
 - **First Message:** 2022-01-20
-- **Last Message:** 2026-11-11
+- **Last Message:** 2026-12-15
 
 ## Channels in Category
 
@@ -17,7 +17,7 @@
 | [indy](indy_905205711850594336.md) | 2026-11-11 | 0 | 5 | 18 | 1,725 |
 | [indy-ubuntu-2204-upgrade](indy-ubuntu-2204-upgrade_1333885568433524736.md) | 2026-01-06 | 0 | 0 | 1 | 690 |
 | [indy-sdk](indy-sdk_941709279289815070.md) | 2025-04-15 | 0 | 0 | 0 | 607 |
-| [indy-contributors](indy-contributors_933797403092475924.md) | 2026-05-05 | 0 | 0 | 29 | 375 |
+| [indy-contributors](indy-contributors_933797403092475924.md) | 2026-12-15 | 3 | 3 | 29 | 378 |
 | [indy-vdr](indy-vdr_941709303549685811.md) | 2025-11-25 | 0 | 0 | 0 | 222 |
 | [indy-did-method](indy-did-method_941708981825576960.md) | 2025-03-19 | 0 | 0 | 0 | 169 |
 | [indy-cli](indy-cli_1060304199981740032.md) | 2025-02-17 | 0 | 0 | 0 | 94 |
@@ -27,24 +27,28 @@
 
 ### Last 30 Days
 
-_No activity in this period._
+| Rank | User | Messages | Roles |
+| ---: | :--- | ---: | :--- |
+| 1 | [Kim Ebert](https://github.com/KimEbert42) | 2 | Indy Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
 | 2 | [lynnbendixsen](https://github.com/lynnbendixsen) | 2 | Project Maintainer, Indy Maintainer |
+| 3 | [Kim Ebert](https://github.com/KimEbert42) | 2 | Indy Maintainer |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 13 | lfdt-ca, LFDT Staff |
-| 2 | [Wade Barnes](https://github.com/WadeBarnes) | 8 | Project Maintainer, Anoncreds Maintainer, Indy Maintainer |
-| 3 | [lynnbendixsen](https://github.com/lynnbendixsen) | 6 | Project Maintainer, Indy Maintainer |
-| 4 | [swcurran](https://github.com/swcurran) | 6 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
-| 5 | Somesh | 5 | — |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 12 | lfdt-ca, LFDT Staff |
+| 2 | [Wade Barnes](https://github.com/WadeBarnes) | 7 | Project Maintainer, Anoncreds Maintainer, Indy Maintainer |
+| 3 | [Kim Ebert](https://github.com/KimEbert42) | 7 | Indy Maintainer |
+| 4 | [lynnbendixsen](https://github.com/lynnbendixsen) | 6 | Project Maintainer, Indy Maintainer |
+| 5 | [swcurran](https://github.com/swcurran) | 6 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
 
 ### All Time
 
@@ -60,7 +64,7 @@ _No activity in this period._
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 46 |
+| 2026 | 49 |
 | 2025 | 1,234 |
 | 2024 | 974 |
 | 2023 | 1,859 |
@@ -70,6 +74,7 @@ _No activity in this period._
 
 | Month | Messages |
 | --- | --- |
+| 2026-12 | 3 |
 | 2026-11 | 4 |
 | 2026-10 | 1 |
 | 2026-05 | 7 |
@@ -130,6 +135,7 @@ _No activity in this period._
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-15 | 3 |
 | 2026-11-11 | 1 |
 | 2026-11-05 | 1 |
 | 2026-11-04 | 2 |

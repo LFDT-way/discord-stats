@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 885
 - **Last 30 Days:** 4
 - **Last 90 Days:** 17
-- **Last 365 Days:** 115
+- **Last 365 Days:** 112
 - **First Message:** 2024-09-26
 - **Last Message:** 2026-12-07
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [aca-py](aca-py_1286299858994462842.md) | 2026-12-07 | 4 | 17 | 115 | 824 |
+| [aca-py](aca-py_1286299858994462842.md) | 2026-12-07 | 4 | 17 | 112 | 824 |
 | [acapy-did-registration](acapy-did-registration_1303470616581509130.md) | 2025-10-25 | 0 | 0 | 0 | 61 |
 
 ## Most Active Users
@@ -40,8 +40,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | PStLouis | 20 | Lab Maintainer, Project Maintainer |
-| 2 | [swcurran](https://github.com/swcurran) | 17 | Lab Maintainer, TAC members, Project Maintainer |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 17 | Linux Foundation Staff |
+| 2 | [swcurran](https://github.com/swcurran) | 16 | Lab Maintainer, TAC members, Project Maintainer |
+| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 15 | Linux Foundation Staff |
 | 4 | Timbl | 9 | — |
 | 5 | RMLearney | 8 | — |
 

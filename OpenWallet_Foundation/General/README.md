@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 1,875
 - **Last 30 Days:** 4
 - **Last 90 Days:** 16
-- **Last 365 Days:** 59
+- **Last 365 Days:** 58
 - **First Message:** 2022-09-23
 - **Last Message:** 2026-12-09
 
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome-landing](welcome-landing_1022962884864643219.md) | 2026-07-30 | 0 | 0 | 1 | 1,077 |
-| [general](general_1023188132042133574.md) | 2026-12-09 | 4 | 13 | 46 | 386 |
+| [general](general_1023188132042133574.md) | 2026-12-09 | 4 | 13 | 45 | 386 |
 | [introductions](introductions_1023219299902570589.md) | 2026-11-08 | 0 | 1 | 3 | 100 |
 | [community-connect](community-connect_1022965117362634855.md) | 2025-10-25 | 0 | 0 | 0 | 90 |
 | [ideas-and-feedback](ideas-and-feedback_1022962884864643221.md) | 2025-11-11 | 0 | 0 | 0 | 54 |

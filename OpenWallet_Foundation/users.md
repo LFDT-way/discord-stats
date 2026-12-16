@@ -4,28 +4,28 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
-- **Active Users (365d):** 117
-- **Messages (365d):** 1,748
+- **Active Users (365d):** 116
+- **Messages (365d):** 1,741
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 374 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 373 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [Ry Jones, OWF](https://github.com/ryjones) | 126 | Linux Foundation Staff |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 121 | Linux Foundation Staff |
-| 4 | [davidz25](https://github.com/davidz25) | 118 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | [davidz25](https://github.com/davidz25) | 119 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 118 | Linux Foundation Staff |
 | 5 | Cyril | 116 | — |
 | 6 | birte_lr | 61 | — |
 | 7 | [Timo Glastra](https://github.com/TimoGlastra) | 60 | credo maintainers, Project Maintainer |
 | 8 | [Lukas.J.Han](https://github.com/lukasjhan) | 57 | Lab Maintainer |
 | 9 | espuni | 45 | — |
 | 10 | RMLearney | 33 | — |
-| 11 | thidalgo | 31 | — |
+| 11 | thidalgo | 30 | — |
 | 12 | davidejalexander | 27 | SIG member |
 | 13 | PStLouis | 26 | Lab Maintainer, Project Maintainer |
-| 14 | Timbl | 25 | — |
-| 15 | [VishnuSanal](https://github.com/VishnuSanal) | 25 | multipaz maintainer, Project Maintainer |
-| 16 | [swcurran](https://github.com/swcurran) | 24 | Lab Maintainer, TAC members, Project Maintainer |
-| 17 | ai Igor | 24 | — |
+| 14 | [VishnuSanal](https://github.com/VishnuSanal) | 26 | multipaz maintainer, Project Maintainer |
+| 15 | Timbl | 25 | — |
+| 16 | ai Igor | 24 | — |
+| 17 | [swcurran](https://github.com/swcurran) | 22 | Lab Maintainer, TAC members, Project Maintainer |
 | 18 | Thomas Tran | 21 | Lab Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | kukgini | 18 | — |
@@ -77,52 +77,51 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 66 | [cvarjao](https://github.com/cvarjao) | 3 | bifold maintainers, Project Maintainer |
 | 67 | Alan poon | 3 | — |
 | 68 | André Engelhorn | 3 | — |
-| 69 | Bilal | 2 | — |
-| 70 | [esplinr](https://github.com/esplinr) | 2 | — |
-| 71 | Maticus | 2 | — |
-| 72 | Micah Peltier | 2 | — |
-| 73 | mobappdev | 2 | — |
-| 74 | Soloshade | 2 | — |
-| 75 | Gordito Ancestral | 2 | — |
-| 76 | Akshay Kurhekar | 2 | — |
-| 77 | nerio | 2 | — |
-| 78 | Thilina Senarath | 2 | — |
-| 79 | Harsh | 2 | — |
-| 80 | José Puma | 2 | — |
-| 81 | KrishNa | 2 | — |
-| 82 | ademait | 2 | — |
-| 83 | develicit | 1 | — |
-| 84 | tume2104 | 1 | — |
-| 85 | Sagara | 1 | Project Maintainer |
-| 86 | feldim2425 | 1 | — |
-| 87 | Sagar Khole | 1 | — |
-| 88 | amanda | 1 | — |
-| 89 | senu | 1 | — |
-| 90 | BrunoM | 1 | — |
-| 91 | Jazz | 1 | — |
-| 92 | Yunna | 1 | — |
-| 93 | LukeBC | 1 | — |
-| 94 | Ankita | 1 | — |
-| 95 | Pankti | 1 | — |
-| 96 | Nahuel_NP | 1 | — |
-| 97 | Selix | 1 | — |
-| 98 | Jessie | 1 | — |
-| 99 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
-| 100 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
-| 101 | anil.helvaci \| GMT +3 | 1 | — |
-| 102 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
-| 103 | rosterbyte | 1 | — |
-| 104 | Alisson-Dev-Zolvency | 1 | — |
-| 105 | geertdoornbos | 1 | — |
-| 106 | Daev Mithran | 1 | — |
-| 107 | SRellihan.Phinxlab | 1 | — |
-| 108 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
-| 109 | Thomas T | 1 | — |
-| 110 | Arsalan Shahzad | 1 | — |
-| 111 | trinityinvestor | 1 | — |
-| 112 | Michael | 1 | — |
-| 113 | latika_04_17594 | 1 | — |
-| 114 | michkauf | 1 | — |
-| 115 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
-| 116 | Aaron | 1 | — |
-| 117 | ζατch bell | 1 | — |
+| 69 | [esplinr](https://github.com/esplinr) | 2 | — |
+| 70 | Maticus | 2 | — |
+| 71 | Micah Peltier | 2 | — |
+| 72 | mobappdev | 2 | — |
+| 73 | Soloshade | 2 | — |
+| 74 | Gordito Ancestral | 2 | — |
+| 75 | Akshay Kurhekar | 2 | — |
+| 76 | nerio | 2 | — |
+| 77 | Thilina Senarath | 2 | — |
+| 78 | Harsh | 2 | — |
+| 79 | José Puma | 2 | — |
+| 80 | KrishNa | 2 | — |
+| 81 | ademait | 2 | — |
+| 82 | develicit | 1 | — |
+| 83 | tume2104 | 1 | — |
+| 84 | Sagara | 1 | Project Maintainer |
+| 85 | feldim2425 | 1 | — |
+| 86 | Sagar Khole | 1 | — |
+| 87 | amanda | 1 | — |
+| 88 | senu | 1 | — |
+| 89 | BrunoM | 1 | — |
+| 90 | Jazz | 1 | — |
+| 91 | Yunna | 1 | — |
+| 92 | LukeBC | 1 | — |
+| 93 | Ankita | 1 | — |
+| 94 | Pankti | 1 | — |
+| 95 | Nahuel_NP | 1 | — |
+| 96 | Selix | 1 | — |
+| 97 | Jessie | 1 | — |
+| 98 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
+| 99 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
+| 100 | anil.helvaci \| GMT +3 | 1 | — |
+| 101 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
+| 102 | rosterbyte | 1 | — |
+| 103 | Alisson-Dev-Zolvency | 1 | — |
+| 104 | geertdoornbos | 1 | — |
+| 105 | Daev Mithran | 1 | — |
+| 106 | SRellihan.Phinxlab | 1 | — |
+| 107 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
+| 108 | Thomas T | 1 | — |
+| 109 | Arsalan Shahzad | 1 | — |
+| 110 | trinityinvestor | 1 | — |
+| 111 | Michael | 1 | — |
+| 112 | latika_04_17594 | 1 | — |
+| 113 | michkauf | 1 | — |
+| 114 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
+| 115 | Aaron | 1 | — |
+| 116 | ζατch bell | 1 | — |

@@ -9,7 +9,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 20
 - **Inactive (no msgs in 365d):** 11
 - **Never posted (0 all-time):** 4
-- **Report generated:** 2026-12-15
+- **Report generated:** 2026-12-16
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -18,7 +18,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | PQCA-bot | LF Staff | never | 0 | 0 | 0 | 0 | 0 |
 | Tomaz | LF Staff | never | 0 | 0 | 0 | 0 | 0 |
 | [davidwboswell](https://github.com/davidwboswell) | LF Staff | 2024-02-01 | 0 | 0 | 0 | 2 | **77** (elsewhere) |
-| [SeanBohan](https://github.com/SeanBohan) | LF Staff | 2024-02-01 | 0 | 0 | 0 | 2 | **364** (elsewhere) |
+| [SeanBohan](https://github.com/SeanBohan) | LF Staff | 2024-02-01 | 0 | 0 | 0 | 2 | **357** (elsewhere) |
 | [danielabarbosa](https://github.com/daniela-barbosa) | LF Staff | 2024-02-02 | 0 | 0 | 0 | 2 | **6** (elsewhere) |
 | Jason Goertzen | Project Maintainer, Open Quantum Safe maintainer | 2024-09-04 | 0 | 0 | 0 | 23 | 0 |
 | [Nigel Jones](https://github.com/planetf1) | PQ Code Package Maintainer, Project Maintainer | 2025-06-02 | 0 | 0 | 0 | 182 | 0 |
@@ -32,5 +32,5 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [RyJones](https://github.com/ryjones) | LF Staff | 2026-12-10 | 1 | 3 | 46 | 328 | 1,009 |
 | Hanno | PQ Code Package Maintainer | 2026-11-24 | 1 | 8 | 67 | 413 | 67 |
 | [Matthias Kannwischer](https://github.com/mkannwischer) | PQ Code Package Maintainer, Project Maintainer | 2026-11-10 | 0 | 28 | 266 | 1,167 | 266 |
-| Rod | PQ Code Package Maintainer, Project Maintainer | 2026-12-07 | 3 | 54 | 358 | 1,325 | 358 |
+| Rod | PQ Code Package Maintainer, Project Maintainer | 2026-12-07 | 3 | 54 | 356 | 1,325 | 356 |
 
