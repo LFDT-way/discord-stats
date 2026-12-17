@@ -4,9 +4,9 @@
 - **Category:** ToIP
 - **Channel ID:** 1414672107836539070
 - **Total Messages:** 55
-- **Last 30 Days:** 7
-- **Last 90 Days:** 29
-- **Last 365 Days:** 53
+- **Last 30 Days:** 6
+- **Last 90 Days:** 26
+- **Last 365 Days:** 52
 - **First Message:** 2025-10-01
 - **Last Message:** 2026-12-01
 
@@ -17,15 +17,15 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [firegod](https://github.com/wenjing) | 4 | Project Maintainer, ToIP |
-| 2 | Sankalp Gilda (Independent) | 2 | — |
-| 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
+| 3 | Sankalp Gilda (Independent) | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [firegod](https://github.com/wenjing) | 15 | Project Maintainer, ToIP |
-| 2 | microbiocarly | 8 | Project Maintainer, ToIP |
+| 1 | [firegod](https://github.com/wenjing) | 13 | Project Maintainer, ToIP |
+| 2 | microbiocarly | 7 | Project Maintainer, ToIP |
 | 3 | [drummondreed](https://github.com/talltree) | 3 | Project Maintainer, ToIP |
 | 4 | Sankalp Gilda (Independent) | 2 | — |
 | 5 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
@@ -37,8 +37,8 @@
 | 1 | [firegod](https://github.com/wenjing) | 28 | Project Maintainer, ToIP |
 | 2 | microbiocarly | 8 | Project Maintainer, ToIP |
 | 3 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
-| 4 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 5 | Project Maintainer, ToIP |
-| 5 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
+| 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
+| 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 4 | Project Maintainer, ToIP |
 
 ### All Time
 

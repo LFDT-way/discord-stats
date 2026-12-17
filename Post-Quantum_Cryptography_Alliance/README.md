@@ -2,8 +2,8 @@
 
 - **Guild ID:** 1202723482224295936
 - **Total Messages:** 4,653
-- **Last 30 Days:** 38
-- **Last 90 Days:** 187
+- **Last 30 Days:** 34
+- **Last 90 Days:** 182
 - **Last 365 Days:** 1,077 — [active users](users.md)
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-16
@@ -13,11 +13,11 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,673 | 11 | 107 | 820 | 2024-02-03 | 2026-12-15 |
-| [Welcome](Welcome/README.md) | 534 | 15 | 49 | 148 | 2024-02-01 | 2026-12-16 |
-| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 297 | 8 | 25 | 80 | 2024-02-03 | 2026-12-16 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,673 | 10 | 107 | 820 | 2024-02-03 | 2026-12-15 |
+| [Welcome](Welcome/README.md) | 534 | 12 | 49 | 148 | 2024-02-01 | 2026-12-16 |
+| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 297 | 8 | 21 | 80 | 2024-02-03 | 2026-12-16 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
-| [CBOMKit](CBOMKit/README.md) | 54 | 3 | 5 | 16 | 2025-05-06 | 2026-12-13 |
+| [CBOMKit](CBOMKit/README.md) | 54 | 3 | 4 | 16 | 2025-05-06 | 2026-12-13 |
 | [Uncategorized](Uncategorized/README.md) | 11 | 0 | 0 | 6 | 2024-02-03 | 2026-05-18 |
 | [WORKING GROUPS](WORKING_GROUPS/README.md) | 2 | 0 | 0 | 0 | 2024-04-30 | 2024-09-11 |
 | [Longfellow](Longfellow/README.md) | 1 | 1 | 1 | 1 | 2026-11-25 | 2026-11-25 |
@@ -31,8 +31,8 @@
 | 1 | kstzv | 4 | — |
 | 2 | Sai_Sindhush | 3 | — |
 | 3 | Celso Arruda | 3 | — |
-| 4 | Rod | 3 | PQ Code Package Maintainer, Project Maintainer |
-| 5 | Ben | 3 | — |
+| 4 | Brenewal | 2 | — |
+| 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
 
 ### Last 90 Days
 
@@ -41,8 +41,8 @@
 | 1 | Rod | 54 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 28 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 8 | PQ Code Package Maintainer |
-| 4 | θρπχι | 8 | — |
-| 5 | Severus Snape | 6 | — |
+| 4 | Severus Snape | 6 | — |
+| 5 | Jarek Duda | 5 | — |
 
 ### Last 365 Days
 

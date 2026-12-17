@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1562155837202501673
-- **Total Messages in Category:** 178
-- **Last 30 Days:** 167
-- **Last 90 Days:** 178
-- **Last 365 Days:** 178
+- **Total Messages in Category:** 187
+- **Last 30 Days:** 172
+- **Last 90 Days:** 187
+- **Last 365 Days:** 187
 - **First Message:** 2026-10-21
-- **Last Message:** 2026-12-16
+- **Last Message:** 2026-12-17
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-16 | 160 | 170 | 170 | 170 |
+| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-17 | 165 | 179 | 179 | 179 |
 | [thunderid-help](thunderid-help_1562156064588304485.md) | 2026-12-10 | 7 | 8 | 8 | 8 |
 
 ## Most Active Users
@@ -23,52 +23,52 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Brion | 31 | — |
-| 2 | Udesh Athukorala | 22 | — |
-| 3 | Malith Dilshan | 18 | — |
-| 4 | PasinduYeshan | 13 | — |
-| 5 | ImalshaD | 10 | — |
+| 2 | Malith Dilshan | 24 | — |
+| 3 | Udesh Athukorala | 22 | — |
+| 4 | PasinduYeshan | 14 | — |
+| 5 | ImalshaD | 11 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Brion | 31 | — |
-| 2 | Udesh Athukorala | 22 | — |
-| 3 | Malith Dilshan | 18 | — |
-| 4 | PasinduYeshan | 13 | — |
-| 5 | ImalshaD | 10 | — |
+| 2 | Malith Dilshan | 24 | — |
+| 3 | Udesh Athukorala | 22 | — |
+| 4 | PasinduYeshan | 14 | — |
+| 5 | ImalshaD | 11 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Brion | 31 | — |
-| 2 | Udesh Athukorala | 22 | — |
-| 3 | Malith Dilshan | 18 | — |
-| 4 | PasinduYeshan | 13 | — |
-| 5 | ImalshaD | 10 | — |
+| 2 | Malith Dilshan | 24 | — |
+| 3 | Udesh Athukorala | 22 | — |
+| 4 | PasinduYeshan | 14 | — |
+| 5 | ImalshaD | 11 | — |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Brion | 31 | — |
-| 2 | Udesh Athukorala | 22 | — |
-| 3 | Malith Dilshan | 18 | — |
-| 4 | PasinduYeshan | 13 | — |
-| 5 | ImalshaD | 10 | — |
+| 2 | Malith Dilshan | 24 | — |
+| 3 | Udesh Athukorala | 22 | — |
+| 4 | PasinduYeshan | 14 | — |
+| 5 | ImalshaD | 11 | — |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 178 |
+| 2026 | 187 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 89 |
+| 2026-12 | 98 |
 | 2026-11 | 87 |
 | 2026-10 | 2 |
 
@@ -76,7 +76,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-16 | 5 |
+| 2026-12-17 | 6 |
+| 2026-12-16 | 8 |
 | 2026-12-15 | 4 |
 | 2026-12-14 | 8 |
 | 2026-12-13 | 1 |

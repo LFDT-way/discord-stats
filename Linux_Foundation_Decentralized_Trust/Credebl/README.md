@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 441
 - **Last 30 Days:** 20
 - **Last 90 Days:** 26
-- **Last 365 Days:** 167
+- **Last 365 Days:** 166
 - **First Message:** 2025-01-23
 - **Last Message:** 2026-12-16
 
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [credebl](credebl_1331657363161219082.md) | 2026-12-16 | 9 | 15 | 114 | 297 |
-| [credebl-maintainers](credebl-maintainers_1354091009813905488.md) | 2026-12-08 | 11 | 11 | 49 | 69 |
+| [credebl-maintainers](credebl-maintainers_1354091009813905488.md) | 2026-12-08 | 11 | 11 | 48 | 69 |
 | [credebl-platform](credebl-platform_1354090545043210362.md) | 2025-09-30 | 0 | 0 | 0 | 61 |
 | [credebl-announcement](credebl-announcement_1354090474654404660.md) | 2026-04-09 | 0 | 0 | 4 | 14 |
 
@@ -47,8 +47,8 @@
 | 1 | amitthosare | 32 | Credebl maintainer, Project Maintainer |
 | 2 | Ankita | 21 | Credebl maintainer, Project Maintainer |
 | 3 | PriyanshuZone | 19 | — |
-| 4 | [Ajay Jadhav](https://github.com/ajile-in) | 13 | Credebl maintainer, Project Maintainer |
-| 5 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
+| 4 | [Ry Jones](https://github.com/ryjones) | 13 | lfdt-ca, LFDT Staff |
+| 5 | tsheringgyeltshen | 13 | — |
 
 ### All Time
 

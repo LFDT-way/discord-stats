@@ -4,7 +4,7 @@
 - **Category:** PQ Code Package
 - **Channel ID:** 1249565286638682122
 - **Total Messages:** 1,012
-- **Last 30 Days:** 3
+- **Last 30 Days:** 2
 - **Last 90 Days:** 85
 - **Last 365 Days:** 447
 - **First Message:** 2024-06-10
@@ -18,7 +18,6 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Taylor | 1 | — |
 | 2 | Hanno | 1 | PQ Code Package Maintainer |
-| 3 | Rod | 1 | PQ Code Package Maintainer, Project Maintainer |
 
 ### Last 90 Days
 

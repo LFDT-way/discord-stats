@@ -2,21 +2,21 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1179453189368586260
-- **Total Messages in Category:** 4,003
-- **Last 30 Days:** 36
-- **Last 90 Days:** 288
-- **Last 365 Days:** 1,245
+- **Total Messages in Category:** 4,008
+- **Last 30 Days:** 41
+- **Last 90 Days:** 287
+- **Last 365 Days:** 1,233
 - **First Message:** 2023-11-08
-- **Last Message:** 2026-12-15
+- **Last Message:** 2026-12-16
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [credo](credo_1179453305856991263.md) | 2026-12-15 | 4 | 24 | 123 | 1,110 |
-| [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 2 | 11 | 116 | 920 |
-| [multipaz](multipaz_1179828955717574707.md) | 2026-12-15 | 29 | 65 | 234 | 706 |
-| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 0 | 160 | 646 | 671 |
+| [credo](credo_1179453305856991263.md) | 2026-12-15 | 4 | 24 | 119 | 1,110 |
+| [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 2 | 11 | 113 | 920 |
+| [multipaz](multipaz_1179828955717574707.md) | 2026-12-16 | 34 | 67 | 239 | 711 |
+| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 0 | 157 | 636 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
 | [askar](askar_1286299889961009293.md) | 2026-12-07 | 1 | 1 | 2 | 106 |
 | [owl](owl_1214965981470924911.md) | 2026-05-07 | 0 | 0 | 9 | 85 |
@@ -31,7 +31,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [davidz25](https://github.com/davidz25) | 16 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 1 | [davidz25](https://github.com/davidz25) | 21 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 2 | [VishnuSanal](https://github.com/VishnuSanal) | 9 | multipaz maintainer, Project Maintainer |
 | 3 | Aftab Saraz | 3 | — |
 | 4 | Jason | 2 | bifold maintainers, Project Maintainer |
@@ -42,8 +42,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | birte_lr | 61 | — |
-| 2 | [Mirko](https://github.com/cre8) | 55 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 3 | [davidz25](https://github.com/davidz25) | 38 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | [Mirko](https://github.com/cre8) | 53 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 3 | [davidz25](https://github.com/davidz25) | 42 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | [VishnuSanal](https://github.com/VishnuSanal) | 16 | multipaz maintainer, Project Maintainer |
 | 5 | [esune](https://github.com/esune) | 16 | Project Maintainer |
 
@@ -51,9 +51,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 337 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | [davidz25](https://github.com/davidz25) | 119 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 3 | Cyril | 116 | — |
+| 1 | [Mirko](https://github.com/cre8) | 332 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 2 | [davidz25](https://github.com/davidz25) | 124 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | Cyril | 113 | — |
 | 4 | birte_lr | 61 | — |
 | 5 | [Ry Jones, OWF](https://github.com/ryjones) | 59 | Linux Foundation Staff |
 
@@ -62,7 +62,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 403 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | [davidz25](https://github.com/davidz25) | 334 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 2 | [davidz25](https://github.com/davidz25) | 339 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 206 | Linux Foundation Staff |
 | 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 177 | Linux Foundation Staff |
 | 5 | [Timo Glastra](https://github.com/TimoGlastra) | 176 | credo maintainers, Project Maintainer |
@@ -71,7 +71,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,208 |
+| 2026 | 1,213 |
 | 2025 | 1,412 |
 | 2024 | 1,309 |
 | 2023 | 74 |
@@ -80,7 +80,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 31 |
+| 2026-12 | 36 |
 | 2026-11 | 33 |
 | 2026-10 | 142 |
 | 2026-09 | 129 |
@@ -123,6 +123,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-16 | 5 |
 | 2026-12-15 | 6 |
 | 2026-12-14 | 1 |
 | 2026-12-12 | 1 |

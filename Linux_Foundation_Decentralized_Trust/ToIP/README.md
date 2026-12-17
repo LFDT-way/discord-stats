@@ -2,37 +2,37 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1357322461947101405
-- **Total Messages in Category:** 4,579
-- **Last 30 Days:** 165
-- **Last 90 Days:** 741
-- **Last 365 Days:** 2,775
+- **Total Messages in Category:** 4,605
+- **Last 30 Days:** 184
+- **Last 90 Days:** 751
+- **Last 365 Days:** 2,798
 - **First Message:** 2024-04-10
-- **Last Message:** 2026-12-16
+- **Last Message:** 2026-12-17
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [toip-aim-wg](toip-aim-wg_1379651804790264018.md) | 2026-12-16 | 32 | 110 | 600 | 899 |
+| [toip-aim-wg](toip-aim-wg_1379651804790264018.md) | 2026-12-17 | 34 | 109 | 601 | 902 |
 | [identus-maintainers](identus-maintainers_1226983777687965707.md) | 2026-08-28 | 0 | 0 | 86 | 747 |
-| [toip-decen-trust-graph-wg](toip-decen-trust-graph-wg_1414670897037443205.md) | 2026-12-16 | 25 | 94 | 368 | 508 |
-| [toip-trust-registry-tf](toip-trust-registry-tf_1414671976831910049.md) | 2026-12-15 | 10 | 68 | 255 | 317 |
+| [toip-decen-trust-graph-wg](toip-decen-trust-graph-wg_1414670897037443205.md) | 2026-12-17 | 27 | 94 | 370 | 510 |
+| [toip-trust-registry-tf](toip-trust-registry-tf_1414671976831910049.md) | 2026-12-17 | 15 | 71 | 260 | 322 |
 | [toip-bite-size-trust-tf](toip-bite-size-trust-tf_1414670208085528607.md) | 2026-12-07 | 3 | 11 | 183 | 316 |
-| [toip-general](toip-general_1357323158935572581.md) | 2026-12-16 | 11 | 44 | 163 | 306 |
-| [toip-ecosystem-governance-wg](toip-ecosystem-governance-wg_1414671336697233499.md) | 2026-12-16 | 27 | 174 | 278 | 297 |
-| [toip-governance-architecture-tf](toip-governance-architecture-tf_1414671405383159808.md) | 2026-12-02 | 2 | 24 | 137 | 190 |
+| [toip-ecosystem-governance-wg](toip-ecosystem-governance-wg_1414671336697233499.md) | 2026-12-17 | 39 | 186 | 290 | 309 |
+| [toip-general](toip-general_1357323158935572581.md) | 2026-12-16 | 13 | 47 | 166 | 309 |
+| [toip-governance-architecture-tf](toip-governance-architecture-tf_1414671405383159808.md) | 2026-12-17 | 2 | 23 | 138 | 191 |
 | [toip-risk-assessment-harms-prevention-tf](toip-risk-assessment-harms-prevention-tf_1445860549685678080.md) | 2026-12-11 | 20 | 78 | 169 | 183 |
-| [toip-steering-committee](toip-steering-committee_1414671746065371186.md) | 2026-12-07 | 3 | 16 | 134 | 172 |
+| [toip-steering-committee](toip-steering-committee_1414671746065371186.md) | 2026-12-07 | 3 | 13 | 134 | 172 |
 | [toip-keri-suite-wg](toip-keri-suite-wg_1414671689005928579.md) | 2026-11-27 | 2 | 3 | 29 | 99 |
 | [toip-dtgwg-zkp-tf](toip-dtgwg-zkp-tf_1521314643124162570.md) | 2026-12-15 | 6 | 22 | 87 | 87 |
 | [toip-symposium](toip-symposium_1414380462863945768.md) | 2025-12-03 | 0 | 0 | 0 | 79 |
 | [toip-concepts-terminology-wg](toip-concepts-terminology-wg_1414670384539897876.md) | 2026-12-07 | 4 | 11 | 42 | 77 |
 | [toip-technology-stack-wg](toip-technology-stack-wg_1414671863057223820.md) | 2026-11-30 | 1 | 14 | 62 | 68 |
-| [toip-trust-spanning-protocol-tf](toip-trust-spanning-protocol-tf_1414672107836539070.md) | 2026-12-01 | 7 | 29 | 53 | 55 |
-| [toip-dtgwg-htx-tf](toip-dtgwg-htx-tf_1532149134327546047.md) | 2026-12-02 | 7 | 26 | 55 | 55 |
+| [toip-trust-spanning-protocol-tf](toip-trust-spanning-protocol-tf_1414672107836539070.md) | 2026-12-01 | 6 | 26 | 52 | 55 |
+| [toip-dtgwg-htx-tf](toip-dtgwg-htx-tf_1532149134327546047.md) | 2026-12-02 | 5 | 26 | 55 | 55 |
 | [toip-high-assurance-vid-tf](toip-high-assurance-vid-tf_1414671546940915854.md) | 2026-08-03 | 0 | 0 | 25 | 37 |
 | [toip-data-model-and-repr-wg](toip-data-model-and-repr-wg_1414671233903235142.md) | 2026-09-30 | 0 | 2 | 10 | 34 |
-| [toip-dtgwg-cred-tf](toip-dtgwg-cred-tf_1437931170171060244.md) | 2026-12-07 | 4 | 7 | 14 | 21 |
+| [toip-dtgwg-cred-tf](toip-dtgwg-cred-tf_1437931170171060244.md) | 2026-12-07 | 3 | 7 | 14 | 21 |
 | [toip-introductions](toip-introductions_1414671613626155201.md) | 2026-12-10 | 1 | 2 | 16 | 18 |
 | [toip-announcements](toip-announcements_1357322629941428436.md) | 2026-06-12 | 0 | 0 | 3 | 6 |
 | [toip-did-scid-method-tf](toip-did-scid-method-tf_1414671169017217239.md) | 2026-10-29 | 0 | 6 | 6 | 6 |
@@ -44,47 +44,47 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 58 | Lab Leader |
-| 2 | [firegod](https://github.com/wenjing) | 24 | Project Maintainer, ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 13 | Project Maintainer, ToIP |
-| 4 | microbiocarly | 13 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 67 | Lab Leader |
+| 2 | [firegod](https://github.com/wenjing) | 25 | Project Maintainer, ToIP |
+| 3 | microbiocarly | 19 | Project Maintainer, ToIP |
+| 4 | [drummondreed](https://github.com/talltree) | 14 | Project Maintainer, ToIP |
 | 5 | stevevitka | 9 | ToIP |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 245 | Lab Leader |
-| 2 | microbiocarly | 103 | Project Maintainer, ToIP |
-| 3 | [firegod](https://github.com/wenjing) | 81 | Project Maintainer, ToIP |
-| 4 | [drummondreed](https://github.com/talltree) | 79 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 256 | Lab Leader |
+| 2 | microbiocarly | 106 | Project Maintainer, ToIP |
+| 3 | [drummondreed](https://github.com/talltree) | 79 | Project Maintainer, ToIP |
+| 4 | [firegod](https://github.com/wenjing) | 76 | Project Maintainer, ToIP |
 | 5 | [Ry Jones](https://github.com/ryjones) | 40 | lfdt-ca, LFDT Staff |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 766 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 361 | Project Maintainer, ToIP |
-| 3 | microbiocarly | 351 | Project Maintainer, ToIP |
-| 4 | [firegod](https://github.com/wenjing) | 277 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 779 | Lab Leader |
+| 2 | [drummondreed](https://github.com/talltree) | 362 | Project Maintainer, ToIP |
+| 3 | microbiocarly | 357 | Project Maintainer, ToIP |
+| 4 | [firegod](https://github.com/wenjing) | 276 | Project Maintainer, ToIP |
 | 5 | stevevitka | 123 | ToIP |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 816 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 547 | Project Maintainer, ToIP |
-| 3 | microbiocarly | 521 | Project Maintainer, ToIP |
-| 4 | [firegod](https://github.com/wenjing) | 408 | Project Maintainer, ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 829 | Lab Leader |
+| 2 | [drummondreed](https://github.com/talltree) | 548 | Project Maintainer, ToIP |
+| 3 | microbiocarly | 527 | Project Maintainer, ToIP |
+| 4 | [firegod](https://github.com/wenjing) | 409 | Project Maintainer, ToIP |
 | 5 | [Ry Jones](https://github.com/ryjones) | 379 | lfdt-ca, LFDT Staff |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 2,751 |
+| 2026 | 2,777 |
 | 2025 | 1,575 |
 | 2024 | 253 |
 
@@ -92,7 +92,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 101 |
+| 2026-12 | 127 |
 | 2026-11 | 168 |
 | 2026-10 | 353 |
 | 2026-09 | 204 |
@@ -129,7 +129,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-16 | 5 |
+| 2026-12-17 | 10 |
+| 2026-12-16 | 21 |
 | 2026-12-15 | 8 |
 | 2026-12-14 | 7 |
 | 2026-12-12 | 2 |

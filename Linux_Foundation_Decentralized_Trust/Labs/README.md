@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1536679010086555709
-- **Total Messages in Category:** 21,658
-- **Last 30 Days:** 77
-- **Last 90 Days:** 301
-- **Last 365 Days:** 972
+- **Total Messages in Category:** 21,659
+- **Last 30 Days:** 74
+- **Last 90 Days:** 302
+- **Last 365 Days:** 965
 - **First Message:** 2021-11-05
-- **Last Message:** 2026-12-16
+- **Last Message:** 2026-12-17
 
 ## Channels in Category
 
@@ -20,9 +20,9 @@
 | [caliper-contributors](caliper-contributors_941417722946924554.md) | 2026-10-19 | 0 | 1 | 7 | 1,186 |
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
 | [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-16 | 14 | 34 | 193 | 371 |
-| [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 40 | 178 | 178 | 178 |
-| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 7 | 14 | 59 | 164 |
-| [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 72 | 148 |
+| [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 36 | 178 | 178 | 178 |
+| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 7 | 14 | 58 | 164 |
+| [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 65 | 148 |
 | [labs-governance](labs-governance_1182026443006414898.md) | 2026-11-19 | 1 | 10 | 13 | 110 |
 | [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-14 | 3 | 18 | 101 | 101 |
 | [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-02 | 6 | 15 | 93 | 93 |
@@ -41,9 +41,9 @@
 | [fabric-sdk-rust](fabric-sdk-rust_1419694192921153669.md) | 2026-02-02 | 0 | 0 | 1 | 5 |
 | [caliper-announcements](caliper-announcements_941417775275065364.md) | 2025-10-03 | 0 | 0 | 0 | 5 |
 | [caliper-github](caliper-github_943549642824638544.md) | 2024-04-12 | 0 | 0 | 0 | 4 |
+| [os_frontiers](os_frontiers_1498334265769726123.md) | 2026-12-17 | 1 | 3 | 3 | 3 |
 | [agent-authority-conformance](agent-authority-conformance_1542096589961699369.md) | 2026-08-26 | 0 | 0 | 3 | 3 |
 | [veltoracore](veltoracore_1504169634910310410.md) | 2026-09-22 | 0 | 1 | 2 | 2 |
-| [os_frontiers](os_frontiers_1498334265769726123.md) | 2026-10-09 | 0 | 2 | 2 | 2 |
 | [tegaris](tegaris_1572551833615081512.md) | 2026-12-04 | 1 | 1 | 1 | 1 |
 
 ## Most Active Users
@@ -52,9 +52,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 20 | lfdt-ca, LFDT Staff |
-| 2 | Edward Wertz (Hashgraph) | 12 | Lab Leader |
-| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 10 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [JessicaG](https://github.com/jwagantall) | 18 | lfdt-ca, LFDT Staff |
+| 2 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 10 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 3 | Edward Wertz (Hashgraph) | 10 | Lab Leader |
 | 4 | [DanielSzego](https://github.com/Daniel-Szego) | 7 | Meetup Organizer |
 | 5 | [OA](https://github.com/pv-sarvesh) | 5 | Lab Leader |
 
@@ -76,7 +76,7 @@
 | 2 | [Ry Jones](https://github.com/ryjones) | 85 | lfdt-ca, LFDT Staff |
 | 3 | [JessicaG](https://github.com/jwagantall) | 78 | lfdt-ca, LFDT Staff |
 | 4 | Edward Wertz (Hashgraph) | 64 | Lab Leader |
-| 5 | [DanielSzego](https://github.com/Daniel-Szego) | 53 | Meetup Organizer |
+| 5 | [DanielSzego](https://github.com/Daniel-Szego) | 52 | Meetup Organizer |
 
 ### All Time
 
@@ -92,7 +92,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 941 |
+| 2026 | 942 |
 | 2025 | 1,008 |
 | 2024 | 2,099 |
 | 2023 | 7,409 |
@@ -103,7 +103,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 29 |
+| 2026-12 | 30 |
 | 2026-11 | 138 |
 | 2026-10 | 104 |
 | 2026-09 | 42 |
@@ -168,6 +168,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-17 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-15 | 6 |
 | 2026-12-14 | 2 |

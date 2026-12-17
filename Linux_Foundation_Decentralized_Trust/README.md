@@ -1,50 +1,50 @@
 # Guild Report: Linux Foundation Decentralized Trust
 
 - **Guild ID:** 905194001349627914
-- **Total Messages:** 170,245
-- **Last 30 Days:** 1,058
-- **Last 90 Days:** 2,883
-- **Last 365 Days:** 11,448 — [active users](users.md)
+- **Total Messages:** 170,327
+- **Last 30 Days:** 1,106
+- **Last 90 Days:** 2,928
+- **Last 365 Days:** 11,492 — [active users](users.md)
 - **First Message:** 2021-11-02
-- **Last Message:** 2026-12-16
+- **Last Message:** 2026-12-17
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Besu](Besu/README.md) | 48,008 | 109 | 429 | 1,733 | 2021-11-09 | 2026-12-16 |
+| [Besu](Besu/README.md) | 48,014 | 111 | 432 | 1,737 | 2021-11-09 | 2026-12-17 |
 | [Firefly](Firefly/README.md) | 26,679 | 19 | 28 | 626 | 2022-01-05 | 2026-12-09 |
-| [Labs](Labs/README.md) | 21,658 | 77 | 301 | 972 | 2021-11-05 | 2026-12-16 |
-| [Fabric](Fabric/README.md) | 19,705 | 16 | 51 | 279 | 2021-11-07 | 2026-12-14 |
-| [Welcome](Welcome/README.md) | 14,202 | 15 | 91 | 338 | 2022-03-03 | 2026-12-15 |
+| [Labs](Labs/README.md) | 21,659 | 74 | 302 | 965 | 2021-11-05 | 2026-12-17 |
+| [Fabric](Fabric/README.md) | 19,705 | 16 | 50 | 276 | 2021-11-07 | 2026-12-14 |
+| [Welcome](Welcome/README.md) | 14,203 | 16 | 91 | 339 | 2022-03-03 | 2026-12-17 |
 | [Archived Channels 2](Archived_Channels_2/README.md) | 7,188 | 0 | 1 | 28 | 2022-02-12 | 2026-09-24 |
-| [Indy](Indy/README.md) | 6,286 | 3 | 8 | 51 | 2022-01-20 | 2026-12-15 |
-| [ToIP](ToIP/README.md) | 4,579 | 165 | 741 | 2,775 | 2024-04-10 | 2026-12-16 |
-| [Technical Advisory Council](Technical_Advisory_Council/README.md) | 2,686 | 28 | 125 | 390 | 2022-02-10 | 2026-12-15 |
-| [Cacti](Cacti/README.md) | 2,407 | 28 | 59 | 262 | 2021-11-11 | 2026-12-11 |
-| [Newbies](Newbies/README.md) | 2,387 | 2 | 5 | 98 | 2023-09-10 | 2026-12-12 |
-| [Hiero](Hiero/README.md) | 2,215 | 31 | 162 | 1,501 | 2024-09-11 | 2026-12-14 |
-| [Paladin](Paladin/README.md) | 1,808 | 70 | 156 | 508 | 2024-07-08 | 2026-12-15 |
+| [Indy](Indy/README.md) | 6,286 | 3 | 8 | 50 | 2022-01-20 | 2026-12-15 |
+| [ToIP](ToIP/README.md) | 4,605 | 184 | 751 | 2,798 | 2024-04-10 | 2026-12-17 |
+| [Technical Advisory Council](Technical_Advisory_Council/README.md) | 2,692 | 33 | 126 | 395 | 2022-02-10 | 2026-12-17 |
+| [Cacti](Cacti/README.md) | 2,407 | 25 | 59 | 262 | 2021-11-11 | 2026-12-11 |
+| [Newbies](Newbies/README.md) | 2,387 | 2 | 5 | 95 | 2023-09-10 | 2026-12-12 |
+| [Hiero](Hiero/README.md) | 2,215 | 29 | 157 | 1,500 | 2024-09-11 | 2026-12-14 |
+| [Paladin](Paladin/README.md) | 1,808 | 69 | 156 | 497 | 2024-07-08 | 2026-12-15 |
 | [Iroha](Iroha/README.md) | 1,690 | 6 | 6 | 7 | 2022-02-10 | 2026-12-06 |
 | [Staff](Staff/README.md) | 1,581 | 0 | 5 | 36 | 2021-11-03 | 2026-10-12 |
-| [Web3j](Web3j/README.md) | 1,454 | 17 | 76 | 210 | 2024-01-11 | 2026-12-15 |
+| [Web3j](Web3j/README.md) | 1,455 | 18 | 76 | 211 | 2024-01-11 | 2026-12-17 |
 | [Regional Chapters](Regional_Chapters/README.md) | 890 | 2 | 5 | 53 | 2022-02-15 | 2026-12-03 |
 | [Identus](Identus/README.md) | 819 | 6 | 18 | 110 | 2024-06-18 | 2026-12-11 |
-| [Panurus](Panurus/README.md) | 755 | 45 | 77 | 222 | 2022-03-02 | 2026-12-14 |
+| [Panurus](Panurus/README.md) | 759 | 49 | 81 | 226 | 2022-03-02 | 2026-12-17 |
 | [Lockness](Lockness/README.md) | 654 | 3 | 7 | 188 | 2024-06-27 | 2026-12-03 |
 | [Anoncreds](Anoncreds/README.md) | 538 | 0 | 0 | 7 | 2022-10-26 | 2026-08-24 |
-| [Chaguar](Chaguar/README.md) | 496 | 73 | 131 | 416 | 2025-10-14 | 2026-12-15 |
-| [Credebl](Credebl/README.md) | 441 | 20 | 26 | 167 | 2025-01-23 | 2026-12-16 |
+| [Chaguar](Chaguar/README.md) | 496 | 66 | 128 | 412 | 2025-10-14 | 2026-12-15 |
+| [Credebl](Credebl/README.md) | 441 | 20 | 26 | 166 | 2025-01-23 | 2026-12-16 |
 | [Mentorship Program](Mentorship_Program/README.md) | 393 | 0 | 0 | 21 | 2022-03-16 | 2026-06-11 |
 | [Archived Channels](Archived_Channels/README.md) | 201 | 0 | 1 | 3 | 2022-02-23 | 2026-10-26 |
-| [ThunderID](ThunderID/README.md) | 178 | 167 | 178 | 178 | 2026-10-21 | 2026-12-16 |
-| [EUDIPLO](EUDIPLO/README.md) | 90 | 80 | 90 | 90 | 2026-11-09 | 2026-12-14 |
+| [ThunderID](ThunderID/README.md) | 187 | 172 | 187 | 187 | 2026-10-21 | 2026-12-17 |
+| [EUDIPLO](EUDIPLO/README.md) | 112 | 101 | 112 | 112 | 2026-11-09 | 2026-12-17 |
 | [propose-for-deletion](propose-for-deletion/README.md) | 55 | 0 | 0 | 5 | 2022-07-28 | 2026-02-03 |
 | [Lineth](Lineth/README.md) | 50 | 5 | 12 | 50 | 2026-05-11 | 2026-12-10 |
-| [Minokawa](Minokawa/README.md) | 38 | 4 | 13 | 36 | 2025-11-05 | 2026-12-14 |
+| [Minokawa](Minokawa/README.md) | 40 | 6 | 13 | 38 | 2025-11-05 | 2026-12-16 |
 | [Digital Credential Frameworks](Digital_Credential_Frameworks/README.md) | 37 | 37 | 37 | 37 | 2026-11-18 | 2026-12-15 |
-| [ibc](ibc/README.md) | 18 | 18 | 18 | 18 | 2026-11-19 | 2026-12-10 |
+| [ibc](ibc/README.md) | 22 | 22 | 22 | 22 | 2026-11-19 | 2026-12-16 |
 | [Uncategorized](Uncategorized/README.md) | 15 | 0 | 0 | 6 | 2021-11-02 | 2024-11-22 |
 | [SIGs and WGs](SIGs_and_WGs/README.md) | 14 | 0 | 14 | 14 | 2026-09-25 | 2026-10-13 |
 | [Labs](Labs/README.md) | 8 | 0 | 0 | 0 | 2022-09-18 | 2024-04-06 |
@@ -60,38 +60,38 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 74 | lfdt-ca, LFDT Staff |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 58 | Lab Leader |
-| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 51 | lfdt-ca, LFDT Staff |
-| 4 | [Matthew Whitehead](https://github.com/matthew1001) | 44 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 5 | [Mirko](https://github.com/cre8) | 34 | Project Maintainer |
+| 1 | [Ry Jones](https://github.com/ryjones) | 72 | lfdt-ca, LFDT Staff |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 67 | Lab Leader |
+| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 53 | lfdt-ca, LFDT Staff |
+| 4 | [Mirko](https://github.com/cre8) | 46 | Project Maintainer |
+| 5 | [Matthew Whitehead](https://github.com/matthew1001) | 41 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 245 | Lab Leader |
-| 2 | [Ry Jones](https://github.com/ryjones) | 202 | lfdt-ca, LFDT Staff |
-| 3 | [JessicaG](https://github.com/jwagantall) | 139 | lfdt-ca, LFDT Staff |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 256 | Lab Leader |
+| 2 | [Ry Jones](https://github.com/ryjones) | 200 | lfdt-ca, LFDT Staff |
+| 3 | [JessicaG](https://github.com/jwagantall) | 138 | lfdt-ca, LFDT Staff |
 | 4 | [Matthew Whitehead](https://github.com/matthew1001) | 128 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 5 | microbiocarly | 103 | Project Maintainer, ToIP |
+| 5 | microbiocarly | 107 | Project Maintainer, ToIP |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 814 | lfdt-ca, LFDT Staff |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 766 | Lab Leader |
+| 1 | [Ry Jones](https://github.com/ryjones) | 812 | lfdt-ca, LFDT Staff |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 779 | Lab Leader |
 | 3 | [explorer3](https://github.com/exploreriii) | 434 | Project Maintainer, Hiero maintainer |
-| 4 | [Matthew Whitehead](https://github.com/matthew1001) | 419 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 5 | [drummondreed](https://github.com/talltree) | 366 | Project Maintainer, ToIP |
+| 4 | [Matthew Whitehead](https://github.com/matthew1001) | 418 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 5 | [drummondreed](https://github.com/talltree) | 367 | Project Maintainer, ToIP |
 
 ### All Time
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Nicko Guyer](https://github.com/nguyer) | 7,531 | Project Maintainer, Firefly Maintainer |
-| 2 | [Ry Jones](https://github.com/ryjones) | 4,417 | lfdt-ca, LFDT Staff |
+| 2 | [Ry Jones](https://github.com/ryjones) | 4,418 | lfdt-ca, LFDT Staff |
 | 3 | Deleted User | 4,094 | — |
 | 4 | [Simon Dudley](https://github.com/siladu) | 3,814 | Project Maintainer, Besu Maintainer |
 | 5 | [bestbeforetoday](https://github.com/bestbeforetoday) | 3,679 | Project Maintainer, Fabric Maintainer |
@@ -100,7 +100,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 11,230 |
+| 2026 | 11,312 |
 | 2025 | 17,579 |
 | 2024 | 28,268 |
 | 2023 | 51,211 |
@@ -111,7 +111,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 525 |
+| 2026-12 | 607 |
 | 2026-11 | 1,026 |
 | 2026-10 | 960 |
 | 2026-09 | 768 |
@@ -177,7 +177,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-16 | 14 |
+| 2026-12-17 | 25 |
+| 2026-12-16 | 71 |
 | 2026-12-15 | 38 |
 | 2026-12-14 | 53 |
 | 2026-12-13 | 24 |

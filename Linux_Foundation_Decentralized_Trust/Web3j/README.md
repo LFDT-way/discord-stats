@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
-- **Total Messages in Category:** 1,454
-- **Last 30 Days:** 17
+- **Total Messages in Category:** 1,455
+- **Last 30 Days:** 18
 - **Last 90 Days:** 76
-- **Last 365 Days:** 210
+- **Last 365 Days:** 211
 - **First Message:** 2024-01-11
-- **Last Message:** 2026-12-15
+- **Last Message:** 2026-12-17
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-15 | 13 | 69 | 158 | 905 |
+| [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-17 | 14 | 69 | 159 | 906 |
 | [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-10 | 4 | 7 | 52 | 549 |
 
 ## Most Active Users
@@ -23,7 +23,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | George Tebrean | 4 | — |
-| 2 | Conor | 3 | Project Maintainer, Web3j Maintainer |
+| 2 | Conor | 4 | Project Maintainer, Web3j Maintainer |
 | 3 | Morrison | 2 | — |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 | 5 | Irix | 1 | — |
@@ -33,10 +33,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | George Tebrean | 24 | — |
-| 2 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 17 | Project Maintainer, Web3j Maintainer |
+| 2 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 16 | Project Maintainer, Web3j Maintainer |
 | 3 | Saurav | 10 | — |
 | 4 | toji | 6 | — |
-| 5 | Conor | 4 | Project Maintainer, Web3j Maintainer |
+| 5 | Conor | 5 | Project Maintainer, Web3j Maintainer |
 
 ### Last 365 Days
 
@@ -62,7 +62,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 210 |
+| 2026 | 211 |
 | 2025 | 341 |
 | 2024 | 903 |
 
@@ -70,7 +70,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 10 |
+| 2026-12 | 11 |
 | 2026-11 | 11 |
 | 2026-10 | 38 |
 | 2026-09 | 27 |
@@ -109,6 +109,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-17 | 1 |
 | 2026-12-15 | 2 |
 | 2026-12-14 | 3 |
 | 2026-12-10 | 2 |

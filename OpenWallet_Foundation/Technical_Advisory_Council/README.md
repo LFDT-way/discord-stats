@@ -2,21 +2,21 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1111041471768961044
-- **Total Messages in Category:** 1,839
+- **Total Messages in Category:** 1,840
 - **Last 30 Days:** 3
-- **Last 90 Days:** 9
-- **Last 365 Days:** 83
+- **Last 90 Days:** 5
+- **Last 365 Days:** 84
 - **First Message:** 2022-09-28
-- **Last Message:** 2026-12-09
+- **Last Message:** 2026-12-16
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [architecture-sig](architecture-sig_1024688298389688360.md) | 2026-08-10 | 0 | 0 | 29 | 898 |
+| [architecture-sig](architecture-sig_1024688298389688360.md) | 2026-12-16 | 1 | 1 | 30 | 899 |
 | [safe-wallet-sig](safe-wallet-sig_1154410858991067247.md) | 2025-05-12 | 0 | 0 | 0 | 393 |
 | [wallet-interoperability-sig](wallet-interoperability-sig_1291067233967149150.md) | 2026-12-09 | 1 | 1 | 27 | 205 |
-| [tac](tac_1080192375621685288.md) | 2026-11-16 | 1 | 7 | 26 | 204 |
+| [tac](tac_1080192375621685288.md) | 2026-11-16 | 0 | 2 | 26 | 204 |
 | [digital-wallet-and-agent-overviews-sig](digital-wallet-and-agent-overviews-sig_1154111877077532814.md) | 2026-11-30 | 1 | 1 | 1 | 139 |
 
 ## Most Active Users
@@ -26,17 +26,17 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | develicit | 1 | — |
-| 2 | amanda | 1 | — |
+| 2 | Selix | 1 | — |
 | 3 | trinityinvestor | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 3 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | Manthan | 3 | — |
-| 3 | develicit | 1 | — |
-| 4 | amanda | 1 | — |
+| 1 | develicit | 1 | — |
+| 2 | Selix | 1 | — |
+| 3 | amanda | 1 | — |
+| 4 | Manthan | 1 | — |
 | 5 | trinityinvestor | 1 | — |
 
 ### Last 365 Days
@@ -63,7 +63,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 83 |
+| 2026 | 84 |
 | 2025 | 254 |
 | 2024 | 551 |
 | 2023 | 399 |
@@ -73,7 +73,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 1 |
+| 2026-12 | 2 |
 | 2026-11 | 2 |
 | 2026-09 | 12 |
 | 2026-08 | 1 |
@@ -129,6 +129,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-16 | 1 |
 | 2026-12-09 | 1 |
 | 2026-11-30 | 1 |
 | 2026-11-16 | 1 |
