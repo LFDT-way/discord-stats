@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1569436680417444051
 - **Total Messages in Category:** 112
-- **Last 30 Days:** 101
+- **Last 30 Days:** 94
 - **Last 90 Days:** 112
 - **Last 365 Days:** 112
 - **First Message:** 2026-11-09
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-17 | 98 | 108 | 108 | 108 |
+| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-17 | 91 | 108 | 108 | 108 |
 | [eudiplo-announcements](eudiplo-announcements_1569436996013785158.md) | 2026-12-11 | 3 | 4 | 4 | 4 |
 
 ## Most Active Users
@@ -23,7 +23,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 45 | Project Maintainer |
-| 2 | birte_lr | 32 | — |
+| 2 | birte_lr | 25 | — |
 | 3 | Jonas Hoffmann (FU Berlin) | 7 | — |
 | 4 | thidalgo | 6 | — |
 | 5 | [Daniel Marvin](https://github.com/danielmarv) | 5 | Project Maintainer, Hiero maintainer |

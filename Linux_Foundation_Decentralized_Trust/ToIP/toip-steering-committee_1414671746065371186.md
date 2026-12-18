@@ -6,7 +6,7 @@
 - **Total Messages:** 172
 - **Last 30 Days:** 3
 - **Last 90 Days:** 13
-- **Last 365 Days:** 134
+- **Last 365 Days:** 132
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-07
 

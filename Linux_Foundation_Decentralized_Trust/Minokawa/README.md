@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 40
 - **Last 30 Days:** 6
 - **Last 90 Days:** 13
-- **Last 365 Days:** 38
+- **Last 365 Days:** 37
 - **First Message:** 2025-11-05
 - **Last Message:** 2026-12-16
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [minokawa](minokawa_1426221491833409536.md) | 2026-12-16 | 6 | 13 | 38 | 40 |
+| [minokawa](minokawa_1426221491833409536.md) | 2026-12-16 | 6 | 13 | 37 | 40 |
 
 ## Most Active Users
 

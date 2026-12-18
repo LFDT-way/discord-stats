@@ -6,7 +6,7 @@
 - **Total Messages:** 1,186
 - **Last 30 Days:** 0
 - **Last 90 Days:** 1
-- **Last 365 Days:** 7
+- **Last 365 Days:** 4
 - **First Message:** 2022-02-16
 - **Last Message:** 2026-10-19
 
@@ -26,8 +26,8 @@ _No activity in this period._
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Attila Klenik](https://github.com/aklenik) | 4 | Project Maintainer, Lab Leader |
-| 2 | tunedev | 2 | — |
+| 1 | tunedev | 2 | — |
+| 2 | [Attila Klenik](https://github.com/aklenik) | 1 | Project Maintainer, Lab Leader |
 | 3 | [davidwboswell](https://github.com/davidwboswell) | 1 | lfdt-ca, LFDT Staff |
 
 ### All Time

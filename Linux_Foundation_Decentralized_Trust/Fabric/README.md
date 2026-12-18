@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 19,705
 - **Last 30 Days:** 16
 - **Last 90 Days:** 50
-- **Last 365 Days:** 276
+- **Last 365 Days:** 263
 - **First Message:** 2021-11-07
 - **Last Message:** 2026-12-14
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-12-14 | 11 | 26 | 128 | 10,179 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-14 | 11 | 26 | 127 | 10,179 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-12-02 | 1 | 16 | 28 | 1,646 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 0 | 2 | 11 | 1,302 |
@@ -21,9 +21,9 @@
 | [fabric-private-chaincode](fabric-private-chaincode_943059293765267497.md) | 2026-08-14 | 0 | 0 | 26 | 1,075 |
 | [fabric-orderer](fabric-orderer_945037581500940298.md) | 2026-11-20 | 1 | 1 | 6 | 818 |
 | [fabric-code-contributors](fabric-code-contributors_941396957635682314.md) | 2026-11-26 | 1 | 1 | 7 | 603 |
-| [fabric-contract-apis](fabric-contract-apis_943090527920877598.md) | 2026-11-04 | 0 | 1 | 12 | 550 |
-| [fabric-documentation](fabric-documentation_945038395825070141.md) | 2026-11-25 | 2 | 2 | 22 | 274 |
-| [fabric-japanese](fabric-japanese_942950198836092958.md) | 2026-09-16 | 0 | 0 | 13 | 241 |
+| [fabric-contract-apis](fabric-contract-apis_943090527920877598.md) | 2026-11-04 | 0 | 1 | 9 | 550 |
+| [fabric-documentation](fabric-documentation_945038395825070141.md) | 2026-11-25 | 2 | 2 | 14 | 274 |
+| [fabric-japanese](fabric-japanese_942950198836092958.md) | 2026-09-16 | 0 | 0 | 12 | 241 |
 | [fabric-dublin-workshop](fabric-dublin-workshop_1005123918740332604.md) | 2024-09-27 | 0 | 0 | 0 | 119 |
 | [fabric-admin-sdk](fabric-admin-sdk_1063507202607956018.md) | 2026-04-24 | 0 | 0 | 1 | 110 |
 | [fabric-certified-practitioner](fabric-certified-practitioner_1158754773026222130.md) | 2026-08-04 | 0 | 0 | 13 | 70 |
@@ -59,10 +59,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [bestbeforetoday](https://github.com/bestbeforetoday) | 35 | Project Maintainer, Fabric Maintainer |
-| 2 | Frank_The_Fish | 23 | Lab Leader |
-| 3 | [jtonline](https://github.com/jt-nti) | 21 | Project Maintainer, Fabric Maintainer |
-| 4 | JRM | 16 | — |
-| 5 | [Maria Munaro](https://github.com/munapower) | 13 | — |
+| 2 | Frank_The_Fish | 22 | Lab Leader |
+| 3 | [jtonline](https://github.com/jt-nti) | 15 | Project Maintainer, Fabric Maintainer |
+| 4 | [Maria Munaro](https://github.com/munapower) | 13 | — |
+| 5 | JRM | 11 | — |
 
 ### All Time
 

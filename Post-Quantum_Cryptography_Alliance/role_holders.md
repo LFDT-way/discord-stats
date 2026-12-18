@@ -9,17 +9,17 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 20
 - **Inactive (no msgs in 365d):** 11
 - **Never posted (0 all-time):** 4
-- **Report generated:** 2026-12-17
+- **Report generated:** 2026-12-18
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
 | K4TR1N | CBOM maintainer, Project Maintainer | never | 0 | 0 | 0 | 0 | 0 |
-| [Min Yu](https://github.com/minyu66) | LF Staff | never | 0 | 0 | 0 | 0 | **5** (elsewhere) |
+| [Min Yu](https://github.com/minyu66) | LF Staff | never | 0 | 0 | 0 | 0 | **4** (elsewhere) |
 | PQCA-bot | LF Staff | never | 0 | 0 | 0 | 0 | 0 |
 | Tomaz | LF Staff | never | 0 | 0 | 0 | 0 | 0 |
-| [davidwboswell](https://github.com/davidwboswell) | LF Staff | 2024-02-01 | 0 | 0 | 0 | 2 | **76** (elsewhere) |
-| [SeanBohan](https://github.com/SeanBohan) | LF Staff | 2024-02-01 | 0 | 0 | 0 | 2 | **360** (elsewhere) |
-| [danielabarbosa](https://github.com/daniela-barbosa) | LF Staff | 2024-02-02 | 0 | 0 | 0 | 2 | **6** (elsewhere) |
+| [davidwboswell](https://github.com/davidwboswell) | LF Staff | 2024-02-01 | 0 | 0 | 0 | 2 | **75** (elsewhere) |
+| [SeanBohan](https://github.com/SeanBohan) | LF Staff | 2024-02-01 | 0 | 0 | 0 | 2 | **362** (elsewhere) |
+| [danielabarbosa](https://github.com/daniela-barbosa) | LF Staff | 2024-02-02 | 0 | 0 | 0 | 2 | **5** (elsewhere) |
 | Jason Goertzen | Project Maintainer, Open Quantum Safe maintainer | 2024-09-04 | 0 | 0 | 0 | 23 | 0 |
 | [Nigel Jones](https://github.com/planetf1) | PQ Code Package Maintainer, Project Maintainer | 2025-06-02 | 0 | 0 | 0 | 182 | 0 |
 | Douglas Stebila | PQ Code Package Maintainer, Project Maintainer | 2025-09-10 | 0 | 0 | 0 | 23 | 0 |
@@ -29,7 +29,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [hartm](https://github.com/hartm) | LF Staff | 2026-04-02 | 0 | 0 | 4 | 21 | 11 |
 | Chrissy Harter | LF Staff | 2026-05-18 | 0 | 0 | 4 | 5 | 4 |
 | Jake | PQ Code Package Maintainer, Project Maintainer | 2026-08-10 | 0 | 0 | 20 | 169 | 20 |
-| [RyJones](https://github.com/ryjones) | LF Staff | 2026-12-10 | 1 | 3 | 46 | 328 | 1,007 |
+| [RyJones](https://github.com/ryjones) | LF Staff | 2026-12-10 | 1 | 3 | 46 | 328 | 989 |
 | Hanno | PQ Code Package Maintainer | 2026-11-24 | 1 | 8 | 67 | 413 | 67 |
 | [Matthias Kannwischer](https://github.com/mkannwischer) | PQ Code Package Maintainer, Project Maintainer | 2026-11-10 | 0 | 28 | 266 | 1,167 | 266 |
 | Rod | PQ Code Package Maintainer, Project Maintainer | 2026-12-07 | 2 | 54 | 356 | 1,325 | 356 |

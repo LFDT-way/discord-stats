@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,215
-- **Last 30 Days:** 29
+- **Last 30 Days:** 26
 - **Last 90 Days:** 157
-- **Last 365 Days:** 1,500
+- **Last 365 Days:** 1,490
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-14
 
@@ -13,11 +13,11 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 6 | 20 | 314 | 541 |
+| [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 4 | 20 | 304 | 541 |
 | [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 2 | 17 | 253 | 305 |
 | [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-14 | 6 | 49 | 164 | 223 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
-| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 3 | 13 | 108 | 172 |
+| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 2 | 13 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
 | [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 0 | 39 | 108 |
 | [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 7 | 77 | 77 |
@@ -50,8 +50,8 @@
 | 1 | [JessicaG](https://github.com/jwagantall) | 8 | lfdt-ca, LFDT Staff |
 | 2 | Subham | 5 | — |
 | 3 | Shinzo aabe | 4 | — |
-| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
-| 5 | Phillip | 3 | — |
+| 4 | Phillip | 3 | — |
+| 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 2 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 
 ### Last 90 Days
 
@@ -67,7 +67,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [explorer3](https://github.com/exploreriii) | 433 | Project Maintainer, Hiero maintainer |
+| 1 | [explorer3](https://github.com/exploreriii) | 428 | Project Maintainer, Hiero maintainer |
 | 2 | [JessicaG](https://github.com/jwagantall) | 178 | lfdt-ca, LFDT Staff |
 | 3 | Ang | 107 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 54 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |

@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** Labs
 - **Channel ID:** 1502324614204752155
-- **Total Messages:** 93
-- **Last 30 Days:** 6
-- **Last 90 Days:** 15
-- **Last 365 Days:** 93
+- **Total Messages:** 94
+- **Last 30 Days:** 5
+- **Last 90 Days:** 16
+- **Last 365 Days:** 94
 - **First Message:** 2026-05-08
-- **Last Message:** 2026-12-02
+- **Last Message:** 2026-12-17
 
 ## Most Active Users
 
@@ -17,13 +17,12 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [OA](https://github.com/pv-sarvesh) | 5 | Lab Leader |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [OA](https://github.com/pv-sarvesh) | 7 | Lab Leader |
+| 1 | [OA](https://github.com/pv-sarvesh) | 8 | Lab Leader |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 5 | lfdt-ca, LFDT Staff |
 | 3 | Mukul | 1 | — |
 | 4 | [davidwboswell](https://github.com/davidwboswell) | 1 | lfdt-ca, LFDT Staff |
@@ -34,7 +33,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 27 | lfdt-ca, LFDT Staff |
-| 2 | [OA](https://github.com/pv-sarvesh) | 18 | Lab Leader |
+| 2 | [OA](https://github.com/pv-sarvesh) | 19 | Lab Leader |
 | 3 | Shrov Jain | 13 | — |
 | 4 | Zapperombie | 11 | — |
 | 5 | Mukul | 8 | — |
@@ -44,7 +43,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 27 | lfdt-ca, LFDT Staff |
-| 2 | [OA](https://github.com/pv-sarvesh) | 18 | Lab Leader |
+| 2 | [OA](https://github.com/pv-sarvesh) | 19 | Lab Leader |
 | 3 | Shrov Jain | 13 | — |
 | 4 | Zapperombie | 11 | — |
 | 5 | Mukul | 8 | — |
@@ -53,13 +52,13 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 93 |
+| 2026 | 94 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 3 |
 | 2026-11 | 7 |
 | 2026-10 | 3 |
 | 2026-09 | 5 |
@@ -72,6 +71,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-17 | 1 |
 | 2026-12-02 | 2 |
 | 2026-11-23 | 1 |
 | 2026-11-19 | 1 |
