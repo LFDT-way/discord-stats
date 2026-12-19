@@ -3,12 +3,12 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category:** PQ Code Package
 - **Channel ID:** 1339067141269229652
-- **Total Messages:** 2,208
-- **Last 30 Days:** 4
-- **Last 90 Days:** 14
+- **Total Messages:** 2,211
+- **Last 30 Days:** 7
+- **Last 90 Days:** 17
 - **Last 365 Days:** 326
 - **First Message:** 2025-02-12
-- **Last Message:** 2026-12-10
+- **Last Message:** 2026-12-19
 
 ## Most Active Users
 
@@ -16,28 +16,29 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 2 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [RyJones](https://github.com/ryjones) | 1 | LF Staff |
-| 3 | Sai_Sindhush | 1 | — |
+| 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 2 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [RyJones](https://github.com/ryjones) | 2 | LF Staff |
+| 3 | Rod | 2 | PQ Code Package Maintainer, Project Maintainer |
+| 4 | Sai_Sindhush | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 5 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | Brendan | 3 | — |
-| 3 | [RyJones](https://github.com/ryjones) | 3 | LF Staff |
-| 4 | [Matthias Kannwischer](https://github.com/mkannwischer) | 2 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [RyJones](https://github.com/ryjones) | 4 | LF Staff |
+| 3 | [Matthias Kannwischer](https://github.com/mkannwischer) | 4 | PQ Code Package Maintainer, Project Maintainer |
+| 4 | Brendan | 3 | — |
 | 5 | Sai_Sindhush | 1 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 139 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | Rod | 103 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 23 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 23 | LF Staff |
+| 1 | [Matthias Kannwischer](https://github.com/mkannwischer) | 141 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | Rod | 101 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | [RyJones](https://github.com/ryjones) | 24 | LF Staff |
+| 4 | Hanno | 22 | PQ Code Package Maintainer |
 | 5 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |
 
 ### All Time
@@ -45,7 +46,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 861 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 851 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 853 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Jake | 168 | PQ Code Package Maintainer, Project Maintainer |
 | 4 | Hanno | 167 | PQ Code Package Maintainer |
 | 5 | Brendan | 58 | — |
@@ -54,14 +55,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 300 |
+| 2026 | 303 |
 | 2025 | 1,908 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 7 |
 | 2026-11 | 6 |
 | 2026-10 | 4 |
 | 2026-08 | 52 |
@@ -88,6 +89,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-19 | 3 |
 | 2026-12-10 | 2 |
 | 2026-12-07 | 2 |
 | 2026-11-11 | 1 |

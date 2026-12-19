@@ -2,10 +2,10 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1572914926433869955
-- **Total Messages in Category:** 23
-- **Last 30 Days:** 23
-- **Last 90 Days:** 23
-- **Last 365 Days:** 23
+- **Total Messages in Category:** 26
+- **Last 30 Days:** 26
+- **Last 90 Days:** 26
+- **Last 365 Days:** 26
 - **First Message:** 2026-11-19
 - **Last Message:** 2026-12-18
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [ibc-general](ibc-general_1572915031832531035.md) | 2026-12-18 | 23 | 23 | 23 | 23 |
+| [ibc-general](ibc-general_1572915031832531035.md) | 2026-12-18 | 26 | 26 | 26 | 26 |
 
 ## Most Active Users
 
@@ -21,7 +21,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 7 | Project Maintainer |
+| 1 | Evan | 10 | Project Maintainer |
 | 2 | Lakshay \| Zeeve | 2 | — |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 | 4 | Dmitry | 1 | — |
@@ -31,7 +31,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 7 | Project Maintainer |
+| 1 | Evan | 10 | Project Maintainer |
 | 2 | Lakshay \| Zeeve | 2 | — |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 | 4 | Dmitry | 1 | — |
@@ -41,7 +41,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 7 | Project Maintainer |
+| 1 | Evan | 10 | Project Maintainer |
 | 2 | Lakshay \| Zeeve | 2 | — |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 | 4 | Dmitry | 1 | — |
@@ -51,7 +51,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 7 | Project Maintainer |
+| 1 | Evan | 10 | Project Maintainer |
 | 2 | Lakshay \| Zeeve | 2 | — |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 | 4 | Dmitry | 1 | — |
@@ -61,20 +61,20 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 23 |
+| 2026 | 26 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 13 |
+| 2026-12 | 16 |
 | 2026-11 | 10 |
 
 ## Daily Traffic
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-18 | 1 |
+| 2026-12-18 | 4 |
 | 2026-12-16 | 4 |
 | 2026-12-10 | 2 |
 | 2026-12-08 | 1 |

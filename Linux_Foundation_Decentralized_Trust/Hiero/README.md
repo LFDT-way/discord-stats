@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 2,215
 - **Last 30 Days:** 26
 - **Last 90 Days:** 157
-- **Last 365 Days:** 1,490
+- **Last 365 Days:** 1,488
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-14
 
@@ -19,7 +19,7 @@
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 2 | 13 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
-| [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 0 | 39 | 108 |
+| [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 0 | 37 | 108 |
 | [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 7 | 77 | 77 |
 | [hiero-did-sdk-js](hiero-did-sdk-js_1403132892007366806.md) | 2026-05-06 | 0 | 0 | 15 | 75 |
 | [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 4 | 60 | 65 |
@@ -70,7 +70,7 @@
 | 1 | [explorer3](https://github.com/exploreriii) | 428 | Project Maintainer, Hiero maintainer |
 | 2 | [JessicaG](https://github.com/jwagantall) | 178 | lfdt-ca, LFDT Staff |
 | 3 | Ang | 107 | Project Maintainer, Hiero maintainer |
-| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 54 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 53 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 5 | [Roger](https://github.com/rbarker-dev) | 50 | Project Maintainer, Hiero maintainer |
 
 ### All Time

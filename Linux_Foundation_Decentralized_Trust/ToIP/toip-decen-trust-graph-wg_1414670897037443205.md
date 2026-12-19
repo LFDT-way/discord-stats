@@ -5,7 +5,7 @@
 - **Channel ID:** 1414670897037443205
 - **Total Messages:** 510
 - **Last 30 Days:** 27
-- **Last 90 Days:** 89
+- **Last 90 Days:** 88
 - **Last 365 Days:** 368
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-17

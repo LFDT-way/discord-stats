@@ -6,7 +6,7 @@
 - **Total Messages:** 55
 - **Last 30 Days:** 5
 - **Last 90 Days:** 26
-- **Last 365 Days:** 50
+- **Last 365 Days:** 48
 - **First Message:** 2025-10-01
 - **Last Message:** 2026-12-01
 
@@ -38,7 +38,7 @@
 | 2 | microbiocarly | 8 | Project Maintainer, ToIP |
 | 3 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
 | 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
-| 5 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 4 | Project Maintainer, ToIP |
+| 5 | Sankalp Gilda (Independent) | 2 | — |
 
 ### All Time
 

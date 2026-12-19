@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1518924075123081246
 - **Total Messages in Category:** 759
-- **Last 30 Days:** 49
+- **Last 30 Days:** 47
 - **Last 90 Days:** 80
 - **Last 365 Days:** 226
 - **First Message:** 2022-03-02
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [panurus](panurus_945691840110272522.md) | 2026-12-17 | 49 | 80 | 226 | 759 |
+| [panurus](panurus_945691840110272522.md) | 2026-12-17 | 47 | 80 | 226 | 759 |
 
 ## Most Active Users
 
@@ -23,7 +23,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [Angelo De Caro](https://github.com/adecaro) | 24 | Lab Leader, Fabric Maintainer, Project Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
-| 3 | ⛅CloudEllie | 4 | — |
+| 3 | ⛅CloudEllie | 3 | — |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
 | 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 3 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 

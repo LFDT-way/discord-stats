@@ -2,21 +2,21 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395867214745651
-- **Total Messages in Category:** 3,673
-- **Last 30 Days:** 10
-- **Last 90 Days:** 107
-- **Last 365 Days:** 820
+- **Total Messages in Category:** 3,678
+- **Last 30 Days:** 15
+- **Last 90 Days:** 112
+- **Last 365 Days:** 805
 - **First Message:** 2024-02-03
-- **Last Message:** 2026-12-15
+- **Last Message:** 2026-12-19
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-10 | 4 | 14 | 326 | 2,208 |
-| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 2 | 85 | 447 | 1,012 |
+| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-19 | 7 | 17 | 326 | 2,211 |
+| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 2 | 85 | 430 | 1,012 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
-| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-15 | 4 | 8 | 44 | 178 |
+| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-18 | 6 | 10 | 46 | 180 |
 | [hackathon](hackathon_1217120054618095746.md) | 2026-02-07 | 0 | 0 | 1 | 11 |
 | [slhdsa-c-developers](slhdsa-c-developers_1393078454945320980.md) | 2026-06-21 | 0 | 0 | 1 | 11 |
 | [pqcp-github](pqcp-github_1214603236019806249.md) | 2026-01-17 | 0 | 0 | 1 | 4 |
@@ -28,29 +28,29 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Sai_Sindhush | 2 | — |
-| 2 | Rod | 2 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | hatz | 1 | — |
-| 4 | Taylor | 1 | — |
-| 5 | Hanno | 1 | PQ Code Package Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 2 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | [RyJones](https://github.com/ryjones) | 2 | LF Staff |
+| 4 | Rod | 2 | PQ Code Package Maintainer, Project Maintainer |
+| 5 | Jay | 2 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 54 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 28 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 30 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 8 | PQ Code Package Maintainer |
-| 4 | Brendan | 3 | — |
-| 5 | [RyJones](https://github.com/ryjones) | 3 | LF Staff |
+| 4 | [RyJones](https://github.com/ryjones) | 4 | LF Staff |
+| 5 | Brendan | 3 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 356 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 266 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 64 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 43 | LF Staff |
+| 1 | Rod | 354 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 263 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | Hanno | 60 | PQ Code Package Maintainer |
+| 4 | [RyJones](https://github.com/ryjones) | 35 | LF Staff |
 | 5 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |
 
 ### All Time
@@ -58,16 +58,16 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 1,325 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 1,161 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 1,163 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 401 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 211 | LF Staff |
+| 4 | [RyJones](https://github.com/ryjones) | 212 | LF Staff |
 | 5 | Jake | 169 | PQ Code Package Maintainer, Project Maintainer |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 775 |
+| 2026 | 780 |
 | 2025 | 2,440 |
 | 2024 | 458 |
 
@@ -75,7 +75,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 7 |
+| 2026-12 | 12 |
 | 2026-11 | 40 |
 | 2026-10 | 44 |
 | 2026-09 | 73 |
@@ -115,6 +115,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-19 | 3 |
+| 2026-12-18 | 2 |
 | 2026-12-15 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-10 | 2 |
