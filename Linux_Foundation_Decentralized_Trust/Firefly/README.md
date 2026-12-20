@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 26,679
 - **Last 30 Days:** 19
 - **Last 90 Days:** 28
-- **Last 365 Days:** 626
+- **Last 365 Days:** 625
 - **First Message:** 2022-01-05
 - **Last Message:** 2026-12-09
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [firefly](firefly_928377875827154984.md) | 2026-12-09 | 19 | 28 | 112 | 25,536 |
+| [firefly](firefly_928377875827154984.md) | 2026-12-09 | 19 | 28 | 111 | 25,536 |
 | [firefly-maintainers](firefly-maintainers_1151539141826322482.md) | 2026-09-15 | 0 | 0 | 514 | 973 |
 | [firefly-workshop](firefly-workshop_1063562168064282685.md) | 2025-08-28 | 0 | 0 | 0 | 169 |
 | [firefly-announcements](firefly-announcements_928380528422432769.md) | 2022-04-13 | 0 | 0 | 0 | 1 |

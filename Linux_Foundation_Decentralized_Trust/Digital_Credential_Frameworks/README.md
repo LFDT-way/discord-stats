@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1572642822530793643
 - **Total Messages in Category:** 37
-- **Last 30 Days:** 30
+- **Last 30 Days:** 29
 - **Last 90 Days:** 37
 - **Last 365 Days:** 37
 - **First Message:** 2026-11-18
@@ -16,7 +16,7 @@
 | [dcf-tsc](dcf-tsc_1572643008028086353.md) | 2026-12-07 | 13 | 13 | 13 | 13 |
 | [vcx](vcx_1572650359841882142.md) | 2026-12-15 | 4 | 8 | 8 | 8 |
 | [bifold-wallet](bifold-wallet_1572643187519004753.md) | 2026-12-14 | 6 | 7 | 7 | 7 |
-| [credo](credo_1572643052542234686.md) | 2026-12-14 | 3 | 4 | 4 | 4 |
+| [credo](credo_1572643052542234686.md) | 2026-12-14 | 2 | 4 | 4 | 4 |
 | [aca-py](aca-py_1572643126034825359.md) | 2026-12-07 | 3 | 4 | 4 | 4 |
 | [askar](askar_1579461922032459857.md) | 2026-12-07 | 1 | 1 | 1 | 1 |
 

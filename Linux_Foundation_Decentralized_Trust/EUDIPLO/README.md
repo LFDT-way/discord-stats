@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1569436680417444051
-- **Total Messages in Category:** 113
-- **Last 30 Days:** 87
-- **Last 90 Days:** 113
-- **Last 365 Days:** 113
+- **Total Messages in Category:** 115
+- **Last 30 Days:** 89
+- **Last 90 Days:** 115
+- **Last 365 Days:** 115
 - **First Message:** 2026-11-09
-- **Last Message:** 2026-12-18
+- **Last Message:** 2026-12-20
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-17 | 83 | 108 | 108 | 108 |
+| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-20 | 85 | 110 | 110 | 110 |
 | [eudiplo-announcements](eudiplo-announcements_1569436996013785158.md) | 2026-12-11 | 3 | 4 | 4 | 4 |
 | [eudiplo-service-providers](eudiplo-service-providers_1583483493294416003.md) | 2026-12-18 | 1 | 1 | 1 | 1 |
 
@@ -63,19 +63,21 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 113 |
+| 2026 | 115 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 81 |
+| 2026-12 | 83 |
 | 2026-11 | 32 |
 
 ## Daily Traffic
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-20 | 1 |
+| 2026-12-19 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-16 | 21 |

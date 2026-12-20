@@ -2,12 +2,12 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1022962884864643218
-- **Total Messages in Category:** 1,875
-- **Last 30 Days:** 4
-- **Last 90 Days:** 16
-- **Last 365 Days:** 51
+- **Total Messages in Category:** 1,881
+- **Last 30 Days:** 10
+- **Last 90 Days:** 22
+- **Last 365 Days:** 57
 - **First Message:** 2022-09-23
-- **Last Message:** 2026-12-09
+- **Last Message:** 2026-12-20
 
 ## Channels in Category
 
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome-landing](welcome-landing_1022962884864643219.md) | 2026-07-30 | 0 | 0 | 1 | 1,077 |
 | [general](general_1023188132042133574.md) | 2026-12-09 | 4 | 13 | 38 | 386 |
-| [introductions](introductions_1023219299902570589.md) | 2026-11-08 | 0 | 1 | 3 | 100 |
+| [introductions](introductions_1023219299902570589.md) | 2026-12-20 | 6 | 7 | 9 | 106 |
 | [community-connect](community-connect_1022965117362634855.md) | 2025-10-25 | 0 | 0 | 0 | 90 |
 | [ideas-and-feedback](ideas-and-feedback_1022962884864643221.md) | 2025-11-11 | 0 | 0 | 0 | 54 |
 | [eudi-wallet-multistakeholder](eudi-wallet-multistakeholder_1128703082289692702.md) | 2024-10-09 | 0 | 0 | 0 | 50 |
@@ -34,28 +34,31 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Eudo | 3 | — |
-| 2 | Selix | 1 | — |
+| 1 | [Ry Jones, OWF](https://github.com/ryjones) | 3 | Linux Foundation Staff |
+| 2 | Eudo | 3 | — |
+| 3 | Henry Okonkwo | 2 | — |
+| 4 | Selix | 1 | — |
+| 5 | [Mirko](https://github.com/cre8) | 1 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Eudo | 3 | — |
-| 2 | ZeroEpoch | 3 | — |
-| 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 2 | Linux Foundation Staff |
-| 4 | Ginga | 2 | — |
-| 5 | [drummondreed](https://github.com/talltree) | 2 | — |
+| 1 | [Ry Jones, OWF](https://github.com/ryjones) | 3 | Linux Foundation Staff |
+| 2 | Eudo | 3 | — |
+| 3 | ZeroEpoch | 3 | — |
+| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 2 | Linux Foundation Staff |
+| 5 | Henry Okonkwo | 2 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 15 | Linux Foundation Staff |
-| 2 | [Mirko](https://github.com/cre8) | 6 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 2 | [Mirko](https://github.com/cre8) | 7 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 3 | [drummondreed](https://github.com/talltree) | 6 | — |
-| 4 | Eudo | 3 | — |
-| 5 | ZeroEpoch | 3 | — |
+| 4 | [Ry Jones, OWF](https://github.com/ryjones) | 4 | Linux Foundation Staff |
+| 5 | Eudo | 3 | — |
 
 ### All Time
 
@@ -65,13 +68,13 @@
 | 2 | [drummondreed](https://github.com/talltree) | 83 | — |
 | 3 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 74 | Linux Foundation Staff |
 | 4 | OR13 | 50 | — |
-| 5 | [Mirko](https://github.com/cre8) | 46 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 5 | [Mirko](https://github.com/cre8) | 47 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 51 |
+| 2026 | 57 |
 | 2025 | 150 |
 | 2024 | 226 |
 | 2023 | 842 |
@@ -81,7 +84,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 4 |
+| 2026-12 | 10 |
 | 2026-11 | 5 |
 | 2026-10 | 3 |
 | 2026-09 | 4 |
@@ -137,6 +140,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-20 | 1 |
+| 2026-12-19 | 5 |
 | 2026-12-09 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-03 | 1 |

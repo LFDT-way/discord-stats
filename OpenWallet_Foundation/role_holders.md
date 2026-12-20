@@ -9,7 +9,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 48
 - **Inactive (no msgs in 365d):** 23
 - **Never posted (0 all-time):** 0
-- **Report generated:** 2026-12-19
+- **Report generated:** 2026-12-20
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -39,7 +39,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [berend](https://github.com/berendsliedrecht) | credo maintainers, Project Maintainer | 2026-01-09 | 0 | 0 | 1 | 22 | 1 |
 | Sagara | Project Maintainer | 2026-08-20 | 0 | 0 | 1 | 1 | 1 |
 | [cvarjao](https://github.com/cvarjao) | bifold maintainers, Project Maintainer | 2026-01-08 | 0 | 0 | 3 | 81 | 3 |
-| [alexander.shenshin](https://github.com/AlexanderShenshin) | Lab Maintainer | 2026-07-15 | 0 | 0 | 3 | 12 | 25 |
+| [alexander.shenshin](https://github.com/AlexanderShenshin) | Lab Maintainer | 2026-07-15 | 0 | 0 | 3 | 12 | 23 |
 | Ever | multipaz maintainer | 2026-11-20 | 1 | 5 | 8 | 8 | 8 |
 | Jim St.Clair | SIG member | 2026-03-13 | 0 | 0 | 9 | 9 | 16 |
 | [gmulhearn](https://github.com/gmulhearn) | vcx maintainer, Project Maintainer | 2026-06-26 | 0 | 0 | 9 | 32 | 14 |
@@ -59,6 +59,6 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [Timo Glastra](https://github.com/TimoGlastra) | credo maintainers, Project Maintainer | 2026-10-19 | 0 | 1 | 80 | 289 | 81 |
 | [Sean Bohan, OWF](https://github.com/SeanBohan) | Linux Foundation Staff | 2026-12-14 | 1 | 8 | 117 | 506 | 362 |
 | [davidz25](https://github.com/davidz25) | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer | 2026-12-17 | 21 | 42 | 124 | 344 | 124 |
-| [Ry Jones, OWF](https://github.com/ryjones) | Linux Foundation Staff | 2026-10-20 | 0 | 8 | 130 | 422 | 981 |
-| [Mirko](https://github.com/cre8) | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member | 2026-11-20 | 1 | 50 | 371 | 662 | 422 |
+| [Ry Jones, OWF](https://github.com/ryjones) | Linux Foundation Staff | 2026-12-19 | 3 | 11 | 132 | 425 | 984 |
+| [Mirko](https://github.com/cre8) | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member | 2026-12-19 | 2 | 51 | 372 | 663 | 423 |
 

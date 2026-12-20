@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 863
 - **Last 30 Days:** 2
 - **Last 90 Days:** 16
-- **Last 365 Days:** 226
+- **Last 365 Days:** 221
 - **First Message:** 2023-06-02
 - **Last Message:** 2026-11-25
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [tsp](tsp_1240339063618277467.md) | 2026-09-10 | 0 | 0 | 18 | 268 |
+| [tsp](tsp_1240339063618277467.md) | 2026-09-10 | 0 | 0 | 13 | 268 |
 | [mdoc-ts](mdoc-ts_1251180041124053052.md) | 2026-04-01 | 0 | 0 | 88 | 172 |
 | [sd-jwt-dotnet](sd-jwt-dotnet_1179453047169110056.md) | 2026-04-30 | 0 | 0 | 50 | 80 |
 | [sd-jwt-general](sd-jwt-general_1180161138030284910.md) | 2026-11-08 | 0 | 1 | 1 | 71 |
@@ -58,7 +58,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones, OWF](https://github.com/ryjones) | 53 | Linux Foundation Staff |
+| 1 | [Ry Jones, OWF](https://github.com/ryjones) | 52 | Linux Foundation Staff |
 | 2 | [Lukas.J.Han](https://github.com/lukasjhan) | 47 | Lab Maintainer |
 | 3 | [Timo Glastra](https://github.com/TimoGlastra) | 35 | credo maintainers, Project Maintainer |
 | 4 | Thomas Tran | 21 | Lab Maintainer |

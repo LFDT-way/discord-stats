@@ -6,7 +6,7 @@
 - **Total Messages:** 21
 - **Last 30 Days:** 0
 - **Last 90 Days:** 0
-- **Last 365 Days:** 21
+- **Last 365 Days:** 17
 - **First Message:** 2025-12-19
 - **Last Message:** 2026-03-11
 
@@ -24,8 +24,8 @@ _No activity in this period._
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [alexander.shenshin](https://github.com/AlexanderShenshin) | 10 | Project Maintainer, Hiero maintainer |
-| 2 | [Roger](https://github.com/rbarker-dev) | 7 | Project Maintainer, Hiero maintainer |
+| 1 | [alexander.shenshin](https://github.com/AlexanderShenshin) | 8 | Project Maintainer, Hiero maintainer |
+| 2 | [Roger](https://github.com/rbarker-dev) | 5 | Project Maintainer, Hiero maintainer |
 | 3 | Neji | 1 | — |
 | 4 | [explorer3](https://github.com/exploreriii) | 1 | Project Maintainer, Hiero maintainer |
 | 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 1 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |

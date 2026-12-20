@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1570380738673512528
 - **Total Messages in Category:** 497
-- **Last 30 Days:** 61
+- **Last 30 Days:** 58
 - **Last 90 Days:** 129
 - **Last 365 Days:** 410
 - **First Message:** 2025-10-14
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 6 | 10 | 291 | 378 |
-| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-10 | 46 | 81 | 81 | 81 |
+| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-10 | 43 | 81 | 81 | 81 |
 | [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-18 | 9 | 38 | 38 | 38 |
 
 ## Most Active Users
@@ -23,9 +23,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 29 | lfdt-ca, LFDT Staff |
-| 2 | [Yoav Tock](https://github.com/tock-ibm) | 8 | TAC member, Project Maintainer, Fabric Maintainer |
-| 3 | Siddhartha | 6 | — |
+| 1 | [Ry Jones](https://github.com/ryjones) | 28 | lfdt-ca, LFDT Staff |
+| 2 | Siddhartha | 6 | — |
+| 3 | [Yoav Tock](https://github.com/tock-ibm) | 6 | TAC member, Project Maintainer, Fabric Maintainer |
 | 4 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 6 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 5 | [arner](https://github.com/arner) | 5 | Project Maintainer, Fabric Maintainer |
 

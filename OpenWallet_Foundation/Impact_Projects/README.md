@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 885
 - **Last 30 Days:** 4
 - **Last 90 Days:** 17
-- **Last 365 Days:** 111
+- **Last 365 Days:** 110
 - **First Message:** 2024-09-26
 - **Last Message:** 2026-12-07
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [aca-py](aca-py_1286299858994462842.md) | 2026-12-07 | 4 | 17 | 111 | 824 |
+| [aca-py](aca-py_1286299858994462842.md) | 2026-12-07 | 4 | 17 | 110 | 824 |
 | [acapy-did-registration](acapy-did-registration_1303470616581509130.md) | 2025-10-25 | 0 | 0 | 0 | 61 |
 
 ## Most Active Users
