@@ -4,7 +4,7 @@
 - **Category:** EUDIPLO
 - **Channel ID:** 1569436996013785158
 - **Total Messages:** 4
-- **Last 30 Days:** 3
+- **Last 30 Days:** 2
 - **Last 90 Days:** 4
 - **Last 365 Days:** 4
 - **First Message:** 2026-11-16
@@ -17,7 +17,6 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | birte_lr | 2 | — |
-| 2 | [Mirko](https://github.com/cre8) | 1 | Project Maintainer |
 
 ### Last 90 Days
 

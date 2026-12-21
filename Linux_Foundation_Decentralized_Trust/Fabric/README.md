@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
 - **Total Messages in Category:** 19,705
-- **Last 30 Days:** 12
+- **Last 30 Days:** 11
 - **Last 90 Days:** 50
 - **Last 365 Days:** 261
 - **First Message:** 2021-11-07
@@ -19,7 +19,7 @@
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 0 | 2 | 11 | 1,302 |
 | [fabric-peer](fabric-peer_945037339170836501.md) | 2026-04-10 | 0 | 0 | 5 | 1,084 |
 | [fabric-private-chaincode](fabric-private-chaincode_943059293765267497.md) | 2026-08-14 | 0 | 0 | 26 | 1,075 |
-| [fabric-orderer](fabric-orderer_945037581500940298.md) | 2026-11-20 | 1 | 1 | 6 | 818 |
+| [fabric-orderer](fabric-orderer_945037581500940298.md) | 2026-11-20 | 0 | 1 | 6 | 818 |
 | [fabric-code-contributors](fabric-code-contributors_941396957635682314.md) | 2026-11-26 | 1 | 1 | 7 | 603 |
 | [fabric-contract-apis](fabric-contract-apis_943090527920877598.md) | 2026-11-04 | 0 | 1 | 8 | 550 |
 | [fabric-documentation](fabric-documentation_945038395825070141.md) | 2026-11-25 | 2 | 2 | 13 | 274 |

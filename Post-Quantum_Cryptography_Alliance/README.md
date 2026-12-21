@@ -1,10 +1,10 @@
 # Guild Report: Post-Quantum Cryptography Alliance
 
 - **Guild ID:** 1202723482224295936
-- **Total Messages:** 4,660
-- **Last 30 Days:** 41
-- **Last 90 Days:** 183
-- **Last 365 Days:** 1,059 — [active users](users.md)
+- **Total Messages:** 4,662
+- **Last 30 Days:** 43
+- **Last 90 Days:** 185
+- **Last 365 Days:** 1,057 — [active users](users.md)
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-20
 - **Role Holders:** [inactivity roster](role_holders.md)
@@ -13,8 +13,8 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,679 | 16 | 113 | 805 | 2024-02-03 | 2026-12-19 |
-| [Welcome](Welcome/README.md) | 535 | 13 | 46 | 146 | 2024-02-01 | 2026-12-20 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,679 | 16 | 113 | 801 | 2024-02-03 | 2026-12-19 |
+| [Welcome](Welcome/README.md) | 537 | 15 | 48 | 148 | 2024-02-01 | 2026-12-20 |
 | [Open Quantum Safe](Open_Quantum_Safe/README.md) | 297 | 8 | 19 | 79 | 2024-02-03 | 2026-12-16 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 54 | 3 | 4 | 16 | 2025-05-06 | 2026-12-13 |
@@ -29,9 +29,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | kstzv | 4 | — |
-| 2 | Sai_Sindhush | 3 | — |
-| 3 | Celso Arruda | 3 | — |
-| 4 | 4334 | 3 | — |
+| 2 | 4334 | 4 | — |
+| 3 | Sai_Sindhush | 3 | — |
+| 4 | Celso Arruda | 3 | — |
 | 5 | Brenewal | 2 | — |
 
 ### Last 90 Days
@@ -49,8 +49,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 354 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 263 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 61 | PQ Code Package Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 261 | PQ Code Package Maintainer, Project Maintainer |
+| 3 | Hanno | 59 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 38 | LF Staff |
 | 5 | Severus Snape | 23 | — |
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,034 |
+| 2026 | 1,036 |
 | 2025 | 2,683 |
 | 2024 | 944 |
 | 2023 | 3 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 33 |
+| 2026-12 | 35 |
 | 2026-11 | 57 |
 | 2026-10 | 62 |
 | 2026-09 | 109 |
@@ -125,7 +125,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-20 | 1 |
+| 2026-12-20 | 3 |
 | 2026-12-19 | 4 |
 | 2026-12-18 | 2 |
 | 2026-12-16 | 3 |

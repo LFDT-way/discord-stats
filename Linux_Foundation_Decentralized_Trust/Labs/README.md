@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1536679010086555709
-- **Total Messages in Category:** 21,663
-- **Last 30 Days:** 42
-- **Last 90 Days:** 305
-- **Last 365 Days:** 955
+- **Total Messages in Category:** 21,664
+- **Last 30 Days:** 43
+- **Last 90 Days:** 298
+- **Last 365 Days:** 956
 - **First Message:** 2021-11-05
-- **Last Message:** 2026-12-19
+- **Last Message:** 2026-12-20
 
 ## Channels in Category
 
@@ -23,7 +23,7 @@
 | [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 12 | 178 | 178 | 178 |
 | [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 54 | 164 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 59 | 148 |
-| [labs-governance](labs-governance_1182026443006414898.md) | 2026-12-19 | 1 | 11 | 14 | 111 |
+| [labs-governance](labs-governance_1182026443006414898.md) | 2026-12-19 | 1 | 3 | 14 | 111 |
 | [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-18 | 3 | 19 | 102 | 102 |
 | [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-17 | 4 | 16 | 94 | 94 |
 | [fablo](fablo_1109190949394989127.md) | 2026-10-20 | 0 | 1 | 12 | 88 |
@@ -35,7 +35,7 @@
 | [hypernate](hypernate_1417903966464770159.md) | 2026-07-23 | 0 | 0 | 12 | 32 |
 | [cbweb3](cbweb3_1400427588287074364.md) | 2026-05-29 | 0 | 0 | 29 | 31 |
 | [smoot-general](smoot-general_1369405582422835272.md) | 2026-08-19 | 0 | 0 | 4 | 19 |
-| [composable-evidence-criteria](composable-evidence-criteria_1554888185958502581.md) | 2026-12-12 | 1 | 11 | 11 | 11 |
+| [composable-evidence-criteria](composable-evidence-criteria_1554888185958502581.md) | 2026-12-20 | 2 | 12 | 12 | 12 |
 | [fabricops](fabricops_1537506138008981524.md) | 2026-10-04 | 0 | 1 | 7 | 7 |
 | [accountable-impact-commons](accountable-impact-commons_1540006318125879346.md) | 2026-12-12 | 2 | 3 | 7 | 7 |
 | [fabric-sdk-rust](fabric-sdk-rust_1419694192921153669.md) | 2026-02-02 | 0 | 0 | 1 | 5 |
@@ -56,7 +56,7 @@
 | 2 | [JessicaG](https://github.com/jwagantall) | 6 | lfdt-ca, LFDT Staff |
 | 3 | [DanielSzego](https://github.com/Daniel-Szego) | 4 | Meetup Organizer |
 | 4 | [OA](https://github.com/pv-sarvesh) | 4 | Lab Leader |
-| 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 5 | vetefe | 3 | Lab Leader |
 
 ### Last 90 Days
 
@@ -92,7 +92,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 946 |
+| 2026 | 947 |
 | 2025 | 1,008 |
 | 2024 | 2,099 |
 | 2023 | 7,409 |
@@ -103,7 +103,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 34 |
+| 2026-12 | 35 |
 | 2026-11 | 138 |
 | 2026-10 | 104 |
 | 2026-09 | 42 |
@@ -168,6 +168,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-20 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-18 | 2 |
 | 2026-12-17 | 2 |

@@ -4,7 +4,7 @@
 - **Category:** identity-common
 - **Channel ID:** 1573414206588325949
 - **Total Messages:** 3
-- **Last 30 Days:** 3
+- **Last 30 Days:** 2
 - **Last 90 Days:** 3
 - **Last 365 Days:** 3
 - **First Message:** 2026-11-20
@@ -16,8 +16,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
-| 2 | [Mirko](https://github.com/cre8) | 1 | Project Maintainer |
+| 1 | [Mirko](https://github.com/cre8) | 1 | Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 

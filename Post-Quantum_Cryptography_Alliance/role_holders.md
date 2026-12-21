@@ -9,7 +9,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 20
 - **Inactive (no msgs in 365d):** 11
 - **Never posted (0 all-time):** 4
-- **Report generated:** 2026-12-20
+- **Report generated:** 2026-12-21
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -29,8 +29,8 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [hartm](https://github.com/hartm) | LF Staff | 2026-04-02 | 0 | 0 | 4 | 21 | 11 |
 | Chrissy Harter | LF Staff | 2026-05-18 | 0 | 0 | 4 | 5 | 4 |
 | Jake | PQ Code Package Maintainer, Project Maintainer | 2026-08-10 | 0 | 0 | 20 | 169 | 20 |
-| [RyJones](https://github.com/ryjones) | LF Staff | 2026-12-19 | 2 | 4 | 38 | 329 | 984 |
-| Hanno | PQ Code Package Maintainer | 2026-11-24 | 1 | 8 | 61 | 413 | 61 |
-| [Matthias Kannwischer](https://github.com/mkannwischer) | PQ Code Package Maintainer, Project Maintainer | 2026-12-19 | 2 | 30 | 263 | 1,169 | 263 |
+| [RyJones](https://github.com/ryjones) | LF Staff | 2026-12-19 | 2 | 4 | 38 | 329 | 985 |
+| Hanno | PQ Code Package Maintainer | 2026-11-24 | 1 | 8 | 59 | 413 | 59 |
+| [Matthias Kannwischer](https://github.com/mkannwischer) | PQ Code Package Maintainer, Project Maintainer | 2026-12-19 | 2 | 30 | 261 | 1,169 | 261 |
 | Rod | PQ Code Package Maintainer, Project Maintainer | 2026-12-07 | 2 | 54 | 354 | 1,325 | 354 |
 

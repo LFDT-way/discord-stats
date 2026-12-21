@@ -2,9 +2,9 @@
 
 - **Guild ID:** 1022962884864643214
 - **Total Messages:** 9,895
-- **Last 30 Days:** 60
-- **Last 90 Days:** 329
-- **Last 365 Days:** 1,703 — [active users](users.md)
+- **Last 30 Days:** 57
+- **Last 90 Days:** 324
+- **Last 365 Days:** 1,702 — [active users](users.md)
 - **First Message:** 2022-09-23
 - **Last Message:** 2026-12-20
 - **Role Holders:** [inactivity roster](role_holders.md)
@@ -13,11 +13,11 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 4,010 | 41 | 266 | 1,222 | 2023-11-08 | 2026-12-19 |
+| [Growth Projects](Growth_Projects/README.md) | 4,010 | 39 | 261 | 1,221 | 2023-11-08 | 2026-12-19 |
 | [General](General/README.md) | 1,881 | 10 | 22 | 57 | 2022-09-23 | 2026-12-20 |
 | [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,840 | 3 | 5 | 84 | 2022-09-28 | 2026-12-16 |
 | [Impact Projects](Impact_Projects/README.md) | 885 | 4 | 17 | 110 | 2024-09-26 | 2026-12-07 |
-| [Labs](Labs/README.md) | 863 | 2 | 16 | 221 | 2023-06-02 | 2026-11-25 |
+| [Labs](Labs/README.md) | 863 | 1 | 16 | 221 | 2023-06-02 | 2026-11-25 |
 | [Archive](Archive/README.md) | 345 | 0 | 0 | 0 | 2022-09-23 | 2025-10-23 |
 | [Information](Information/README.md) | 71 | 0 | 3 | 3 | 2022-09-28 | 2026-11-05 |
 | [Uncategorized](Uncategorized/README.md) | 0 | 0 | 0 | 6 | None | None |
@@ -28,7 +28,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [davidz25](https://github.com/davidz25) | 21 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 1 | [davidz25](https://github.com/davidz25) | 20 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 2 | [VishnuSanal](https://github.com/VishnuSanal) | 9 | multipaz maintainer, Project Maintainer |
 | 3 | Eudo | 4 | — |
 | 4 | [Ry Jones, OWF](https://github.com/ryjones) | 3 | Linux Foundation Staff |
@@ -38,8 +38,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | birte_lr | 56 | — |
-| 2 | [Mirko](https://github.com/cre8) | 51 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | birte_lr | 54 | — |
+| 2 | [Mirko](https://github.com/cre8) | 50 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 3 | [davidz25](https://github.com/davidz25) | 42 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 4 | [esune](https://github.com/esune) | 17 | Project Maintainer |
 | 5 | [VishnuSanal](https://github.com/VishnuSanal) | 16 | multipaz maintainer, Project Maintainer |
@@ -48,7 +48,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 365 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 364 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [davidz25](https://github.com/davidz25) | 124 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 119 | Linux Foundation Staff |
 | 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 116 | Linux Foundation Staff |

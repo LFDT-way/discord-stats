@@ -2,22 +2,22 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1357322461947101405
-- **Total Messages in Category:** 4,634
-- **Last 30 Days:** 195
-- **Last 90 Days:** 772
-- **Last 365 Days:** 2,809
+- **Total Messages in Category:** 4,636
+- **Last 30 Days:** 197
+- **Last 90 Days:** 774
+- **Last 365 Days:** 2,811
 - **First Message:** 2024-04-10
-- **Last Message:** 2026-12-19
+- **Last Message:** 2026-12-21
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [toip-aim-wg](toip-aim-wg_1379651804790264018.md) | 2026-12-18 | 35 | 115 | 605 | 909 |
+| [toip-aim-wg](toip-aim-wg_1379651804790264018.md) | 2026-12-21 | 36 | 116 | 606 | 910 |
 | [identus-maintainers](identus-maintainers_1226983777687965707.md) | 2026-08-28 | 0 | 0 | 86 | 747 |
 | [toip-decen-trust-graph-wg](toip-decen-trust-graph-wg_1414670897037443205.md) | 2026-12-17 | 26 | 88 | 368 | 510 |
 | [toip-trust-registry-tf](toip-trust-registry-tf_1414671976831910049.md) | 2026-12-19 | 18 | 78 | 267 | 329 |
-| [toip-ecosystem-governance-wg](toip-ecosystem-governance-wg_1414671336697233499.md) | 2026-12-17 | 46 | 197 | 301 | 320 |
+| [toip-ecosystem-governance-wg](toip-ecosystem-governance-wg_1414671336697233499.md) | 2026-12-21 | 47 | 198 | 302 | 321 |
 | [toip-bite-size-trust-tf](toip-bite-size-trust-tf_1414670208085528607.md) | 2026-12-18 | 7 | 14 | 187 | 320 |
 | [toip-general](toip-general_1357323158935572581.md) | 2026-12-16 | 13 | 47 | 166 | 309 |
 | [toip-governance-architecture-tf](toip-governance-architecture-tf_1414671405383159808.md) | 2026-12-17 | 2 | 23 | 138 | 191 |
@@ -44,7 +44,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 71 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 73 | Lab Leader |
 | 2 | microbiocarly | 27 | Project Maintainer, ToIP |
 | 3 | [firegod](https://github.com/wenjing) | 20 | Project Maintainer, ToIP |
 | 4 | stevevitka | 14 | ToIP |
@@ -54,7 +54,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 265 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 267 | Lab Leader |
 | 2 | microbiocarly | 109 | Project Maintainer, ToIP |
 | 3 | [drummondreed](https://github.com/talltree) | 79 | Project Maintainer, ToIP |
 | 4 | [firegod](https://github.com/wenjing) | 75 | Project Maintainer, ToIP |
@@ -64,7 +64,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 788 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 790 | Lab Leader |
 | 2 | microbiocarly | 365 | Project Maintainer, ToIP |
 | 3 | [drummondreed](https://github.com/talltree) | 359 | Project Maintainer, ToIP |
 | 4 | [firegod](https://github.com/wenjing) | 270 | Project Maintainer, ToIP |
@@ -74,7 +74,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 838 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 840 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 548 | Project Maintainer, ToIP |
 | 3 | microbiocarly | 535 | Project Maintainer, ToIP |
 | 4 | [firegod](https://github.com/wenjing) | 409 | Project Maintainer, ToIP |
@@ -84,7 +84,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 2,806 |
+| 2026 | 2,808 |
 | 2025 | 1,575 |
 | 2024 | 253 |
 
@@ -92,7 +92,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 156 |
+| 2026-12 | 158 |
 | 2026-11 | 168 |
 | 2026-10 | 353 |
 | 2026-09 | 204 |
@@ -129,6 +129,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-21 | 2 |
 | 2026-12-19 | 1 |
 | 2026-12-18 | 10 |
 | 2026-12-17 | 28 |

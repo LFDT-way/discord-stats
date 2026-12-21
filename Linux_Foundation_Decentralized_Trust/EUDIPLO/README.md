@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1569436680417444051
 - **Total Messages in Category:** 115
-- **Last 30 Days:** 89
+- **Last 30 Days:** 88
 - **Last 90 Days:** 115
 - **Last 365 Days:** 115
 - **First Message:** 2026-11-09
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-20 | 85 | 110 | 110 | 110 |
-| [eudiplo-announcements](eudiplo-announcements_1569436996013785158.md) | 2026-12-11 | 3 | 4 | 4 | 4 |
+| [eudiplo-announcements](eudiplo-announcements_1569436996013785158.md) | 2026-12-11 | 2 | 4 | 4 | 4 |
 | [eudiplo-service-providers](eudiplo-service-providers_1583483493294416003.md) | 2026-12-18 | 1 | 1 | 1 | 1 |
 
 ## Most Active Users
@@ -23,7 +23,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 41 | Project Maintainer |
+| 1 | [Mirko](https://github.com/cre8) | 40 | Project Maintainer |
 | 2 | birte_lr | 21 | — |
 | 3 | Jonas Hoffmann (FU Berlin) | 7 | — |
 | 4 | thidalgo | 6 | — |

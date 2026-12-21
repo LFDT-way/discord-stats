@@ -3,8 +3,8 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,215
-- **Last 30 Days:** 26
-- **Last 90 Days:** 157
+- **Last 30 Days:** 24
+- **Last 90 Days:** 155
 - **Last 365 Days:** 1,482
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-14
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 4 | 20 | 304 | 541 |
-| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 2 | 17 | 253 | 305 |
+| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 2 | 15 | 253 | 305 |
 | [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-14 | 6 | 49 | 164 | 223 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 2 | 13 | 108 | 172 |
@@ -25,7 +25,7 @@
 | [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 4 | 60 | 65 |
 | [hiero-hackers](hiero-hackers_1471877661856104649.md) | 2026-12-07 | 3 | 23 | 56 | 56 |
 | [hiero-enterprise-java](hiero-enterprise-java_1370373361942663178.md) | 2026-12-10 | 6 | 6 | 38 | 40 |
-| [hiero-sdk-js](hiero-sdk-js_1337424656138899537.md) | 2026-11-21 | 3 | 5 | 34 | 37 |
+| [hiero-sdk-js](hiero-sdk-js_1337424656138899537.md) | 2026-11-21 | 1 | 5 | 34 | 37 |
 | [hiero-sdk-rust](hiero-sdk-rust_1400196736244518982.md) | 2026-09-07 | 0 | 0 | 32 | 32 |
 | [heka-identity-platform](heka-identity-platform_1474117589692317823.md) | 2026-05-18 | 0 | 0 | 31 | 31 |
 | [hiero-did-sdk-python](hiero-did-sdk-python_1339549374782378027.md) | 2026-09-17 | 0 | 0 | 15 | 27 |
@@ -47,8 +47,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 8 | lfdt-ca, LFDT Staff |
-| 2 | Subham | 5 | — |
+| 1 | [JessicaG](https://github.com/jwagantall) | 7 | lfdt-ca, LFDT Staff |
+| 2 | Subham | 4 | — |
 | 3 | Shinzo aabe | 4 | — |
 | 4 | Phillip | 3 | — |
 | 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 2 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
@@ -57,7 +57,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 48 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 47 | lfdt-ca, LFDT Staff |
 | 2 | [Daniel Marvin](https://github.com/danielmarv) | 16 | Project Maintainer, Hiero maintainer |
 | 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
 | 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 11 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
