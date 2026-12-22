@@ -5,7 +5,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 113
-- **Messages (365d):** 1,696
+- **Messages (365d):** 1,697
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -25,7 +25,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 14 | [VishnuSanal](https://github.com/VishnuSanal) | 26 | multipaz maintainer, Project Maintainer |
 | 15 | Timbl | 25 | — |
 | 16 | ai Igor | 24 | — |
-| 17 | [swcurran](https://github.com/swcurran) | 22 | Lab Maintainer, TAC members, Project Maintainer |
+| 17 | [swcurran](https://github.com/swcurran) | 23 | Lab Maintainer, TAC members, Project Maintainer |
 | 18 | Thomas Tran | 21 | Lab Maintainer |
 | 19 | [esune](https://github.com/esune) | 19 | Project Maintainer |
 | 20 | kukgini | 18 | — |

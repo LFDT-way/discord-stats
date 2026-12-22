@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1572914926433869955
 - **Total Messages in Category:** 27
-- **Last 30 Days:** 19
+- **Last 30 Days:** 18
 - **Last 90 Days:** 27
 - **Last 365 Days:** 27
 - **First Message:** 2026-11-19
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [ibc-general](ibc-general_1572915031832531035.md) | 2026-12-21 | 19 | 27 | 27 | 27 |
+| [ibc-general](ibc-general_1572915031832531035.md) | 2026-12-21 | 18 | 27 | 27 | 27 |
 
 ## Most Active Users
 

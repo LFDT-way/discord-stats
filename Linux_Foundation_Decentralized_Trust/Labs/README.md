@@ -2,12 +2,12 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1536679010086555709
-- **Total Messages in Category:** 21,664
-- **Last 30 Days:** 43
-- **Last 90 Days:** 298
-- **Last 365 Days:** 956
+- **Total Messages in Category:** 21,667
+- **Last 30 Days:** 46
+- **Last 90 Days:** 297
+- **Last 365 Days:** 958
 - **First Message:** 2021-11-05
-- **Last Message:** 2026-12-20
+- **Last Message:** 2026-12-22
 
 ## Channels in Category
 
@@ -19,13 +19,13 @@
 | [caliper](caliper_941417677778473031.md) | 2026-03-23 | 0 | 0 | 19 | 1,439 |
 | [caliper-contributors](caliper-contributors_941417722946924554.md) | 2026-10-19 | 0 | 1 | 4 | 1,186 |
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
-| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-18 | 12 | 35 | 194 | 372 |
+| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-21 | 13 | 36 | 195 | 373 |
 | [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 12 | 178 | 178 | 178 |
-| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 54 | 164 |
+| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 53 | 164 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 59 | 148 |
-| [labs-governance](labs-governance_1182026443006414898.md) | 2026-12-19 | 1 | 3 | 14 | 111 |
+| [labs-governance](labs-governance_1182026443006414898.md) | 2026-12-22 | 2 | 4 | 15 | 112 |
 | [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-18 | 3 | 19 | 102 | 102 |
-| [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-17 | 4 | 16 | 94 | 94 |
+| [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-17 | 4 | 13 | 94 | 94 |
 | [fablo](fablo_1109190949394989127.md) | 2026-10-20 | 0 | 1 | 12 | 88 |
 | [general](general_988569914266775662.md) | 2026-12-10 | 1 | 1 | 11 | 73 |
 | [cello](cello_941475454378991646.md) | 2026-10-25 | 0 | 6 | 16 | 60 |
@@ -36,14 +36,14 @@
 | [cbweb3](cbweb3_1400427588287074364.md) | 2026-05-29 | 0 | 0 | 29 | 31 |
 | [smoot-general](smoot-general_1369405582422835272.md) | 2026-08-19 | 0 | 0 | 4 | 19 |
 | [composable-evidence-criteria](composable-evidence-criteria_1554888185958502581.md) | 2026-12-20 | 2 | 12 | 12 | 12 |
+| [accountable-impact-commons](accountable-impact-commons_1540006318125879346.md) | 2026-12-21 | 3 | 4 | 8 | 8 |
 | [fabricops](fabricops_1537506138008981524.md) | 2026-10-04 | 0 | 1 | 7 | 7 |
-| [accountable-impact-commons](accountable-impact-commons_1540006318125879346.md) | 2026-12-12 | 2 | 3 | 7 | 7 |
 | [fabric-sdk-rust](fabric-sdk-rust_1419694192921153669.md) | 2026-02-02 | 0 | 0 | 1 | 5 |
 | [caliper-announcements](caliper-announcements_941417775275065364.md) | 2025-10-03 | 0 | 0 | 0 | 5 |
 | [caliper-github](caliper-github_943549642824638544.md) | 2024-04-12 | 0 | 0 | 0 | 4 |
 | [os_frontiers](os_frontiers_1498334265769726123.md) | 2026-12-17 | 1 | 2 | 3 | 3 |
 | [agent-authority-conformance](agent-authority-conformance_1542096589961699369.md) | 2026-08-26 | 0 | 0 | 3 | 3 |
-| [veltoracore](veltoracore_1504169634910310410.md) | 2026-09-22 | 0 | 1 | 2 | 2 |
+| [veltoracore](veltoracore_1504169634910310410.md) | 2026-09-22 | 0 | 0 | 2 | 2 |
 | [tegaris](tegaris_1572551833615081512.md) | 2026-12-04 | 1 | 1 | 1 | 1 |
 
 ## Most Active Users
@@ -52,7 +52,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 10 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 11 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 2 | [JessicaG](https://github.com/jwagantall) | 6 | lfdt-ca, LFDT Staff |
 | 3 | [DanielSzego](https://github.com/Daniel-Szego) | 4 | Meetup Organizer |
 | 4 | [OA](https://github.com/pv-sarvesh) | 4 | Lab Leader |
@@ -64,7 +64,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [JessicaG](https://github.com/jwagantall) | 78 | lfdt-ca, LFDT Staff |
 | 2 | Edward Wertz (Hashgraph) | 64 | Lab Leader |
-| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 23 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 24 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 4 | [DanielSzego](https://github.com/Daniel-Szego) | 14 | Meetup Organizer |
 | 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 13 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 
@@ -72,7 +72,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 95 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 96 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 85 | lfdt-ca, LFDT Staff |
 | 3 | [JessicaG](https://github.com/jwagantall) | 78 | lfdt-ca, LFDT Staff |
 | 4 | Edward Wertz (Hashgraph) | 64 | Lab Leader |
@@ -92,7 +92,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 947 |
+| 2026 | 950 |
 | 2025 | 1,008 |
 | 2024 | 2,099 |
 | 2023 | 7,409 |
@@ -103,7 +103,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 35 |
+| 2026-12 | 38 |
 | 2026-11 | 138 |
 | 2026-10 | 104 |
 | 2026-09 | 42 |
@@ -168,6 +168,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-22 | 1 |
+| 2026-12-21 | 2 |
 | 2026-12-20 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-18 | 2 |

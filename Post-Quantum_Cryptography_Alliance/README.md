@@ -1,12 +1,12 @@
 # Guild Report: Post-Quantum Cryptography Alliance
 
 - **Guild ID:** 1202723482224295936
-- **Total Messages:** 4,662
-- **Last 30 Days:** 43
-- **Last 90 Days:** 185
-- **Last 365 Days:** 1,057 — [active users](users.md)
+- **Total Messages:** 4,665
+- **Last 30 Days:** 46
+- **Last 90 Days:** 187
+- **Last 365 Days:** 1,060 — [active users](users.md)
 - **First Message:** 2024-02-01
-- **Last Message:** 2026-12-20
+- **Last Message:** 2026-12-22
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
@@ -14,8 +14,8 @@
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [PQ Code Package](PQ_Code_Package/README.md) | 3,679 | 16 | 113 | 801 | 2024-02-03 | 2026-12-19 |
-| [Welcome](Welcome/README.md) | 537 | 15 | 48 | 148 | 2024-02-01 | 2026-12-20 |
-| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 297 | 8 | 19 | 79 | 2024-02-03 | 2026-12-16 |
+| [Welcome](Welcome/README.md) | 538 | 16 | 48 | 149 | 2024-02-01 | 2026-12-22 |
+| [Open Quantum Safe](Open_Quantum_Safe/README.md) | 299 | 10 | 21 | 81 | 2024-02-03 | 2026-12-21 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 54 | 3 | 4 | 16 | 2025-05-06 | 2026-12-13 |
 | [Uncategorized](Uncategorized/README.md) | 11 | 0 | 0 | 6 | 2024-02-03 | 2026-05-18 |
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,036 |
+| 2026 | 1,039 |
 | 2025 | 2,683 |
 | 2024 | 944 |
 | 2023 | 3 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 35 |
+| 2026-12 | 38 |
 | 2026-11 | 57 |
 | 2026-10 | 62 |
 | 2026-09 | 109 |
@@ -125,6 +125,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-22 | 1 |
+| 2026-12-21 | 2 |
 | 2026-12-20 | 3 |
 | 2026-12-19 | 4 |
 | 2026-12-18 | 2 |

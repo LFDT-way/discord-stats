@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414671405383159808
-- **Total Messages:** 191
-- **Last 30 Days:** 2
+- **Total Messages:** 192
+- **Last 30 Days:** 3
 - **Last 90 Days:** 23
-- **Last 365 Days:** 138
+- **Last 365 Days:** 139
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-17
+- **Last Message:** 2026-12-22
 
 ## Most Active Users
 
@@ -16,7 +16,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 2 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 3 | Lab Leader |
 
 ### Last 90 Days
 
@@ -31,7 +31,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 72 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 73 | Lab Leader |
 | 2 | John Phillips | 30 | Project Maintainer, ToIP |
 | 3 | NeilJT | 14 | ToIP |
 | 4 | [drummondreed](https://github.com/talltree) | 13 | Project Maintainer, ToIP |
@@ -41,7 +41,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 81 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 82 | Lab Leader |
 | 2 | John Phillips | 49 | Project Maintainer, ToIP |
 | 3 | NeilJT | 23 | ToIP |
 | 4 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
@@ -51,14 +51,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 138 |
+| 2026 | 139 |
 | 2025 | 53 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 2 |
+| 2026-12 | 3 |
 | 2026-11 | 5 |
 | 2026-10 | 10 |
 | 2026-09 | 8 |
@@ -79,6 +79,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-22 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-02 | 1 |
 | 2026-11-16 | 1 |

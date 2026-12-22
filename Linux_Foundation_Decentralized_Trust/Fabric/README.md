@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
-- **Total Messages in Category:** 19,705
-- **Last 30 Days:** 11
-- **Last 90 Days:** 50
-- **Last 365 Days:** 261
+- **Total Messages in Category:** 19,707
+- **Last 30 Days:** 13
+- **Last 90 Days:** 52
+- **Last 365 Days:** 263
 - **First Message:** 2021-11-07
-- **Last Message:** 2026-12-14
+- **Last Message:** 2026-12-21
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-12-14 | 7 | 26 | 127 | 10,179 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-21 | 9 | 28 | 129 | 10,181 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-12-02 | 1 | 16 | 28 | 1,646 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 0 | 2 | 11 | 1,302 |
@@ -38,11 +38,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | S | 2 | — |
-| 2 | Abhinag Vangala | 2 | — |
-| 3 | Vishva | 2 | — |
-| 4 | [jtonline](https://github.com/jt-nti) | 1 | Project Maintainer, Fabric Maintainer |
-| 5 | Tuanlo123 | 1 | — |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
+| 2 | S | 2 | — |
+| 3 | Abhinag Vangala | 2 | — |
+| 4 | Vishva | 2 | — |
+| 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 
 ### Last 90 Days
 
@@ -52,7 +52,7 @@
 | 2 | [jtonline](https://github.com/jt-nti) | 7 | Project Maintainer, Fabric Maintainer |
 | 3 | Abhinag Vangala | 7 | — |
 | 4 | [davidwboswell](https://github.com/davidwboswell) | 3 | lfdt-ca, LFDT Staff |
-| 5 | Frank_The_Fish | 3 | Lab Leader |
+| 5 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
 
 ### Last 365 Days
 
@@ -78,7 +78,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 253 |
+| 2026 | 255 |
 | 2025 | 1,509 |
 | 2024 | 3,365 |
 | 2023 | 7,203 |
@@ -89,7 +89,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 5 |
+| 2026-12 | 7 |
 | 2026-11 | 16 |
 | 2026-10 | 26 |
 | 2026-09 | 12 |
@@ -154,6 +154,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-21 | 2 |
 | 2026-12-14 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-08 | 1 |
