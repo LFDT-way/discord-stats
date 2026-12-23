@@ -4,8 +4,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Guild ID:** 1202723482224295936
-- **Active Users (365d):** 108
-- **Messages (365d):** 1,060
+- **Active Users (365d):** 109
+- **Messages (365d):** 1,061
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -100,20 +100,21 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 89 | Blythex | 1 | — |
 | 90 | asxeem | 1 | — |
 | 91 | beafn28 | 1 | — |
-| 92 | manishtiwari | 1 | — |
-| 93 | Spence | 1 | — |
-| 94 | Thomas Joshi | 1 | — |
-| 95 | Prince | 1 | — |
-| 96 | Jonutella | 1 | — |
-| 97 | rockpaperdev | 1 | — |
-| 98 | Arkariun | 1 | — |
-| 99 | Th3g3ntl3man1 | 1 | — |
-| 100 | VedantGoyal | 1 | — |
-| 101 | T-P | 1 | — |
-| 102 | matu3ba | 1 | — |
-| 103 | Tim420 | 1 | — |
-| 104 | Owen W | 1 | — |
-| 105 | Allan_Cryptowhickk ♨ | 1 | — |
-| 106 | knugen1337 | 1 | — |
-| 107 | Surbhi Agarwal | 1 | — |
-| 108 | eccstartup | 1 | — |
+| 92 | dhirajpatra | 1 | — |
+| 93 | manishtiwari | 1 | — |
+| 94 | Spence | 1 | — |
+| 95 | Thomas Joshi | 1 | — |
+| 96 | Prince | 1 | — |
+| 97 | Jonutella | 1 | — |
+| 98 | rockpaperdev | 1 | — |
+| 99 | Arkariun | 1 | — |
+| 100 | Th3g3ntl3man1 | 1 | — |
+| 101 | VedantGoyal | 1 | — |
+| 102 | T-P | 1 | — |
+| 103 | matu3ba | 1 | — |
+| 104 | Tim420 | 1 | — |
+| 105 | Owen W | 1 | — |
+| 106 | Allan_Cryptowhickk ♨ | 1 | — |
+| 107 | knugen1337 | 1 | — |
+| 108 | Surbhi Agarwal | 1 | — |
+| 109 | eccstartup | 1 | — |

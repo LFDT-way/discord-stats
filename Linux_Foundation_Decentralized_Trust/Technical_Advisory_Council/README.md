@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 2,693
 - **Last 30 Days:** 26
 - **Last 90 Days:** 115
-- **Last 365 Days:** 390
+- **Last 365 Days:** 389
 - **First Message:** 2022-02-10
 - **Last Message:** 2026-12-17
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [tac](tac_941384040316018790.md) | 2026-12-17 | 26 | 115 | 372 | 2,640 |
+| [tac](tac_941384040316018790.md) | 2026-12-17 | 26 | 115 | 371 | 2,640 |
 | [automated-pipelines](automated-pipelines_1156961689971998782.md) | 2026-04-15 | 0 | 0 | 18 | 52 |
 | [tac-announcements](tac-announcements_941399554731966564.md) | 2022-02-17 | 0 | 0 | 0 | 1 |
 

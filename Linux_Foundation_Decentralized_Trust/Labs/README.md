@@ -4,8 +4,8 @@
 - **Category ID:** 1536679010086555709
 - **Total Messages in Category:** 21,667
 - **Last 30 Days:** 46
-- **Last 90 Days:** 297
-- **Last 365 Days:** 958
+- **Last 90 Days:** 296
+- **Last 365 Days:** 957
 - **First Message:** 2021-11-05
 - **Last Message:** 2026-12-22
 
@@ -21,10 +21,10 @@
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
 | [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-21 | 13 | 36 | 195 | 373 |
 | [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 12 | 178 | 178 | 178 |
-| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 53 | 164 |
+| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 52 | 164 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 59 | 148 |
 | [labs-governance](labs-governance_1182026443006414898.md) | 2026-12-22 | 2 | 4 | 15 | 112 |
-| [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-18 | 3 | 19 | 102 | 102 |
+| [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-18 | 3 | 18 | 102 | 102 |
 | [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-17 | 4 | 13 | 94 | 94 |
 | [fablo](fablo_1109190949394989127.md) | 2026-10-20 | 0 | 1 | 12 | 88 |
 | [general](general_988569914266775662.md) | 2026-12-10 | 1 | 1 | 11 | 73 |

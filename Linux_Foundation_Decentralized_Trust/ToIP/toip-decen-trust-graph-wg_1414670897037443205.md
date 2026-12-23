@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 510
-- **Last 30 Days:** 26
-- **Last 90 Days:** 87
-- **Last 365 Days:** 368
+- **Total Messages:** 511
+- **Last 30 Days:** 27
+- **Last 90 Days:** 85
+- **Last 365 Days:** 369
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-17
+- **Last Message:** 2026-12-22
 
 ## Most Active Users
 
@@ -18,7 +18,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 7 | Lab Leader |
 | 2 | stevevitka | 6 | ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
+| 3 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
 | 4 | Skvjold | 3 | — |
 | 5 | Nicky H | 3 | Project Maintainer, ToIP |
 
@@ -37,7 +37,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 139 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 112 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 113 | Project Maintainer, ToIP |
 | 3 | Nicky H | 37 | Project Maintainer, ToIP |
 | 4 | stevevitka | 19 | ToIP |
 | 5 | microbiocarly | 15 | Project Maintainer, ToIP |
@@ -46,7 +46,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [drummondreed](https://github.com/talltree) | 167 | Project Maintainer, ToIP |
+| 1 | [drummondreed](https://github.com/talltree) | 168 | Project Maintainer, ToIP |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 147 | Lab Leader |
 | 3 | Nicky H | 41 | Project Maintainer, ToIP |
 | 4 | stevevitka | 19 | ToIP |
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 368 |
+| 2026 | 369 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 18 |
+| 2026-12 | 19 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,6 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-22 | 1 |
 | 2026-12-17 | 2 |
 | 2026-12-16 | 1 |
 | 2026-12-15 | 1 |

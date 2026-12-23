@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
 - **Total Messages in Category:** 19,707
-- **Last 30 Days:** 13
+- **Last 30 Days:** 12
 - **Last 90 Days:** 52
 - **Last 365 Days:** 263
 - **First Message:** 2021-11-07
@@ -22,7 +22,7 @@
 | [fabric-orderer](fabric-orderer_945037581500940298.md) | 2026-11-20 | 0 | 1 | 6 | 818 |
 | [fabric-code-contributors](fabric-code-contributors_941396957635682314.md) | 2026-11-26 | 1 | 1 | 7 | 603 |
 | [fabric-contract-apis](fabric-contract-apis_943090527920877598.md) | 2026-11-04 | 0 | 1 | 8 | 550 |
-| [fabric-documentation](fabric-documentation_945038395825070141.md) | 2026-11-25 | 2 | 2 | 13 | 274 |
+| [fabric-documentation](fabric-documentation_945038395825070141.md) | 2026-11-25 | 1 | 2 | 13 | 274 |
 | [fabric-japanese](fabric-japanese_942950198836092958.md) | 2026-09-16 | 0 | 0 | 12 | 241 |
 | [fabric-dublin-workshop](fabric-dublin-workshop_1005123918740332604.md) | 2024-09-27 | 0 | 0 | 0 | 119 |
 | [fabric-admin-sdk](fabric-admin-sdk_1063507202607956018.md) | 2026-04-24 | 0 | 0 | 1 | 110 |
@@ -39,10 +39,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
-| 2 | S | 2 | — |
-| 3 | Abhinag Vangala | 2 | — |
-| 4 | Vishva | 2 | — |
-| 5 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 2 | Abhinag Vangala | 2 | — |
+| 3 | Vishva | 2 | — |
+| 4 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 5 | [jtonline](https://github.com/jt-nti) | 1 | Project Maintainer, Fabric Maintainer |
 
 ### Last 90 Days
 

@@ -4,8 +4,8 @@
 - **Category ID:** 1179453189368586260
 - **Total Messages in Category:** 4,010
 - **Last 30 Days:** 39
-- **Last 90 Days:** 254
-- **Last 365 Days:** 1,221
+- **Last 90 Days:** 237
+- **Last 365 Days:** 1,215
 - **First Message:** 2023-11-08
 - **Last Message:** 2026-12-19
 
@@ -13,10 +13,10 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [credo](credo_1179453305856991263.md) | 2026-12-15 | 4 | 24 | 110 | 1,110 |
+| [credo](credo_1179453305856991263.md) | 2026-12-15 | 4 | 20 | 110 | 1,110 |
 | [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 2 | 10 | 113 | 920 |
 | [multipaz](multipaz_1179828955717574707.md) | 2026-12-19 | 32 | 67 | 240 | 713 |
-| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 0 | 125 | 632 | 671 |
+| [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 0 | 112 | 626 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
 | [askar](askar_1286299889961009293.md) | 2026-12-07 | 1 | 1 | 2 | 106 |
 | [owl](owl_1214965981470924911.md) | 2026-05-07 | 0 | 0 | 9 | 85 |
@@ -41,9 +41,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | birte_lr | 53 | — |
-| 2 | [Mirko](https://github.com/cre8) | 42 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 3 | [davidz25](https://github.com/davidz25) | 42 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 1 | birte_lr | 44 | — |
+| 2 | [davidz25](https://github.com/davidz25) | 42 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
+| 3 | [Mirko](https://github.com/cre8) | 39 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 4 | [VishnuSanal](https://github.com/VishnuSanal) | 16 | multipaz maintainer, Project Maintainer |
 | 5 | [esune](https://github.com/esune) | 16 | Project Maintainer |
 
@@ -51,9 +51,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 330 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 327 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [davidz25](https://github.com/davidz25) | 124 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 3 | Cyril | 112 | — |
+| 3 | Cyril | 110 | — |
 | 4 | birte_lr | 61 | — |
 | 5 | [Ry Jones, OWF](https://github.com/ryjones) | 59 | Linux Foundation Staff |
 

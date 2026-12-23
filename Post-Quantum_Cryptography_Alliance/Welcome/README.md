@@ -2,18 +2,18 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1202723483289780234
-- **Total Messages in Category:** 538
-- **Last 30 Days:** 16
-- **Last 90 Days:** 48
-- **Last 365 Days:** 149
+- **Total Messages in Category:** 539
+- **Last 30 Days:** 17
+- **Last 90 Days:** 45
+- **Last 365 Days:** 150
 - **First Message:** 2024-02-01
-- **Last Message:** 2026-12-22
+- **Last Message:** 2026-12-23
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [general](general_1202723483289780236.md) | 2026-12-22 | 15 | 47 | 146 | 499 |
+| [general](general_1202723483289780236.md) | 2026-12-23 | 16 | 44 | 147 | 500 |
 | [linkedin](linkedin_1205645746192261220.md) | 2026-12-09 | 1 | 1 | 3 | 34 |
 | [links](links_1205170239436754974.md) | 2024-02-13 | 0 | 0 | 0 | 4 |
 | [events](events_1214569223012089878.md) | 2025-03-11 | 0 | 0 | 0 | 1 |
@@ -34,10 +34,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Severus Snape | 5 | — |
-| 2 | Manuel Echepares | 3 | — |
-| 3 | Umk.Jr | 3 | — |
-| 4 | Jarek Duda | 3 | — |
+| 1 | Manuel Echepares | 3 | — |
+| 2 | Jarek Duda | 3 | — |
+| 3 | Umk.Jr | 2 | — |
+| 4 | Severus Snape | 2 | — |
 | 5 | Ben | 2 | — |
 
 ### Last 365 Days
@@ -64,7 +64,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 148 |
+| 2026 | 149 |
 | 2025 | 144 |
 | 2024 | 246 |
 
@@ -72,7 +72,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 13 |
+| 2026-12 | 14 |
 | 2026-11 | 10 |
 | 2026-10 | 15 |
 | 2026-09 | 24 |
@@ -111,6 +111,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-23 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-20 | 3 |
 | 2026-12-16 | 1 |

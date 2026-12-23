@@ -9,7 +9,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 48
 - **Inactive (no msgs in 365d):** 23
 - **Never posted (0 all-time):** 0
-- **Report generated:** 2026-12-22
+- **Report generated:** 2026-12-23
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -60,5 +60,5 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [Sean Bohan, OWF](https://github.com/SeanBohan) | Linux Foundation Staff | 2026-12-14 | 1 | 8 | 117 | 506 | 364 |
 | [davidz25](https://github.com/davidz25) | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer | 2026-12-17 | 20 | 42 | 124 | 344 | 124 |
 | [Ry Jones, OWF](https://github.com/ryjones) | Linux Foundation Staff | 2026-12-19 | 3 | 11 | 132 | 425 | 985 |
-| [Mirko](https://github.com/cre8) | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member | 2026-12-19 | 1 | 48 | 371 | 663 | 423 |
+| [Mirko](https://github.com/cre8) | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member | 2026-12-19 | 1 | 45 | 368 | 663 | 422 |
 

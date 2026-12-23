@@ -5,23 +5,23 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 113
-- **Messages (365d):** 1,697
+- **Messages (365d):** 1,691
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 364 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 1 | [Mirko](https://github.com/cre8) | 361 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [davidz25](https://github.com/davidz25) | 124 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 119 | Linux Foundation Staff |
 | 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 116 | Linux Foundation Staff |
-| 5 | Cyril | 112 | — |
+| 5 | Cyril | 110 | — |
 | 6 | birte_lr | 61 | — |
 | 7 | [Timo Glastra](https://github.com/TimoGlastra) | 60 | credo maintainers, Project Maintainer |
 | 8 | [Lukas.J.Han](https://github.com/lukasjhan) | 57 | Lab Maintainer |
 | 9 | espuni | 45 | — |
 | 10 | RMLearney | 33 | — |
 | 11 | davidejalexander | 27 | SIG member |
-| 12 | thidalgo | 27 | — |
-| 13 | PStLouis | 26 | Lab Maintainer, Project Maintainer |
+| 12 | PStLouis | 26 | Lab Maintainer, Project Maintainer |
+| 13 | thidalgo | 26 | — |
 | 14 | [VishnuSanal](https://github.com/VishnuSanal) | 26 | multipaz maintainer, Project Maintainer |
 | 15 | Timbl | 25 | — |
 | 16 | ai Igor | 24 | — |

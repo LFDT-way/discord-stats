@@ -4,7 +4,7 @@
 - **Category ID:** 1203395822390083676
 - **Total Messages in Category:** 299
 - **Last 30 Days:** 10
-- **Last 90 Days:** 21
+- **Last 90 Days:** 18
 - **Last 365 Days:** 81
 - **First Message:** 2024-02-03
 - **Last Message:** 2026-12-21
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-21 | 10 | 21 | 74 | 284 |
+| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-21 | 10 | 18 | 74 | 284 |
 | [oqs-call](oqs-call_1214590815695933470.md) | 2026-06-13 | 0 | 0 | 7 | 13 |
 | [oqs-github](oqs-github_1214605403527184394.md) | 2024-12-23 | 0 | 0 | 0 | 2 |
 

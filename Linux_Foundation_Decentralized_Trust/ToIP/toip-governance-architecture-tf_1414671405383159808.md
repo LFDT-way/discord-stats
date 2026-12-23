@@ -5,7 +5,7 @@
 - **Channel ID:** 1414671405383159808
 - **Total Messages:** 192
 - **Last 30 Days:** 3
-- **Last 90 Days:** 23
+- **Last 90 Days:** 19
 - **Last 365 Days:** 139
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-22
@@ -22,10 +22,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 15 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 3 | Project Maintainer, ToIP |
-| 3 | John Phillips | 3 | Project Maintainer, ToIP |
-| 4 | NeilJT | 2 | ToIP |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 13 | Lab Leader |
+| 2 | John Phillips | 3 | Project Maintainer, ToIP |
+| 3 | NeilJT | 2 | ToIP |
+| 4 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
 
 ### Last 365 Days
 
