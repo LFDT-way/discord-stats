@@ -4,7 +4,7 @@
 - **Category ID:** 1111041471768961044
 - **Total Messages in Category:** 1,840
 - **Last 30 Days:** 3
-- **Last 90 Days:** 5
+- **Last 90 Days:** 4
 - **Last 365 Days:** 84
 - **First Message:** 2022-09-28
 - **Last Message:** 2026-12-16
@@ -16,7 +16,7 @@
 | [architecture-sig](architecture-sig_1024688298389688360.md) | 2026-12-16 | 1 | 1 | 30 | 899 |
 | [safe-wallet-sig](safe-wallet-sig_1154410858991067247.md) | 2025-05-12 | 0 | 0 | 0 | 393 |
 | [wallet-interoperability-sig](wallet-interoperability-sig_1291067233967149150.md) | 2026-12-09 | 1 | 1 | 27 | 205 |
-| [tac](tac_1080192375621685288.md) | 2026-11-16 | 0 | 2 | 26 | 204 |
+| [tac](tac_1080192375621685288.md) | 2026-11-16 | 0 | 1 | 26 | 204 |
 | [digital-wallet-and-agent-overviews-sig](digital-wallet-and-agent-overviews-sig_1154111877077532814.md) | 2026-11-30 | 1 | 1 | 1 | 139 |
 
 ## Most Active Users
@@ -36,8 +36,7 @@
 | 1 | develicit | 1 | — |
 | 2 | Selix | 1 | — |
 | 3 | amanda | 1 | — |
-| 4 | Manthan | 1 | — |
-| 5 | trinityinvestor | 1 | — |
+| 4 | trinityinvestor | 1 | — |
 
 ### Last 365 Days
 

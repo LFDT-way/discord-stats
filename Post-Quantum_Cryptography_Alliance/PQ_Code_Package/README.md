@@ -3,7 +3,7 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395867214745651
 - **Total Messages in Category:** 3,679
-- **Last 30 Days:** 16
+- **Last 30 Days:** 15
 - **Last 90 Days:** 112
 - **Last 365 Days:** 801
 - **First Message:** 2024-02-03
@@ -16,7 +16,7 @@
 | [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-19 | 7 | 17 | 323 | 2,211 |
 | [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 2 | 85 | 428 | 1,012 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
-| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-19 | 7 | 10 | 47 | 181 |
+| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-19 | 6 | 10 | 47 | 181 |
 | [hackathon](hackathon_1217120054618095746.md) | 2026-02-07 | 0 | 0 | 1 | 11 |
 | [slhdsa-c-developers](slhdsa-c-developers_1393078454945320980.md) | 2026-06-21 | 0 | 0 | 1 | 11 |
 | [pqcp-github](pqcp-github_1214603236019806249.md) | 2026-01-17 | 0 | 0 | 1 | 4 |

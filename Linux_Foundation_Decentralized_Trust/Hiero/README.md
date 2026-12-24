@@ -4,7 +4,7 @@
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,215
 - **Last 30 Days:** 23
-- **Last 90 Days:** 152
+- **Last 90 Days:** 146
 - **Last 365 Days:** 1,482
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-14
@@ -14,10 +14,10 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 4 | 20 | 304 | 541 |
-| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 2 | 14 | 253 | 305 |
-| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-14 | 6 | 49 | 164 | 223 |
+| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-12 | 2 | 11 | 253 | 305 |
+| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-14 | 6 | 47 | 164 | 223 |
 | [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
-| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 2 | 11 | 108 | 172 |
+| [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 2 | 10 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
 | [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 0 | 35 | 108 |
 | [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 7 | 77 | 77 |
@@ -57,7 +57,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 45 | lfdt-ca, LFDT Staff |
+| 1 | [JessicaG](https://github.com/jwagantall) | 43 | lfdt-ca, LFDT Staff |
 | 2 | [Daniel Marvin](https://github.com/danielmarv) | 16 | Project Maintainer, Hiero maintainer |
 | 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
 | 4 | [Roger](https://github.com/rbarker-dev) | 11 | Project Maintainer, Hiero maintainer |

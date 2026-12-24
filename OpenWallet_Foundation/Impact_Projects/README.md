@@ -3,7 +3,7 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1285999377751736443
 - **Total Messages in Category:** 886
-- **Last 30 Days:** 5
+- **Last 30 Days:** 4
 - **Last 90 Days:** 18
 - **Last 365 Days:** 111
 - **First Message:** 2024-09-26
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [aca-py](aca-py_1286299858994462842.md) | 2026-12-22 | 5 | 18 | 111 | 825 |
+| [aca-py](aca-py_1286299858994462842.md) | 2026-12-22 | 4 | 18 | 111 | 825 |
 | [acapy-did-registration](acapy-did-registration_1303470616581509130.md) | 2025-10-25 | 0 | 0 | 0 | 61 |
 
 ## Most Active Users
@@ -22,7 +22,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [swcurran](https://github.com/swcurran) | 4 | Lab Maintainer, TAC members, Project Maintainer |
+| 1 | [swcurran](https://github.com/swcurran) | 3 | Lab Maintainer, TAC members, Project Maintainer |
 | 2 | Pragya Jain | 1 | — |
 
 ### Last 90 Days

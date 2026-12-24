@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1536679010086555709
 - **Total Messages in Category:** 21,667
-- **Last 30 Days:** 46
+- **Last 30 Days:** 42
 - **Last 90 Days:** 296
 - **Last 365 Days:** 957
 - **First Message:** 2021-11-05
@@ -20,12 +20,12 @@
 | [caliper-contributors](caliper-contributors_941417722946924554.md) | 2026-10-19 | 0 | 1 | 4 | 1,186 |
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
 | [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-21 | 13 | 36 | 195 | 373 |
-| [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 12 | 178 | 178 | 178 |
+| [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 9 | 178 | 178 | 178 |
 | [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 52 | 164 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 59 | 148 |
 | [labs-governance](labs-governance_1182026443006414898.md) | 2026-12-22 | 2 | 4 | 15 | 112 |
 | [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-18 | 3 | 18 | 102 | 102 |
-| [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-17 | 4 | 13 | 94 | 94 |
+| [opentokenizedassetstandard](opentokenizedassetstandard_1502324614204752155.md) | 2026-12-17 | 3 | 13 | 94 | 94 |
 | [fablo](fablo_1109190949394989127.md) | 2026-10-20 | 0 | 1 | 12 | 88 |
 | [general](general_988569914266775662.md) | 2026-12-10 | 1 | 1 | 11 | 73 |
 | [cello](cello_941475454378991646.md) | 2026-10-25 | 0 | 6 | 16 | 60 |
@@ -53,10 +53,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 11 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
-| 2 | [JessicaG](https://github.com/jwagantall) | 6 | lfdt-ca, LFDT Staff |
+| 2 | [JessicaG](https://github.com/jwagantall) | 5 | lfdt-ca, LFDT Staff |
 | 3 | [DanielSzego](https://github.com/Daniel-Szego) | 4 | Meetup Organizer |
-| 4 | [OA](https://github.com/pv-sarvesh) | 4 | Lab Leader |
-| 5 | vetefe | 3 | Lab Leader |
+| 4 | vetefe | 3 | Lab Leader |
+| 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 3 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 
 ### Last 90 Days
 

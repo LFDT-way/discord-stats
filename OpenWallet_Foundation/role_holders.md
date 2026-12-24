@@ -9,7 +9,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 48
 - **Inactive (no msgs in 365d):** 23
 - **Never posted (0 all-time):** 0
-- **Report generated:** 2026-12-23
+- **Report generated:** 2026-12-24
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -45,20 +45,20 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [gmulhearn](https://github.com/gmulhearn) | vcx maintainer, Project Maintainer | 2026-06-26 | 0 | 0 | 9 | 32 | 14 |
 | Samuel | SIG member | 2026-07-27 | 0 | 0 | 10 | 37 | 10 |
 | [jamshale](https://github.com/jamshale) | Project Maintainer | 2026-10-13 | 0 | 2 | 10 | 117 | 10 |
-| Jason | bifold maintainers, Project Maintainer | 2026-12-01 | 2 | 6 | 11 | 139 | 17 |
+| Jason | bifold maintainers, Project Maintainer | 2026-12-01 | 1 | 6 | 11 | 139 | 17 |
 | [GenAris](https://github.com/genaris) | credo maintainers, Project Maintainer | 2026-10-27 | 0 | 6 | 14 | 107 | 14 |
 | diegoz (OpenMobileHub, Multipaz) | Lab Maintainer, multipaz maintainer | 2026-12-10 | 1 | 2 | 16 | 60 | 16 |
 | [esune](https://github.com/esune) | Project Maintainer | 2026-10-27 | 0 | 17 | 19 | 36 | 19 |
 | Thomas Tran | Lab Maintainer | 2026-04-30 | 0 | 0 | 21 | 52 | 21 |
-| [swcurran](https://github.com/swcurran) | Lab Maintainer, TAC members, Project Maintainer | 2026-12-22 | 4 | 9 | 23 | 187 | 37 |
+| [swcurran](https://github.com/swcurran) | Lab Maintainer, TAC members, Project Maintainer | 2026-12-22 | 3 | 8 | 23 | 187 | 37 |
 | PStLouis | Lab Maintainer, Project Maintainer | 2026-08-06 | 0 | 0 | 26 | 213 | 26 |
 | [VishnuSanal](https://github.com/VishnuSanal) | multipaz maintainer, Project Maintainer | 2026-12-15 | 9 | 16 | 26 | 49 | 26 |
 | davidejalexander | SIG member | 2026-08-10 | 0 | 0 | 27 | 98 | 27 |
 | [bryce-mcmath](https://github.com/bryce-mcmath) | bifold maintainers, Project Maintainer | 2026-09-10 | 0 | 0 | 37 | 185 | 37 |
 | [Lukas.J.Han](https://github.com/lukasjhan) | Lab Maintainer | 2026-09-11 | 0 | 0 | 57 | 305 | 57 |
 | [Timo Glastra](https://github.com/TimoGlastra) | credo maintainers, Project Maintainer | 2026-10-19 | 0 | 1 | 80 | 289 | 81 |
-| [Sean Bohan, OWF](https://github.com/SeanBohan) | Linux Foundation Staff | 2026-12-14 | 1 | 8 | 117 | 506 | 364 |
+| [Sean Bohan, OWF](https://github.com/SeanBohan) | Linux Foundation Staff | 2026-12-14 | 1 | 6 | 117 | 506 | 364 |
 | [davidz25](https://github.com/davidz25) | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer | 2026-12-17 | 20 | 42 | 124 | 344 | 124 |
-| [Ry Jones, OWF](https://github.com/ryjones) | Linux Foundation Staff | 2026-12-19 | 3 | 11 | 132 | 425 | 985 |
-| [Mirko](https://github.com/cre8) | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member | 2026-12-19 | 1 | 45 | 368 | 663 | 422 |
+| [Ry Jones, OWF](https://github.com/ryjones) | Linux Foundation Staff | 2026-12-19 | 3 | 11 | 132 | 425 | 984 |
+| [Mirko](https://github.com/cre8) | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member | 2026-12-19 | 1 | 39 | 368 | 663 | 423 |
 

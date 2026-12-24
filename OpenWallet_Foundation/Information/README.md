@@ -4,7 +4,7 @@
 - **Category ID:** 1022962884864643215
 - **Total Messages in Category:** 71
 - **Last 30 Days:** 0
-- **Last 90 Days:** 3
+- **Last 90 Days:** 2
 - **Last 365 Days:** 3
 - **First Message:** 2022-09-28
 - **Last Message:** 2026-11-05
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [announcements](announcements_1022962884864643217.md) | 2026-11-05 | 0 | 3 | 3 | 68 |
+| [announcements](announcements_1022962884864643217.md) | 2026-11-05 | 0 | 2 | 3 | 68 |
 | [welcome-and-rules](welcome-and-rules_1022962884864643216.md) | 2023-03-02 | 0 | 0 | 0 | 3 |
 
 ## Most Active Users
@@ -26,8 +26,8 @@ _No activity in this period._
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 2 | Linux Foundation Staff |
-| 2 | ZeroEpoch | 1 | — |
+| 1 | ZeroEpoch | 1 | — |
+| 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 1 | Linux Foundation Staff |
 
 ### Last 365 Days
 

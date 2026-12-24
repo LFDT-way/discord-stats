@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
 - **Total Messages in Category:** 48,029
-- **Last 30 Days:** 89
-- **Last 90 Days:** 420
-- **Last 365 Days:** 1,724
+- **Last 30 Days:** 82
+- **Last 90 Days:** 416
+- **Last 365 Days:** 1,723
 - **First Message:** 2021-11-09
 - **Last Message:** 2026-12-23
 
@@ -13,14 +13,14 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-12-21 | 5 | 130 | 603 | 33,909 |
-| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-23 | 50 | 143 | 553 | 6,799 |
-| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-21 | 13 | 72 | 270 | 2,436 |
+| [besu](besu_938504958909747250.md) | 2026-12-21 | 5 | 127 | 602 | 33,909 |
+| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-23 | 46 | 143 | 553 | 6,799 |
+| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-21 | 11 | 71 | 270 | 2,436 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-12-21 | 11 | 25 | 147 | 1,825 |
 | [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 0 | 5 | 58 | 1,795 |
 | [besu-performance](besu-performance_1129455688255553717.md) | 2026-10-12 | 0 | 9 | 19 | 457 |
 | [besu-workshop](besu-workshop_974732102450970654.md) | 2026-09-18 | 0 | 0 | 9 | 218 |
-| [besu-announce](besu-announce_906266945614135356.md) | 2026-12-21 | 5 | 14 | 26 | 160 |
+| [besu-announce](besu-announce_906266945614135356.md) | 2026-12-21 | 4 | 14 | 26 | 160 |
 | [besu-verkle](besu-verkle_1207729310534737920.md) | 2026-11-12 | 0 | 1 | 1 | 108 |
 | [besu-modularity](besu-modularity_1134521811388870676.md) | 2026-01-26 | 0 | 0 | 1 | 71 |
 | [besu-portal](besu-portal_1326322164118458452.md) | 2025-12-15 | 0 | 0 | 0 | 64 |
@@ -36,9 +36,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [fab10](https://github.com/fab-10) | 20 | Project Maintainer, Besu Maintainer |
-| 2 | [Matthew Whitehead](https://github.com/matthew1001) | 15 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 3 | [macfarla \| Besu](https://github.com/macfarla) | 14 | Project Maintainer, Besu Maintainer |
+| 1 | [fab10](https://github.com/fab-10) | 17 | Project Maintainer, Besu Maintainer |
+| 2 | [macfarla \| Besu](https://github.com/macfarla) | 14 | Project Maintainer, Besu Maintainer |
+| 3 | [Matthew Whitehead](https://github.com/matthew1001) | 11 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 4 | Vivek Singh Solanki | 6 | — |
 | 5 | shubham_5080 \| shubham5080 | 6 | — |
 

@@ -21,21 +21,21 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | greebn9k | 3 | — |
+| 1 | greebn9k | 3 | Lab Leader |
 | 2 | Irix | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | greebn9k | 3 | — |
+| 1 | greebn9k | 3 | Lab Leader |
 | 2 | Irix | 1 | — |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | greebn9k | 3 | — |
+| 1 | greebn9k | 3 | Lab Leader |
 | 2 | [Ry Jones](https://github.com/ryjones) | 1 | lfdt-ca, LFDT Staff |
 | 3 | Irix | 1 | — |
 
@@ -43,7 +43,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | greebn9k | 3 | — |
+| 1 | greebn9k | 3 | Lab Leader |
 | 2 | [Ry Jones](https://github.com/ryjones) | 1 | lfdt-ca, LFDT Staff |
 | 3 | Irix | 1 | — |
 

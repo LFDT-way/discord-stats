@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 941383941217222708
 - **Total Messages in Category:** 2,693
-- **Last 30 Days:** 26
-- **Last 90 Days:** 115
-- **Last 365 Days:** 389
+- **Last 30 Days:** 25
+- **Last 90 Days:** 112
+- **Last 365 Days:** 388
 - **First Message:** 2022-02-10
 - **Last Message:** 2026-12-17
 
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [tac](tac_941384040316018790.md) | 2026-12-17 | 26 | 115 | 371 | 2,640 |
+| [tac](tac_941384040316018790.md) | 2026-12-17 | 25 | 112 | 370 | 2,640 |
 | [automated-pipelines](automated-pipelines_1156961689971998782.md) | 2026-04-15 | 0 | 0 | 18 | 52 |
 | [tac-announcements](tac-announcements_941399554731966564.md) | 2022-02-17 | 0 | 0 | 0 | 1 |
 
@@ -23,7 +23,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Arun S M](https://github.com/arsulegai) | 9 | TAC member, Chapter Leader |
+| 1 | [Arun S M](https://github.com/arsulegai) | 8 | TAC member, Chapter Leader |
 | 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 7 | lfdt-ca, LFDT Staff |
 | 3 | [JessicaG](https://github.com/jwagantall) | 3 | lfdt-ca, LFDT Staff |
 | 4 | [vramaiitkgp](https://github.com/VRamakrishna) | 2 | TAC member, Cacti Maintainer |
@@ -44,7 +44,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Arun S M](https://github.com/arsulegai) | 146 | TAC member, Chapter Leader |
-| 2 | [Ry Jones](https://github.com/ryjones) | 42 | lfdt-ca, LFDT Staff |
+| 2 | [Ry Jones](https://github.com/ryjones) | 41 | lfdt-ca, LFDT Staff |
 | 3 | [davidwboswell](https://github.com/davidwboswell) | 35 | lfdt-ca, LFDT Staff |
 | 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 27 | lfdt-ca, LFDT Staff |
 | 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 20 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
