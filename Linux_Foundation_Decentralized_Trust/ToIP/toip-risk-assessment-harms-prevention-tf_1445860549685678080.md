@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1445860549685678080
 - **Total Messages:** 183
-- **Last 30 Days:** 20
+- **Last 30 Days:** 19
 - **Last 90 Days:** 78
 - **Last 365 Days:** 169
 - **First Message:** 2025-12-03
@@ -17,7 +17,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 13 | Lab Leader |
-| 2 | Nicky H | 5 | Project Maintainer, ToIP |
+| 2 | Nicky H | 4 | Project Maintainer, ToIP |
 | 3 | stevevitka | 1 | ToIP |
 | 4 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
 

@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1572642822530793643
 - **Total Messages in Category:** 38
-- **Last 30 Days:** 30
+- **Last 30 Days:** 17
 - **Last 90 Days:** 38
 - **Last 365 Days:** 38
 - **First Message:** 2026-11-18
@@ -13,11 +13,11 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [dcf-tsc](dcf-tsc_1572643008028086353.md) | 2026-12-07 | 13 | 13 | 13 | 13 |
+| [dcf-tsc](dcf-tsc_1572643008028086353.md) | 2026-12-07 | 3 | 13 | 13 | 13 |
 | [vcx](vcx_1572650359841882142.md) | 2026-12-15 | 4 | 8 | 8 | 8 |
 | [bifold-wallet](bifold-wallet_1572643187519004753.md) | 2026-12-14 | 6 | 7 | 7 | 7 |
-| [aca-py](aca-py_1572643126034825359.md) | 2026-12-22 | 4 | 5 | 5 | 5 |
-| [credo](credo_1572643052542234686.md) | 2026-12-14 | 2 | 4 | 4 | 4 |
+| [aca-py](aca-py_1572643126034825359.md) | 2026-12-22 | 2 | 5 | 5 | 5 |
+| [credo](credo_1572643052542234686.md) | 2026-12-14 | 1 | 4 | 4 | 4 |
 | [askar](askar_1579461922032459857.md) | 2026-12-07 | 1 | 1 | 1 | 1 |
 
 ## Most Active Users
@@ -26,11 +26,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 10 | lfdt-ca, LFDT Staff |
-| 2 | Jason | 6 | Project Maintainer |
-| 3 | [swcurran](https://github.com/swcurran) | 5 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
-| 4 | [Ry Jones](https://github.com/ryjones) | 5 | lfdt-ca, LFDT Staff |
-| 5 | [gmulhearn](https://github.com/gmulhearn) | 2 | Project Maintainer |
+| 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 8 | lfdt-ca, LFDT Staff |
+| 2 | Jason | 2 | Project Maintainer |
+| 3 | [swcurran](https://github.com/swcurran) | 2 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
+| 4 | [gmulhearn](https://github.com/gmulhearn) | 2 | Project Maintainer |
+| 5 | [Timo Glastra](https://github.com/TimoGlastra) | 1 | Project Maintainer, Anoncreds Maintainer |
 
 ### Last 90 Days
 

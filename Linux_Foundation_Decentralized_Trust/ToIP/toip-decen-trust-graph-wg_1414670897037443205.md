@@ -4,8 +4,8 @@
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
 - **Total Messages:** 517
-- **Last 30 Days:** 32
-- **Last 90 Days:** 89
+- **Last 30 Days:** 26
+- **Last 90 Days:** 88
 - **Last 365 Days:** 375
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-23
@@ -16,18 +16,18 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 6 | Lab Leader |
-| 2 | stevevitka | 6 | ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
-| 4 | Adligo | 5 | — |
-| 5 | Skvjold | 3 | — |
+| 1 | stevevitka | 6 | ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
+| 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
+| 4 | Adligo | 4 | — |
+| 5 | Skvjold | 2 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 26 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 23 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
 | 3 | Nicky H | 11 | Project Maintainer, ToIP |
 | 4 | stevevitka | 9 | ToIP |
 | 5 | Adligo | 5 | — |

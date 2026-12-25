@@ -5,7 +5,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
 - **Active Users (365d):** 113
-- **Messages (365d):** 1,691
+- **Messages (365d):** 1,692
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -41,10 +41,10 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 30 | [jamshale](https://github.com/jamshale) | 10 | Project Maintainer |
 | 31 | [gmulhearn](https://github.com/gmulhearn) | 9 | vcx maintainer, Project Maintainer |
 | 32 | Thiago Romano | 9 | — |
-| 33 | MostafaGamal | 9 | — |
-| 34 | Jim St.Clair | 8 | SIG member |
-| 35 | Samuel | 8 | SIG member |
-| 36 | Ever | 8 | multipaz maintainer |
+| 33 | Ever | 9 | multipaz maintainer |
+| 34 | MostafaGamal | 9 | — |
+| 35 | Jim St.Clair | 8 | SIG member |
+| 36 | Samuel | 8 | SIG member |
 | 37 | Aftab Saraz | 8 | — |
 | 38 | Anshulip | 8 | — |
 | 39 | [drummondreed](https://github.com/talltree) | 7 | — |
