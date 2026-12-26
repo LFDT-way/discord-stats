@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1518924075123081246
 - **Total Messages in Category:** 759
-- **Last 30 Days:** 41
+- **Last 30 Days:** 39
 - **Last 90 Days:** 77
 - **Last 365 Days:** 226
 - **First Message:** 2022-03-02
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [panurus](panurus_945691840110272522.md) | 2026-12-17 | 41 | 77 | 226 | 759 |
+| [panurus](panurus_945691840110272522.md) | 2026-12-17 | 39 | 77 | 226 | 759 |
 
 ## Most Active Users
 
@@ -21,10 +21,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Angelo De Caro](https://github.com/adecaro) | 24 | Lab Leader, Fabric Maintainer, Project Maintainer |
+| 1 | [Angelo De Caro](https://github.com/adecaro) | 23 | Lab Leader, Fabric Maintainer, Project Maintainer |
 | 2 | [Ry Jones](https://github.com/ryjones) | 11 | lfdt-ca, LFDT Staff |
-| 3 | ⛅CloudEllie | 3 | — |
-| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
+| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
+| 4 | ⛅CloudEllie | 2 | — |
 
 ### Last 90 Days
 

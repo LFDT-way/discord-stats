@@ -3,8 +3,8 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
 - **Total Messages in Category:** 19,707
-- **Last 30 Days:** 12
-- **Last 90 Days:** 50
+- **Last 30 Days:** 11
+- **Last 90 Days:** 49
 - **Last 365 Days:** 260
 - **First Message:** 2021-11-07
 - **Last Message:** 2026-12-21
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-12-21 | 9 | 28 | 129 | 10,181 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-21 | 9 | 27 | 129 | 10,181 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-12-02 | 1 | 15 | 28 | 1,646 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 0 | 2 | 11 | 1,302 |
@@ -22,7 +22,7 @@
 | [fabric-orderer](fabric-orderer_945037581500940298.md) | 2026-11-20 | 0 | 1 | 4 | 818 |
 | [fabric-code-contributors](fabric-code-contributors_941396957635682314.md) | 2026-11-26 | 1 | 1 | 7 | 603 |
 | [fabric-contract-apis](fabric-contract-apis_943090527920877598.md) | 2026-11-04 | 0 | 1 | 7 | 550 |
-| [fabric-documentation](fabric-documentation_945038395825070141.md) | 2026-11-25 | 1 | 2 | 13 | 274 |
+| [fabric-documentation](fabric-documentation_945038395825070141.md) | 2026-11-25 | 0 | 2 | 13 | 274 |
 | [fabric-japanese](fabric-japanese_942950198836092958.md) | 2026-09-16 | 0 | 0 | 12 | 241 |
 | [fabric-dublin-workshop](fabric-dublin-workshop_1005123918740332604.md) | 2024-09-27 | 0 | 0 | 0 | 119 |
 | [fabric-admin-sdk](fabric-admin-sdk_1063507202607956018.md) | 2026-04-24 | 0 | 0 | 1 | 110 |

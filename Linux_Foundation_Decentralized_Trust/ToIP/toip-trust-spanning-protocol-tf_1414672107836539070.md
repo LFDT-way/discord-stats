@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1414672107836539070
 - **Total Messages:** 55
-- **Last 30 Days:** 5
+- **Last 30 Days:** 4
 - **Last 90 Days:** 25
 - **Last 365 Days:** 45
 - **First Message:** 2025-10-01
@@ -18,7 +18,6 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [firegod](https://github.com/wenjing) | 3 | Project Maintainer, ToIP |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
-| 3 | Sankalp Gilda (Independent) | 1 | — |
 
 ### Last 90 Days
 

@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1562155837202501673
 - **Total Messages in Category:** 218
-- **Last 30 Days:** 166
+- **Last 30 Days:** 156
 - **Last 90 Days:** 218
 - **Last 365 Days:** 218
 - **First Message:** 2026-10-21
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-24 | 157 | 208 | 208 | 208 |
+| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-24 | 147 | 208 | 208 | 208 |
 | [thunderid-help](thunderid-help_1562156064588304485.md) | 2026-12-21 | 9 | 10 | 10 | 10 |
 
 ## Most Active Users
@@ -23,9 +23,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Malith Dilshan | 33 | Project Maintainer |
-| 2 | Brion | 31 | Project Maintainer |
+| 2 | Brion | 29 | Project Maintainer |
 | 3 | Udesh Athukorala | 21 | Project Maintainer |
-| 4 | PasinduYeshan | 12 | Project Maintainer |
+| 4 | PasinduYeshan | 11 | Project Maintainer |
 | 5 | ImalshaD | 8 | — |
 
 ### Last 90 Days

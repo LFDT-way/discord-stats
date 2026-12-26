@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1536679010086555709
 - **Total Messages in Category:** 21,667
-- **Last 30 Days:** 42
+- **Last 30 Days:** 41
 - **Last 90 Days:** 292
 - **Last 365 Days:** 957
 - **First Message:** 2021-11-05
@@ -19,7 +19,7 @@
 | [caliper](caliper_941417677778473031.md) | 2026-03-23 | 0 | 0 | 19 | 1,439 |
 | [caliper-contributors](caliper-contributors_941417722946924554.md) | 2026-10-19 | 0 | 1 | 4 | 1,186 |
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
-| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-21 | 13 | 32 | 195 | 373 |
+| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-21 | 12 | 32 | 195 | 373 |
 | [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 9 | 178 | 178 | 178 |
 | [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 52 | 164 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 59 | 148 |
@@ -52,7 +52,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 11 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 10 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 2 | [JessicaG](https://github.com/jwagantall) | 5 | lfdt-ca, LFDT Staff |
 | 3 | [DanielSzego](https://github.com/Daniel-Szego) | 4 | Meetup Organizer |
 | 4 | vetefe | 3 | Lab Leader |

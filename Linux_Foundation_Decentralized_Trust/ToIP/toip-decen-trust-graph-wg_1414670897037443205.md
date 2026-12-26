@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
 - **Total Messages:** 517
-- **Last 30 Days:** 26
+- **Last 30 Days:** 25
 - **Last 90 Days:** 88
 - **Last 365 Days:** 375
 - **First Message:** 2025-09-24
@@ -17,7 +17,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | stevevitka | 6 | ToIP |
-| 2 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
 | 4 | Adligo | 4 | — |
 | 5 | Skvjold | 2 | — |

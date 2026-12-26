@@ -3,8 +3,8 @@
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1108449719212048556
 - **Total Messages in Category:** 863
-- **Last 30 Days:** 1
-- **Last 90 Days:** 9
+- **Last 30 Days:** 0
+- **Last 90 Days:** 8
 - **Last 365 Days:** 221
 - **First Message:** 2023-06-02
 - **Last Message:** 2026-11-25
@@ -21,7 +21,7 @@
 | [vc-api](vc-api_1157008901020073994.md) | 2025-10-24 | 0 | 0 | 0 | 39 |
 | [sd-jwt-rust](sd-jwt-rust_1174382048400654457.md) | 2026-08-18 | 0 | 0 | 21 | 28 |
 | [wallet-framework-dotnet](wallet-framework-dotnet_1159552665940938842.md) | 2024-10-11 | 0 | 0 | 0 | 26 |
-| [identity-common-ts](identity-common-ts_1481638863217885295.md) | 2026-11-25 | 1 | 8 | 22 | 22 |
+| [identity-common-ts](identity-common-ts_1481638863217885295.md) | 2026-11-25 | 0 | 7 | 22 | 22 |
 | [pydentity-wallet](pydentity-wallet_1352199414956953630.md) | 2026-02-11 | 0 | 0 | 3 | 20 |
 | [axle](axle_1404761591710355506.md) | 2026-07-17 | 0 | 0 | 14 | 17 |
 | [farmworker-wallet-os](farmworker-wallet-os_1138937641123987466.md) | 2024-10-09 | 0 | 0 | 0 | 10 |
@@ -39,9 +39,7 @@
 
 ### Last 30 Days
 
-| Rank | User | Messages | Roles |
-| ---: | :--- | ---: | :--- |
-| 1 | [esplinr](https://github.com/esplinr) | 1 | — |
+_No activity in this period._
 
 ### Last 90 Days
 
@@ -51,7 +49,6 @@
 | 2 | [esplinr](https://github.com/esplinr) | 2 | — |
 | 3 | [Timo Glastra](https://github.com/TimoGlastra) | 1 | credo maintainers, Project Maintainer |
 | 4 | ZeroEpoch | 1 | — |
-| 5 | Manthan | 1 | — |
 
 ### Last 365 Days
 

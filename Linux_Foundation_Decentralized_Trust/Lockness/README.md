@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1255573270007251024
 - **Total Messages in Category:** 654
-- **Last 30 Days:** 3
+- **Last 30 Days:** 2
 - **Last 90 Days:** 7
 - **Last 365 Days:** 171
 - **First Message:** 2024-06-27
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [lockness-contribute](lockness-contribute_1285268686147424388.md) | 2026-11-26 | 2 | 4 | 130 | 381 |
+| [lockness-contribute](lockness-contribute_1285268686147424388.md) | 2026-11-26 | 1 | 4 | 130 | 381 |
 | [lockness-maintainers](lockness-maintainers_1255573353683746856.md) | 2026-10-14 | 0 | 2 | 34 | 201 |
 | [lockness](lockness_1294284489635139585.md) | 2026-07-01 | 0 | 0 | 2 | 62 |
 | [lockness-announce](lockness-announce_1285268049913712641.md) | 2026-12-03 | 1 | 1 | 5 | 10 |
@@ -25,7 +25,6 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Denis | 2 | Project Maintainer, Lockness Maintainer |
-| 2 | divyesh_exe | 1 | — |
 
 ### Last 90 Days
 
