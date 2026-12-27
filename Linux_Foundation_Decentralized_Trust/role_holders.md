@@ -9,7 +9,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 264
 - **Inactive (no msgs in 365d):** 110
 - **Never posted (0 all-time):** 21
-- **Report generated:** 2026-12-26
+- **Report generated:** 2026-12-27
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -172,7 +172,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [diegoll](https://github.com/diega) | Project Maintainer, Besu Maintainer | 2026-04-15 | 0 | 0 | 7 | 189 | 7 |
 | [Wade Barnes](https://github.com/WadeBarnes) | Project Maintainer, Anoncreds Maintainer, Indy Maintainer | 2026-05-05 | 0 | 0 | 7 | 2,250 | 8 |
 | [Hart Montgomery](https://github.com/hartm) | LFDT Staff | 2026-05-13 | 0 | 0 | 7 | 193 | 11 |
-| Vipin Bharathan | lab stewards | 2026-09-27 | 0 | 1 | 7 | 7 | 7 |
+| Vipin Bharathan | lab stewards | 2026-09-27 | 0 | 0 | 7 | 7 | 7 |
 | havy | Identus Maintainer, Project Maintainer | 2026-09-29 | 0 | 1 | 7 | 78 | 7 |
 | DanG | Project Maintainer, ToIP | 2026-12-01 | 1 | 5 | 7 | 7 | 7 |
 | Torfinn | Hiero maintainer | 2026-02-09 | 0 | 0 | 8 | 9 | 8 |
@@ -184,11 +184,11 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | NorfolkAndChance | Project Maintainer | 2026-03-23 | 0 | 0 | 9 | 853 | 9 |
 | [Salaheldin](https://github.com/salaheldinsoliman) | Project Maintainer, Solang Maintainer | 2026-07-03 | 0 | 0 | 9 | 1,072 | 9 |
 | ArtTheDataGuy | Lab Leader | 2026-08-25 | 0 | 0 | 9 | 9 | 9 |
-| Sadeesha | Project Maintainer | 2026-12-16 | 6 | 9 | 9 | 9 | 9 |
+| Sadeesha | Project Maintainer | 2026-12-16 | 4 | 9 | 9 | 9 | 9 |
 | Tweeddalex | Project Maintainer, ToIP | 2026-05-05 | 0 | 0 | 10 | 20 | 10 |
 | [Andrew Brandt](https://github.com/andrewb1269) | Project Maintainer, Hiero maintainer | 2026-10-19 | 0 | 4 | 10 | 11 | 10 |
-| jonbauer | Identus Maintainer, Project Maintainer | 2026-12-08 | 1 | 5 | 10 | 95 | 10 |
-| Thamindu Dilshan | Project Maintainer | 2026-12-21 | 5 | 10 | 10 | 10 | 10 |
+| jonbauer | Identus Maintainer, Project Maintainer | 2026-12-08 | 1 | 3 | 10 | 95 | 10 |
+| Thamindu Dilshan | Project Maintainer | 2026-12-21 | 4 | 10 | 10 | 10 | 10 |
 | Thumi | Project Maintainer | 2026-12-22 | 7 | 10 | 10 | 10 | 10 |
 | [rinkal.bhojani](https://github.com/RinkalBhojani) | Credebl maintainer | 2026-07-22 | 0 | 0 | 11 | 19 | 13 |
 | Steven Milstein | Project Maintainer, ToIP | 2026-09-01 | 0 | 0 | 11 | 32 | 11 |
@@ -208,7 +208,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [jimthematrix](https://github.com/jimthematrix) | Lab Leader, Project Maintainer, Paladin Maintainer, Firefly Maintainer | 2026-12-10 | 4 | 4 | 15 | 398 | 15 |
 | matkt -  karim | Project Maintainer, Besu Maintainer | 2026-11-30 | 1 | 1 | 16 | 1,229 | 16 |
 | [jtonline](https://github.com/jt-nti) | Project Maintainer, Fabric Maintainer | 2026-12-02 | 1 | 7 | 16 | 303 | 16 |
-| PasinduYeshan | Project Maintainer | 2026-12-21 | 11 | 16 | 16 | 16 | 16 |
+| PasinduYeshan | Project Maintainer | 2026-12-21 | 9 | 16 | 16 | 16 | 16 |
 | [Matilda Clerke](https://github.com/Matilda-Clerke) | Project Maintainer, Besu Maintainer | 2026-04-28 | 0 | 0 | 17 | 118 | 17 |
 | [nayamhb](https://github.com/nayamhb) | Lab Leader | 2026-03-20 | 0 | 0 | 18 | 18 | 18 |
 | [cheng](https://github.com/Chengxuan) | Project Maintainer, Paladin Maintainer, Firefly Maintainer | 2026-09-04 | 0 | 0 | 18 | 313 | 18 |
@@ -222,7 +222,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [Carlos Amaro](https://github.com/LordKubaya) | Project Maintainer, Cacti Maintainer | 2026-04-20 | 0 | 0 | 22 | 43 | 22 |
 | [OA](https://github.com/pv-sarvesh) | Lab Leader | 2026-12-17 | 3 | 8 | 22 | 22 | 22 |
 | Dondo | Lab Leader | 2026-10-05 | 0 | 2 | 24 | 24 | 24 |
-| Udesh Athukorala | Project Maintainer | 2026-12-21 | 21 | 24 | 24 | 24 | 24 |
+| Udesh Athukorala | Project Maintainer | 2026-12-21 | 19 | 24 | 24 | 24 | 24 |
 | Dan | Project Maintainer, Firefly Maintainer | 2026-07-07 | 0 | 0 | 29 | 29 | 29 |
 | [Uzi](https://github.com/usmansaleem) | Project Maintainer, Besu Maintainer | 2026-10-12 | 0 | 9 | 29 | 170 | 29 |
 | robborg | Hiero maintainer | 2026-05-13 | 0 | 0 | 30 | 30 | 30 |
@@ -247,7 +247,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [Jason Frame](https://github.com/jframe) | Project Maintainer, Besu Maintainer | 2026-12-13 | 1 | 1 | 56 | 480 | 56 |
 | [bestbeforetoday](https://github.com/bestbeforetoday) | Project Maintainer, Fabric Maintainer | 2026-07-22 | 0 | 0 | 61 | 3,703 | 61 |
 | Edward Wertz (Hashgraph) | Lab Leader | 2026-11-23 | 0 | 64 | 64 | 64 | 64 |
-| Denis | Project Maintainer, Lockness Maintainer | 2026-12-03 | 2 | 4 | 66 | 349 | 66 |
+| Denis | Project Maintainer, Lockness Maintainer | 2026-12-03 | 1 | 4 | 66 | 349 | 66 |
 | [Anna McAllister](https://github.com/annamcallister) | Paladin Maintainer, Project Maintainer, Lab Leader | 2026-12-14 | 5 | 19 | 66 | 217 | 66 |
 | [Justin Florentine](https://github.com/jflo) | Project Maintainer, Besu Maintainer | 2026-12-21 | 2 | 16 | 67 | 1,335 | 67 |
 | Eric Drury | Project Maintainer, ToIP | 2026-12-23 | 3 | 16 | 70 | 118 | 70 |
@@ -262,19 +262,19 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | Ang | Project Maintainer, Hiero maintainer | 2026-09-24 | 0 | 0 | 107 | 107 | 107 |
 | [fab10](https://github.com/fab-10) | Project Maintainer, Besu Maintainer | 2026-12-21 | 15 | 59 | 110 | 1,578 | 110 |
 | stevevitka | ToIP | 2026-12-18 | 13 | 28 | 132 | 135 | 132 |
-| [Marcus Brandenburger](https://github.com/mbrandenburger) | TAC member, Fabric Maintainer, lab stewards, Project Maintainer | 2026-12-21 | 17 | 34 | 133 | 570 | 133 |
-| [Angelo De Caro](https://github.com/adecaro) | Lab Leader, Fabric Maintainer, Project Maintainer | 2026-12-17 | 23 | 38 | 160 | 445 | 160 |
-| [macfarla \| Besu](https://github.com/macfarla) | Project Maintainer, Besu Maintainer | 2026-12-22 | 10 | 57 | 195 | 2,204 | 195 |
+| [Marcus Brandenburger](https://github.com/mbrandenburger) | TAC member, Fabric Maintainer, lab stewards, Project Maintainer | 2026-12-21 | 15 | 34 | 133 | 570 | 133 |
+| [Angelo De Caro](https://github.com/adecaro) | Lab Leader, Fabric Maintainer, Project Maintainer | 2026-12-17 | 21 | 38 | 160 | 445 | 160 |
+| [macfarla \| Besu](https://github.com/macfarla) | Project Maintainer, Besu Maintainer | 2026-12-22 | 8 | 57 | 195 | 2,204 | 195 |
 | [Simon Dudley](https://github.com/siladu) | Project Maintainer, Besu Maintainer | 2026-11-27 | 3 | 20 | 218 | 3,833 | 218 |
 | [Arun S M](https://github.com/arsulegai) | TAC member, Chapter Leader | 2026-12-17 | 8 | 26 | 231 | 827 | 231 |
 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | lfdt-ca, LFDT Staff | 2026-12-21 | 42 | 100 | 247 | 1,126 | 364 |
 | [firegod](https://github.com/wenjing) | Project Maintainer, ToIP | 2026-12-23 | 20 | 71 | 272 | 414 | 278 |
 | [JessicaG](https://github.com/jwagantall) | lfdt-ca, LFDT Staff | 2026-12-16 | 15 | 133 | 296 | 472 | 296 |
 | [Enrique Lacal](https://github.com/EnriqueL8) | TAC member, Project Maintainer, Firefly Maintainer | 2026-12-16 | 11 | 17 | 314 | 2,846 | 314 |
-| [drummondreed](https://github.com/talltree) | Project Maintainer, ToIP | 2026-12-22 | 14 | 73 | 364 | 555 | 371 |
+| [drummondreed](https://github.com/talltree) | Project Maintainer, ToIP | 2026-12-22 | 14 | 72 | 364 | 555 | 371 |
 | microbiocarly | Project Maintainer, ToIP | 2026-12-22 | 29 | 107 | 367 | 538 | 367 |
-| [Matthew Whitehead](https://github.com/matthew1001) | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer | 2026-12-16 | 14 | 116 | 424 | 2,733 | 424 |
+| [Matthew Whitehead](https://github.com/matthew1001) | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer | 2026-12-16 | 12 | 116 | 424 | 2,733 | 424 |
 | [explorer3](https://github.com/exploreriii) | Project Maintainer, Hiero maintainer | 2026-10-24 | 0 | 14 | 437 | 530 | 437 |
-| [sankarshan](https://github.com/sankarshanmukhopadhyay) | Lab Leader | 2026-12-22 | 65 | 245 | 794 | 847 | 794 |
-| [Ry Jones](https://github.com/ryjones) | lfdt-ca, LFDT Staff | 2026-12-20 | 43 | 198 | 814 | 4,480 | 984 |
+| [sankarshan](https://github.com/sankarshanmukhopadhyay) | Lab Leader | 2026-12-22 | 64 | 245 | 794 | 847 | 794 |
+| [Ry Jones](https://github.com/ryjones) | lfdt-ca, LFDT Staff | 2026-12-20 | 43 | 198 | 811 | 4,480 | 981 |
 

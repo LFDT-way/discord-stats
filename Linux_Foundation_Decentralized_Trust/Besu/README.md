@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
-- **Total Messages in Category:** 48,029
-- **Last 30 Days:** 68
-- **Last 90 Days:** 406
-- **Last 365 Days:** 1,722
+- **Total Messages in Category:** 48,030
+- **Last 30 Days:** 65
+- **Last 90 Days:** 403
+- **Last 365 Days:** 1,723
 - **First Message:** 2021-11-09
-- **Last Message:** 2026-12-23
+- **Last Message:** 2026-12-26
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-12-21 | 5 | 119 | 601 | 33,909 |
-| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-23 | 37 | 142 | 553 | 6,799 |
+| [besu](besu_938504958909747250.md) | 2026-12-21 | 5 | 117 | 601 | 33,909 |
+| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-26 | 34 | 141 | 554 | 6,800 |
 | [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-21 | 8 | 71 | 270 | 2,436 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-12-21 | 11 | 25 | 147 | 1,825 |
 | [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 0 | 5 | 58 | 1,795 |
@@ -37,10 +37,10 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [fab10](https://github.com/fab-10) | 15 | Project Maintainer, Besu Maintainer |
-| 2 | [macfarla \| Besu](https://github.com/macfarla) | 10 | Project Maintainer, Besu Maintainer |
-| 3 | [Matthew Whitehead](https://github.com/matthew1001) | 8 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 2 | [macfarla \| Besu](https://github.com/macfarla) | 8 | Project Maintainer, Besu Maintainer |
+| 3 | [Matthew Whitehead](https://github.com/matthew1001) | 7 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 4 | Vivek Singh Solanki | 6 | — |
-| 5 | Mimanshu Maheshwari | 4 | — |
+| 5 | shubham_5080 \| shubham5080 | 4 | — |
 
 ### Last 90 Days
 
@@ -76,7 +76,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,717 |
+| 2026 | 1,718 |
 | 2025 | 3,483 |
 | 2024 | 10,360 |
 | 2023 | 11,741 |
@@ -87,7 +87,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 53 |
+| 2026-12 | 54 |
 | 2026-11 | 192 |
 | 2026-10 | 148 |
 | 2026-09 | 146 |
@@ -152,6 +152,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-26 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-21 | 10 |

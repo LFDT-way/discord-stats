@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 517
-- **Last 30 Days:** 25
-- **Last 90 Days:** 88
-- **Last 365 Days:** 375
+- **Total Messages:** 518
+- **Last 30 Days:** 26
+- **Last 90 Days:** 89
+- **Last 365 Days:** 376
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-23
+- **Last Message:** 2026-12-26
 
 ## Most Active Users
 
@@ -18,8 +18,8 @@
 | ---: | :--- | ---: | :--- |
 | 1 | stevevitka | 6 | ToIP |
 | 2 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
-| 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
-| 4 | Adligo | 4 | — |
+| 3 | Adligo | 5 | — |
+| 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
 | 5 | Skvjold | 2 | — |
 
 ### Last 90 Days
@@ -30,7 +30,7 @@
 | 2 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
 | 3 | Nicky H | 11 | Project Maintainer, ToIP |
 | 4 | stevevitka | 9 | ToIP |
-| 5 | Adligo | 5 | — |
+| 5 | Adligo | 6 | — |
 
 ### Last 365 Days
 
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 375 |
+| 2026 | 376 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 25 |
+| 2026-12 | 26 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,6 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-26 | 1 |
 | 2026-12-23 | 6 |
 | 2026-12-22 | 1 |
 | 2026-12-17 | 2 |
