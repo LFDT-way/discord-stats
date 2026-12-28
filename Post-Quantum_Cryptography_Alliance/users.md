@@ -35,7 +35,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 24 | Umk.Jr | 4 | — |
 | 25 | Bigood | 4 | — |
 | 26 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 4 | — |
-| 27 | 4334 | 4 | — |
+| 27 | thanatopsist | 4 | — |
 | 28 | [hartm](https://github.com/hartm) | 4 | LF Staff |
 | 29 | OTO | 4 | — |
 | 30 | Abhi-95 | 4 | — |

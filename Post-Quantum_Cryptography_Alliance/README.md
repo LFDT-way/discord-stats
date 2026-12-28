@@ -29,7 +29,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | kstzv | 4 | — |
-| 2 | 4334 | 4 | — |
+| 2 | thanatopsist | 4 | — |
 | 3 | Sai_Sindhush | 3 | — |
 | 4 | Celso Arruda | 3 | — |
 | 5 | Brenewal | 2 | — |

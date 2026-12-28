@@ -5,7 +5,7 @@
 - **Channel ID:** 1445860549685678080
 - **Total Messages:** 183
 - **Last 30 Days:** 13
-- **Last 90 Days:** 77
+- **Last 90 Days:** 76
 - **Last 365 Days:** 169
 - **First Message:** 2025-12-03
 - **Last Message:** 2026-12-11
@@ -26,7 +26,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 47 | Lab Leader |
 | 2 | [Ry Jones](https://github.com/ryjones) | 12 | lfdt-ca, LFDT Staff |
-| 3 | Nicky H | 10 | Project Maintainer, ToIP |
+| 3 | Nicky H | 9 | Project Maintainer, ToIP |
 | 4 | stevevitka | 4 | ToIP |
 | 5 | [drummondreed](https://github.com/talltree) | 4 | Project Maintainer, ToIP |
 

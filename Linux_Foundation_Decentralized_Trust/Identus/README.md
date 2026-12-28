@@ -4,7 +4,7 @@
 - **Category ID:** 1226983696306012181
 - **Total Messages in Category:** 819
 - **Last 30 Days:** 6
-- **Last 90 Days:** 14
+- **Last 90 Days:** 13
 - **Last 365 Days:** 110
 - **First Message:** 2024-06-18
 - **Last Message:** 2026-12-11
@@ -21,7 +21,7 @@
 | [identus-announcements](identus-announcements_1230596020790886490.md) | 2026-12-11 | 3 | 9 | 16 | 33 |
 | [mediator](mediator_1252629675943919679.md) | 2026-07-07 | 0 | 0 | 3 | 22 |
 | [meeting-minutes](meeting-minutes_1252982706212438016.md) | 2025-06-18 | 0 | 0 | 0 | 12 |
-| [sdk-kmp](sdk-kmp_1252629800372408330.md) | 2026-09-28 | 0 | 1 | 3 | 9 |
+| [sdk-kmp](sdk-kmp_1252629800372408330.md) | 2026-09-28 | 0 | 0 | 3 | 9 |
 | [docs](docs_1391699003674202142.md) | 2025-07-22 | 0 | 0 | 0 | 4 |
 
 ## Most Active Users
@@ -42,8 +42,8 @@
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 4 | lfdt-ca, LFDT Staff |
 | 2 | Yurii Shynbuiev | 3 | Identus Maintainer, Project Maintainer |
 | 3 | Emil | 2 | — |
-| 4 | jonbauer | 2 | Identus Maintainer, Project Maintainer |
-| 5 | havy | 1 | Identus Maintainer, Project Maintainer |
+| 4 | havy | 1 | Identus Maintainer, Project Maintainer |
+| 5 | jonbauer | 1 | Identus Maintainer, Project Maintainer |
 
 ### Last 365 Days
 

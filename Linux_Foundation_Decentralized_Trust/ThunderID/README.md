@@ -2,18 +2,18 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1562155837202501673
-- **Total Messages in Category:** 218
-- **Last 30 Days:** 147
-- **Last 90 Days:** 218
-- **Last 365 Days:** 218
+- **Total Messages in Category:** 219
+- **Last 30 Days:** 138
+- **Last 90 Days:** 219
+- **Last 365 Days:** 219
 - **First Message:** 2026-10-21
-- **Last Message:** 2026-12-24
+- **Last Message:** 2026-12-28
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-24 | 138 | 208 | 208 | 208 |
+| [thunderid-dev](thunderid-dev_1562155954521374752.md) | 2026-12-28 | 129 | 209 | 209 | 209 |
 | [thunderid-help](thunderid-help_1562156064588304485.md) | 2026-12-21 | 9 | 10 | 10 | 10 |
 
 ## Most Active Users
@@ -23,9 +23,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Malith Dilshan | 33 | Project Maintainer |
-| 2 | Brion | 29 | Project Maintainer |
-| 3 | Udesh Athukorala | 19 | Project Maintainer |
-| 4 | PasinduYeshan | 9 | Project Maintainer |
+| 2 | Brion | 25 | Project Maintainer |
+| 3 | Udesh Athukorala | 18 | Project Maintainer |
+| 4 | PasinduYeshan | 8 | Project Maintainer |
 | 5 | ImalshaD | 8 | — |
 
 ### Last 90 Days
@@ -62,13 +62,13 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 218 |
+| 2026 | 219 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 129 |
+| 2026-12 | 130 |
 | 2026-11 | 87 |
 | 2026-10 | 2 |
 
@@ -76,6 +76,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-28 | 1 |
 | 2026-12-24 | 2 |
 | 2026-12-22 | 5 |
 | 2026-12-21 | 11 |

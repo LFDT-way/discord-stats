@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 518
-- **Last 30 Days:** 26
+- **Total Messages:** 519
+- **Last 30 Days:** 27
 - **Last 90 Days:** 89
-- **Last 365 Days:** 376
+- **Last 365 Days:** 377
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-26
+- **Last Message:** 2026-12-27
 
 ## Most Active Users
 
@@ -17,18 +17,18 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | stevevitka | 6 | ToIP |
-| 2 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
-| 3 | Adligo | 5 | — |
-| 4 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 4 | Lab Leader |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 5 | Lab Leader |
+| 3 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
+| 4 | Adligo | 5 | — |
 | 5 | Skvjold | 2 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 26 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 27 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
-| 3 | Nicky H | 11 | Project Maintainer, ToIP |
+| 3 | Nicky H | 10 | Project Maintainer, ToIP |
 | 4 | stevevitka | 9 | ToIP |
 | 5 | Adligo | 6 | — |
 
@@ -36,7 +36,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 139 | Lab Leader |
+| 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 140 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 113 | Project Maintainer, ToIP |
 | 3 | Nicky H | 37 | Project Maintainer, ToIP |
 | 4 | stevevitka | 19 | ToIP |
@@ -47,7 +47,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 168 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 147 | Lab Leader |
+| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 148 | Lab Leader |
 | 3 | Nicky H | 41 | Project Maintainer, ToIP |
 | 4 | stevevitka | 19 | ToIP |
 | 5 | Jonathan Bellack | 16 | Project Maintainer, ToIP |
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 376 |
+| 2026 | 377 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 26 |
+| 2026-12 | 27 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,6 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-27 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-23 | 6 |
 | 2026-12-22 | 1 |

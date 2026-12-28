@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205784550440990
 - **Total Messages in Category:** 1,690
-- **Last 30 Days:** 5
+- **Last 30 Days:** 2
 - **Last 90 Days:** 6
 - **Last 365 Days:** 7
 - **First Message:** 2022-02-10
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [iroha](iroha_905205848547155968.md) | 2026-04-12 | 0 | 0 | 1 | 1,251 |
-| [iroha-2-contributors](iroha-2-contributors_968576696154476575.md) | 2026-12-06 | 5 | 6 | 6 | 439 |
+| [iroha-2-contributors](iroha-2-contributors_968576696154476575.md) | 2026-12-06 | 2 | 6 | 6 | 439 |
 
 ## Most Active Users
 
@@ -22,7 +22,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [baziorek](https://github.com/baziorek) | 5 | — |
+| 1 | [baziorek](https://github.com/baziorek) | 2 | — |
 
 ### Last 90 Days
 
