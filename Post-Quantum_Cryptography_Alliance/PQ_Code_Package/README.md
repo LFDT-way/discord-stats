@@ -4,7 +4,7 @@
 - **Category ID:** 1203395867214745651
 - **Total Messages in Category:** 3,679
 - **Last 30 Days:** 13
-- **Last 90 Days:** 112
+- **Last 90 Days:** 105
 - **Last 365 Days:** 801
 - **First Message:** 2024-02-03
 - **Last Message:** 2026-12-19
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-19 | 7 | 17 | 323 | 2,211 |
-| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 1 | 85 | 428 | 1,012 |
+| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 1 | 78 | 428 | 1,012 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
 | [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-19 | 5 | 10 | 47 | 181 |
 | [hackathon](hackathon_1217120054618095746.md) | 2026-02-07 | 0 | 0 | 1 | 11 |
@@ -37,9 +37,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 54 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 49 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 30 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 8 | PQ Code Package Maintainer |
+| 3 | Hanno | 7 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 4 | LF Staff |
 | 5 | Brendan | 3 | — |
 

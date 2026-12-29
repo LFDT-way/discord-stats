@@ -3,12 +3,12 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 519
-- **Last 30 Days:** 27
-- **Last 90 Days:** 89
-- **Last 365 Days:** 377
+- **Total Messages:** 523
+- **Last 30 Days:** 31
+- **Last 90 Days:** 93
+- **Last 365 Days:** 381
 - **First Message:** 2025-09-24
-- **Last Message:** 2026-12-27
+- **Last Message:** 2026-12-29
 
 ## Most Active Users
 
@@ -17,9 +17,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | stevevitka | 6 | ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 5 | Lab Leader |
-| 3 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
-| 4 | Adligo | 5 | — |
+| 2 | Adligo | 6 | — |
+| 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 5 | Lab Leader |
+| 4 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
 | 5 | Skvjold | 2 | — |
 
 ### Last 90 Days
@@ -30,7 +30,7 @@
 | 2 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
 | 3 | Nicky H | 10 | Project Maintainer, ToIP |
 | 4 | stevevitka | 9 | ToIP |
-| 5 | Adligo | 6 | — |
+| 5 | Adligo | 7 | — |
 
 ### Last 365 Days
 
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 377 |
+| 2026 | 381 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 27 |
+| 2026-12 | 31 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,6 +84,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-29 | 1 |
+| 2026-12-28 | 3 |
 | 2026-12-27 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-23 | 6 |

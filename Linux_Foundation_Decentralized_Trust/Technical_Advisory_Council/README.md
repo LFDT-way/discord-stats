@@ -4,7 +4,7 @@
 - **Category ID:** 941383941217222708
 - **Total Messages in Category:** 2,693
 - **Last 30 Days:** 24
-- **Last 90 Days:** 106
+- **Last 90 Days:** 104
 - **Last 365 Days:** 388
 - **First Message:** 2022-02-10
 - **Last Message:** 2026-12-17
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [tac](tac_941384040316018790.md) | 2026-12-17 | 24 | 106 | 370 | 2,640 |
+| [tac](tac_941384040316018790.md) | 2026-12-17 | 24 | 104 | 370 | 2,640 |
 | [automated-pipelines](automated-pipelines_1156961689971998782.md) | 2026-04-15 | 0 | 0 | 18 | 52 |
 | [tac-announcements](tac-announcements_941399554731966564.md) | 2022-02-17 | 0 | 0 | 0 | 1 |
 
@@ -33,9 +33,9 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Arun S M](https://github.com/arsulegai) | 25 | TAC member, Chapter Leader |
-| 2 | [hendrik.ebbers](https://github.com/hendrikebbers) | 18 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
-| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 17 | lfdt-ca, LFDT Staff |
+| 1 | [Arun S M](https://github.com/arsulegai) | 24 | TAC member, Chapter Leader |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 17 | lfdt-ca, LFDT Staff |
+| 3 | [hendrik.ebbers](https://github.com/hendrikebbers) | 17 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 4 | [JessicaG](https://github.com/jwagantall) | 10 | lfdt-ca, LFDT Staff |
 | 5 | [davidwboswell](https://github.com/davidwboswell) | 9 | lfdt-ca, LFDT Staff |
 

@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515538766254102
 - **Total Messages in Category:** 2,410
-- **Last 30 Days:** 20
+- **Last 30 Days:** 19
 - **Last 90 Days:** 60
 - **Last 365 Days:** 265
 - **First Message:** 2021-11-11
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-20 | 19 | 57 | 203 | 1,846 |
+| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-20 | 18 | 57 | 203 | 1,846 |
 | [cacti-users](cacti-users_908379366650703943.md) | 2026-10-02 | 0 | 1 | 48 | 510 |
 | [cacti-resources](cacti-resources_908349711537299497.md) | 2026-04-03 | 0 | 0 | 1 | 26 |
 | [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-12-03 | 1 | 2 | 9 | 18 |
@@ -28,8 +28,8 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [rafaelapb](https://github.com/RafaelAPB) | 7 | Project Maintainer, Cacti Maintainer |
 | 2 | yash | 5 | — |
-| 3 | divyesh_exe | 4 | — |
-| 4 | AgrimTawani \| Cryptobazaar | 4 | — |
+| 3 | AgrimTawani \| Cryptobazaar | 4 | — |
+| 4 | divyesh_exe | 3 | — |
 
 ### Last 90 Days
 

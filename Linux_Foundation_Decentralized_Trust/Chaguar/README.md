@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1570380738673512528
-- **Total Messages in Category:** 497
-- **Last 30 Days:** 21
+- **Total Messages in Category:** 499
+- **Last 30 Days:** 20
 - **Last 90 Days:** 115
-- **Last 365 Days:** 410
+- **Last 365 Days:** 412
 - **First Message:** 2025-10-14
-- **Last Message:** 2026-12-18
+- **Last Message:** 2026-12-29
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 4 | 9 | 291 | 378 |
-| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-10 | 11 | 81 | 81 | 81 |
-| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-18 | 6 | 25 | 38 | 38 |
+| [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-29 | 10 | 83 | 83 | 83 |
+| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-18 | 6 | 23 | 38 | 38 |
 
 ## Most Active Users
 
@@ -23,11 +23,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 9 | lfdt-ca, LFDT Staff |
+| 1 | [Ry Jones](https://github.com/ryjones) | 6 | lfdt-ca, LFDT Staff |
 | 2 | [Yoav Tock](https://github.com/tock-ibm) | 4 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | Siddhartha | 3 | — |
 | 4 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 2 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
-| 5 | [Ale](https://github.com/ale-linux) | 1 | Project Maintainer, Fabric Maintainer |
+| 5 | devai | 2 | — |
 
 ### Last 90 Days
 
@@ -37,7 +37,7 @@
 | 2 | [Yoav Tock](https://github.com/tock-ibm) | 17 | TAC member, Project Maintainer, Fabric Maintainer |
 | 3 | Siddhartha | 12 | — |
 | 4 | paskelo95 | 10 | — |
-| 5 | [arner](https://github.com/arner) | 7 | Project Maintainer, Fabric Maintainer |
+| 5 | [arner](https://github.com/arner) | 6 | Project Maintainer, Fabric Maintainer |
 
 ### Last 365 Days
 
@@ -63,14 +63,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 410 |
+| 2026 | 412 |
 | 2025 | 87 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 12 |
+| 2026-12 | 14 |
 | 2026-11 | 87 |
 | 2026-10 | 14 |
 | 2026-09 | 42 |
@@ -90,6 +90,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-29 | 2 |
 | 2026-12-18 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-14 | 3 |

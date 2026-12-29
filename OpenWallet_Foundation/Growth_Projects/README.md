@@ -2,19 +2,19 @@
 
 - **Guild:** OpenWallet Foundation
 - **Category ID:** 1179453189368586260
-- **Total Messages in Category:** 4,011
-- **Last 30 Days:** 39
-- **Last 90 Days:** 216
-- **Last 365 Days:** 1,216
+- **Total Messages in Category:** 4,012
+- **Last 30 Days:** 40
+- **Last 90 Days:** 217
+- **Last 365 Days:** 1,217
 - **First Message:** 2023-11-08
-- **Last Message:** 2026-12-24
+- **Last Message:** 2026-12-29
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [credo](credo_1179453305856991263.md) | 2026-12-15 | 4 | 20 | 110 | 1,110 |
-| [bifold](bifold_1209891839071756419.md) | 2026-12-01 | 1 | 10 | 113 | 920 |
+| [bifold](bifold_1209891839071756419.md) | 2026-12-29 | 2 | 11 | 114 | 921 |
 | [multipaz](multipaz_1179828955717574707.md) | 2026-12-24 | 33 | 68 | 241 | 714 |
 | [eudiplo](eudiplo_1399429216604258365.md) | 2026-11-15 | 0 | 90 | 626 | 671 |
 | [sd-jwt-js](sd-jwt-js_1169313401302945792.md) | 2026-07-15 | 0 | 0 | 69 | 268 |
@@ -34,8 +34,8 @@
 | 1 | [davidz25](https://github.com/davidz25) | 20 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 2 | [VishnuSanal](https://github.com/VishnuSanal) | 9 | multipaz maintainer, Project Maintainer |
 | 3 | Aftab Saraz | 3 | — |
-| 4 | Jason | 1 | bifold maintainers, Project Maintainer |
-| 5 | Linh Hoang | 1 | — |
+| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 2 | Linux Foundation Staff |
+| 5 | Jason | 1 | bifold maintainers, Project Maintainer |
 
 ### Last 90 Days
 
@@ -64,14 +64,14 @@
 | 1 | [Mirko](https://github.com/cre8) | 403 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [davidz25](https://github.com/davidz25) | 340 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 206 | Linux Foundation Staff |
-| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 177 | Linux Foundation Staff |
+| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 178 | Linux Foundation Staff |
 | 5 | [Timo Glastra](https://github.com/TimoGlastra) | 176 | credo maintainers, Project Maintainer |
 
 ## Yearly Traffic
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,216 |
+| 2026 | 1,217 |
 | 2025 | 1,412 |
 | 2024 | 1,309 |
 | 2023 | 74 |
@@ -80,7 +80,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 39 |
+| 2026-12 | 40 |
 | 2026-11 | 33 |
 | 2026-10 | 142 |
 | 2026-09 | 129 |
@@ -123,6 +123,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-29 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-17 | 1 |

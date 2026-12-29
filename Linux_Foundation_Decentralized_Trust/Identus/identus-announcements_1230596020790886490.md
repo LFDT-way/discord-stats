@@ -5,7 +5,7 @@
 - **Channel ID:** 1230596020790886490
 - **Total Messages:** 33
 - **Last 30 Days:** 3
-- **Last 90 Days:** 9
+- **Last 90 Days:** 7
 - **Last 365 Days:** 16
 - **First Message:** 2024-06-18
 - **Last Message:** 2026-12-11
@@ -24,10 +24,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Yurii Shynbuiev | 3 | Identus Maintainer, Project Maintainer |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 3 | lfdt-ca, LFDT Staff |
-| 3 | havy | 1 | Identus Maintainer, Project Maintainer |
-| 4 | jonbauer | 1 | Identus Maintainer, Project Maintainer |
-| 5 | pat_pat | 1 | Identus Maintainer, Project Maintainer |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
+| 3 | jonbauer | 1 | Identus Maintainer, Project Maintainer |
+| 4 | pat_pat | 1 | Identus Maintainer, Project Maintainer |
 
 ### Last 365 Days
 

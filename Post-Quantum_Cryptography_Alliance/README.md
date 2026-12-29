@@ -3,7 +3,7 @@
 - **Guild ID:** 1202723482224295936
 - **Total Messages:** 4,666
 - **Last 30 Days:** 43
-- **Last 90 Days:** 173
+- **Last 90 Days:** 166
 - **Last 365 Days:** 1,061 — [active users](users.md)
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-23
@@ -13,7 +13,7 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,679 | 13 | 112 | 801 | 2024-02-03 | 2026-12-19 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,679 | 13 | 105 | 801 | 2024-02-03 | 2026-12-19 |
 | [Welcome](Welcome/README.md) | 539 | 17 | 39 | 150 | 2024-02-01 | 2026-12-23 |
 | [Open Quantum Safe](Open_Quantum_Safe/README.md) | 299 | 10 | 18 | 81 | 2024-02-03 | 2026-12-21 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
@@ -38,10 +38,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 54 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 49 | PQ Code Package Maintainer, Project Maintainer |
 | 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 30 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | Hanno | 8 | PQ Code Package Maintainer |
-| 4 | Ben | 5 | — |
+| 3 | Hanno | 7 | PQ Code Package Maintainer |
+| 4 | Ben | 4 | — |
 | 5 | kstzv | 4 | — |
 
 ### Last 365 Days

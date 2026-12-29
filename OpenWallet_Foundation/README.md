@@ -1,19 +1,19 @@
 # Guild Report: OpenWallet Foundation
 
 - **Guild ID:** 1022962884864643214
-- **Total Messages:** 9,897
-- **Last 30 Days:** 55
-- **Last 90 Days:** 266
-- **Last 365 Days:** 1,698 — [active users](users.md)
+- **Total Messages:** 9,898
+- **Last 30 Days:** 56
+- **Last 90 Days:** 267
+- **Last 365 Days:** 1,699 — [active users](users.md)
 - **First Message:** 2022-09-23
-- **Last Message:** 2026-12-24
+- **Last Message:** 2026-12-29
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 4,011 | 39 | 216 | 1,216 | 2023-11-08 | 2026-12-24 |
+| [Growth Projects](Growth_Projects/README.md) | 4,012 | 40 | 217 | 1,217 | 2023-11-08 | 2026-12-29 |
 | [General](General/README.md) | 1,881 | 10 | 18 | 57 | 2022-09-23 | 2026-12-20 |
 | [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,840 | 3 | 4 | 84 | 2022-09-28 | 2026-12-16 |
 | [Impact Projects](Impact_Projects/README.md) | 886 | 3 | 18 | 111 | 2024-09-26 | 2026-12-22 |
@@ -51,7 +51,7 @@
 | 1 | [Mirko](https://github.com/cre8) | 361 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
 | 2 | [davidz25](https://github.com/davidz25) | 124 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 119 | Linux Foundation Staff |
-| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 116 | Linux Foundation Staff |
+| 4 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 117 | Linux Foundation Staff |
 | 5 | Cyril | 110 | — |
 
 ### All Time
@@ -59,7 +59,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Mirko](https://github.com/cre8) | 655 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
-| 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 503 | Linux Foundation Staff |
+| 2 | [Sean Bohan, OWF](https://github.com/SeanBohan) | 504 | Linux Foundation Staff |
 | 3 | [Ry Jones, OWF](https://github.com/ryjones) | 405 | Linux Foundation Staff |
 | 4 | Tracy | 399 | — |
 | 5 | [davidz25](https://github.com/davidz25) | 343 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,696 |
+| 2026 | 1,697 |
 | 2025 | 2,834 |
 | 2024 | 2,598 |
 | 2023 | 1,598 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 54 |
+| 2026-12 | 55 |
 | 2026-11 | 49 |
 | 2026-10 | 161 |
 | 2026-09 | 166 |
@@ -140,6 +140,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-29 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-20 | 1 |
