@@ -2,18 +2,18 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395822390083676
-- **Total Messages in Category:** 299
-- **Last 30 Days:** 10
-- **Last 90 Days:** 18
-- **Last 365 Days:** 81
+- **Total Messages in Category:** 303
+- **Last 30 Days:** 14
+- **Last 90 Days:** 22
+- **Last 365 Days:** 85
 - **First Message:** 2024-02-03
-- **Last Message:** 2026-12-21
+- **Last Message:** 2026-12-29
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-21 | 10 | 18 | 74 | 284 |
+| [oqs-general](oqs-general_1203395992003678238.md) | 2026-12-29 | 14 | 22 | 78 | 288 |
 | [oqs-call](oqs-call_1214590815695933470.md) | 2026-06-13 | 0 | 0 | 7 | 13 |
 | [oqs-github](oqs-github_1214605403527184394.md) | 2024-12-23 | 0 | 0 | 0 | 2 |
 
@@ -23,21 +23,21 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | kstzv | 3 | — |
-| 2 | Ben | 2 | — |
-| 3 | wonabru | 2 | — |
-| 4 | thanatopsist | 1 | — |
+| 1 | thanatopsist | 4 | — |
+| 2 | kstzv | 3 | — |
+| 3 | wonabru | 3 | — |
+| 4 | Ben | 2 | — |
 | 5 | Brenewal | 1 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | RGM-Core | 4 | — |
-| 2 | Silent58 | 3 | — |
-| 3 | kstzv | 3 | — |
-| 4 | Ben | 2 | — |
-| 5 | wonabru | 2 | — |
+| 1 | thanatopsist | 4 | — |
+| 2 | RGM-Core | 4 | — |
+| 3 | Silent58 | 3 | — |
+| 4 | kstzv | 3 | — |
+| 5 | wonabru | 3 | — |
 
 ### Last 365 Days
 
@@ -63,7 +63,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 81 |
+| 2026 | 85 |
 | 2025 | 46 |
 | 2024 | 172 |
 
@@ -71,7 +71,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 10 |
+| 2026-12 | 14 |
 | 2026-11 | 5 |
 | 2026-10 | 3 |
 | 2026-09 | 9 |
@@ -107,6 +107,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-29 | 4 |
 | 2026-12-21 | 2 |
 | 2026-12-16 | 2 |
 | 2026-12-15 | 3 |

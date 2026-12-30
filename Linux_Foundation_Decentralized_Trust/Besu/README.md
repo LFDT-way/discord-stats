@@ -2,20 +2,20 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
-- **Total Messages in Category:** 48,030
-- **Last 30 Days:** 58
+- **Total Messages in Category:** 48,032
+- **Last 30 Days:** 60
 - **Last 90 Days:** 396
-- **Last 365 Days:** 1,723
+- **Last 365 Days:** 1,720
 - **First Message:** 2021-11-09
-- **Last Message:** 2026-12-26
+- **Last Message:** 2026-12-30
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-12-21 | 5 | 116 | 601 | 33,909 |
+| [besu](besu_938504958909747250.md) | 2026-12-30 | 6 | 115 | 597 | 33,910 |
 | [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-26 | 29 | 141 | 554 | 6,800 |
-| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-21 | 7 | 70 | 270 | 2,436 |
+| [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-30 | 8 | 71 | 271 | 2,437 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-12-21 | 11 | 23 | 147 | 1,825 |
 | [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 0 | 5 | 58 | 1,795 |
 | [besu-performance](besu-performance_1129455688255553717.md) | 2026-10-12 | 0 | 9 | 19 | 457 |
@@ -40,7 +40,7 @@
 | 2 | [macfarla \| Besu](https://github.com/macfarla) | 8 | Project Maintainer, Besu Maintainer |
 | 3 | [Matthew Whitehead](https://github.com/matthew1001) | 7 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
 | 4 | Vivek Singh Solanki | 6 | — |
-| 5 | shubham_5080 \| shubham5080 | 3 | — |
+| 5 | Mimanshu Maheshwari | 4 | — |
 
 ### Last 90 Days
 
@@ -57,7 +57,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Matthew Whitehead](https://github.com/matthew1001) | 242 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
-| 2 | [Simon Dudley](https://github.com/siladu) | 198 | Project Maintainer, Besu Maintainer |
+| 2 | [Simon Dudley](https://github.com/siladu) | 194 | Project Maintainer, Besu Maintainer |
 | 3 | [macfarla \| Besu](https://github.com/macfarla) | 194 | Project Maintainer, Besu Maintainer |
 | 4 | [fab10](https://github.com/fab-10) | 102 | Project Maintainer, Besu Maintainer |
 | 5 | yorick | 74 | — |
@@ -76,7 +76,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,718 |
+| 2026 | 1,720 |
 | 2025 | 3,483 |
 | 2024 | 10,360 |
 | 2023 | 11,741 |
@@ -87,7 +87,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 54 |
+| 2026-12 | 56 |
 | 2026-11 | 192 |
 | 2026-10 | 148 |
 | 2026-09 | 146 |
@@ -152,6 +152,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-30 | 2 |
 | 2026-12-26 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-22 | 1 |

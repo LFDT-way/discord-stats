@@ -5,7 +5,7 @@
 - **Channel ID:** 1554888185958502581
 - **Total Messages:** 12
 - **Last 30 Days:** 2
-- **Last 90 Days:** 12
+- **Last 90 Days:** 10
 - **Last 365 Days:** 12
 - **First Message:** 2026-09-30
 - **Last Message:** 2026-12-20
@@ -22,7 +22,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | vetefe | 9 | Lab Leader |
+| 1 | vetefe | 7 | Lab Leader |
 | 2 | æœss | 2 | Lab Leader |
 | 3 | ZGTLions | 1 | — |
 

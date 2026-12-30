@@ -3,10 +3,10 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category:** ToIP
 - **Channel ID:** 1414670897037443205
-- **Total Messages:** 523
-- **Last 30 Days:** 31
+- **Total Messages:** 524
+- **Last 30 Days:** 32
 - **Last 90 Days:** 93
-- **Last 365 Days:** 381
+- **Last 365 Days:** 382
 - **First Message:** 2025-09-24
 - **Last Message:** 2026-12-29
 
@@ -20,15 +20,15 @@
 | 2 | Adligo | 6 | — |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 5 | Lab Leader |
 | 4 | [drummondreed](https://github.com/talltree) | 5 | Project Maintainer, ToIP |
-| 5 | Skvjold | 2 | — |
+| 5 | Nicky H | 3 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 27 | Lab Leader |
-| 2 | [drummondreed](https://github.com/talltree) | 22 | Project Maintainer, ToIP |
-| 3 | Nicky H | 10 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 21 | Project Maintainer, ToIP |
+| 3 | Nicky H | 11 | Project Maintainer, ToIP |
 | 4 | stevevitka | 9 | ToIP |
 | 5 | Adligo | 7 | — |
 
@@ -38,7 +38,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 140 | Lab Leader |
 | 2 | [drummondreed](https://github.com/talltree) | 113 | Project Maintainer, ToIP |
-| 3 | Nicky H | 37 | Project Maintainer, ToIP |
+| 3 | Nicky H | 38 | Project Maintainer, ToIP |
 | 4 | stevevitka | 19 | ToIP |
 | 5 | microbiocarly | 15 | Project Maintainer, ToIP |
 
@@ -48,7 +48,7 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 168 | Project Maintainer, ToIP |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 148 | Lab Leader |
-| 3 | Nicky H | 41 | Project Maintainer, ToIP |
+| 3 | Nicky H | 42 | Project Maintainer, ToIP |
 | 4 | stevevitka | 19 | ToIP |
 | 5 | Jonathan Bellack | 16 | Project Maintainer, ToIP |
 
@@ -56,14 +56,14 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 381 |
+| 2026 | 382 |
 | 2025 | 142 |
 
 ## Monthly Traffic
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 31 |
+| 2026-12 | 32 |
 | 2026-11 | 27 |
 | 2026-10 | 34 |
 | 2026-09 | 33 |
@@ -84,7 +84,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-29 | 1 |
+| 2026-12-29 | 2 |
 | 2026-12-28 | 3 |
 | 2026-12-27 | 1 |
 | 2026-12-26 | 1 |

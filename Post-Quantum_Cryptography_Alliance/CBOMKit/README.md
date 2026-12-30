@@ -3,7 +3,7 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1440054211453779999
 - **Total Messages in Category:** 54
-- **Last 30 Days:** 3
+- **Last 30 Days:** 2
 - **Last 90 Days:** 3
 - **Last 365 Days:** 16
 - **First Message:** 2025-05-06
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [wg-tooling](wg-tooling_1323700037099847782.md) | 2025-11-17 | 0 | 0 | 0 | 32 |
-| [cbomkit-general](cbomkit-general_1440054266571133053.md) | 2026-12-13 | 3 | 3 | 16 | 22 |
+| [cbomkit-general](cbomkit-general_1440054266571133053.md) | 2026-12-13 | 2 | 3 | 16 | 22 |
 
 ## Most Active Users
 
@@ -22,8 +22,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Celso Arruda | 2 | — |
-| 2 | Simon | 1 | — |
+| 1 | Simon | 1 | — |
+| 2 | Celso Arruda | 1 | — |
 
 ### Last 90 Days
 

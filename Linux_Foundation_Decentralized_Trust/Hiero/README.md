@@ -2,25 +2,25 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1283486767546237040
-- **Total Messages in Category:** 2,217
-- **Last 30 Days:** 24
-- **Last 90 Days:** 145
-- **Last 365 Days:** 1,484
+- **Total Messages in Category:** 2,218
+- **Last 30 Days:** 25
+- **Last 90 Days:** 136
+- **Last 365 Days:** 1,485
 - **First Message:** 2024-09-11
-- **Last Message:** 2026-12-28
+- **Last Message:** 2026-12-29
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [hiero-sdk-python](hiero-sdk-python_1336494517544681563.md) | 2026-12-10 | 4 | 20 | 304 | 541 |
-| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-25 | 3 | 12 | 254 | 306 |
-| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-14 | 6 | 46 | 164 | 223 |
-| [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 7 | 179 | 179 |
+| [hiero-general](hiero-general_1289954446712770600.md) | 2026-12-29 | 4 | 12 | 255 | 307 |
+| [hiero-maintainers](hiero-maintainers_1283487103006543952.md) | 2026-12-14 | 6 | 39 | 164 | 223 |
+| [hiero-website](hiero-website_1458790070986215567.md) | 2026-10-02 | 0 | 6 | 179 | 179 |
 | [hiero-announcements](hiero-announcements_1283487046484234270.md) | 2026-12-01 | 1 | 9 | 108 | 172 |
 | [hiero-solo-action](hiero-solo-action_1337046798472052776.md) | 2026-08-31 | 0 | 0 | 6 | 131 |
 | [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 0 | 35 | 108 |
-| [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 6 | 77 | 77 |
+| [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 5 | 77 | 77 |
 | [hiero-did-sdk-js](hiero-did-sdk-js_1403132892007366806.md) | 2026-05-06 | 0 | 0 | 15 | 75 |
 | [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 4 | 60 | 65 |
 | [hiero-hackers](hiero-hackers_1471877661856104649.md) | 2026-12-07 | 3 | 23 | 56 | 56 |
@@ -57,10 +57,10 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [JessicaG](https://github.com/jwagantall) | 42 | lfdt-ca, LFDT Staff |
-| 2 | [Daniel Marvin](https://github.com/danielmarv) | 16 | Project Maintainer, Hiero maintainer |
-| 3 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
-| 4 | [Roger](https://github.com/rbarker-dev) | 11 | Project Maintainer, Hiero maintainer |
+| 1 | [JessicaG](https://github.com/jwagantall) | 35 | lfdt-ca, LFDT Staff |
+| 2 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
+| 3 | [Daniel Marvin](https://github.com/danielmarv) | 14 | Project Maintainer, Hiero maintainer |
+| 4 | [Roger](https://github.com/rbarker-dev) | 10 | Project Maintainer, Hiero maintainer |
 | 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 9 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 
 ### Last 365 Days
@@ -87,7 +87,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,484 |
+| 2026 | 1,485 |
 | 2025 | 709 |
 | 2024 | 24 |
 
@@ -95,7 +95,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 21 |
+| 2026-12 | 22 |
 | 2026-11 | 32 |
 | 2026-10 | 82 |
 | 2026-09 | 53 |
@@ -127,6 +127,7 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-29 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-14 | 1 |

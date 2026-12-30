@@ -4,8 +4,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 
 - **Guild:** OpenWallet Foundation
 - **Guild ID:** 1022962884864643214
-- **Active Users (365d):** 113
-- **Messages (365d):** 1,693
+- **Active Users (365d):** 112
+- **Messages (365d):** 1,691
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
@@ -87,38 +87,37 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 76 | nerio | 2 | — |
 | 77 | Thilina Senarath | 2 | — |
 | 78 | José Puma | 2 | — |
-| 79 | Alan poon | 2 | — |
-| 80 | ademait | 2 | — |
-| 81 | develicit | 1 | — |
-| 82 | tume2104 | 1 | — |
-| 83 | Sagara | 1 | Project Maintainer |
-| 84 | feldim2425 | 1 | — |
-| 85 | Sagar Khole | 1 | — |
-| 86 | amanda | 1 | — |
-| 87 | Linh Hoang | 1 | — |
-| 88 | senu | 1 | — |
-| 89 | BrunoM | 1 | — |
-| 90 | Jazz | 1 | — |
-| 91 | Yunna | 1 | — |
-| 92 | LukeBC | 1 | — |
-| 93 | Ankita | 1 | — |
-| 94 | Pankti | 1 | — |
-| 95 | Nahuel_NP | 1 | — |
-| 96 | Jessie | 1 | — |
-| 97 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
-| 98 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
-| 99 | anil.helvaci \| GMT +3 | 1 | — |
-| 100 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
-| 101 | rosterbyte | 1 | — |
-| 102 | geertdoornbos | 1 | — |
-| 103 | Daev Mithran | 1 | — |
-| 104 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
-| 105 | Thomas T | 1 | — |
-| 106 | Arsalan Shahzad | 1 | — |
-| 107 | trinityinvestor | 1 | — |
-| 108 | Michael | 1 | — |
-| 109 | michkauf | 1 | — |
-| 110 | KrishNa | 1 | — |
-| 111 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
-| 112 | Aaron | 1 | — |
-| 113 | ζατch bell | 1 | — |
+| 79 | ademait | 2 | — |
+| 80 | develicit | 1 | — |
+| 81 | tume2104 | 1 | — |
+| 82 | Sagara | 1 | Project Maintainer |
+| 83 | feldim2425 | 1 | — |
+| 84 | Sagar Khole | 1 | — |
+| 85 | amanda | 1 | — |
+| 86 | Linh Hoang | 1 | — |
+| 87 | senu | 1 | — |
+| 88 | BrunoM | 1 | — |
+| 89 | Jazz | 1 | — |
+| 90 | Yunna | 1 | — |
+| 91 | LukeBC | 1 | — |
+| 92 | Ankita | 1 | — |
+| 93 | Pankti | 1 | — |
+| 94 | Nahuel_NP | 1 | — |
+| 95 | Jessie | 1 | — |
+| 96 | VIJAY KUMAR CHAGANTIPATI | 1 | — |
+| 97 | [berend](https://github.com/berendsliedrecht) | 1 | credo maintainers, Project Maintainer |
+| 98 | anil.helvaci \| GMT +3 | 1 | — |
+| 99 | [Kim Ebert](https://github.com/KimEbert42) | 1 | — |
+| 100 | rosterbyte | 1 | — |
+| 101 | geertdoornbos | 1 | — |
+| 102 | Daev Mithran | 1 | — |
+| 103 | [Wade Barnes](https://github.com/WadeBarnes) | 1 | — |
+| 104 | Thomas T | 1 | — |
+| 105 | Arsalan Shahzad | 1 | — |
+| 106 | trinityinvestor | 1 | — |
+| 107 | Michael | 1 | — |
+| 108 | michkauf | 1 | — |
+| 109 | KrishNa | 1 | — |
+| 110 | [rinkal.bhojani](https://github.com/RinkalBhojani) | 1 | — |
+| 111 | Aaron | 1 | — |
+| 112 | ζατch bell | 1 | — |

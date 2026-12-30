@@ -5,7 +5,7 @@
 - **Channel ID:** 1414671233903235142
 - **Total Messages:** 34
 - **Last 30 Days:** 0
-- **Last 90 Days:** 2
+- **Last 90 Days:** 0
 - **Last 365 Days:** 10
 - **First Message:** 2025-09-29
 - **Last Message:** 2026-09-30
@@ -18,9 +18,7 @@ _No activity in this period._
 
 ### Last 90 Days
 
-| Rank | User | Messages | Roles |
-| ---: | :--- | ---: | :--- |
-| 1 | NeilJT | 2 | ToIP |
+_No activity in this period._
 
 ### Last 365 Days
 

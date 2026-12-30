@@ -4,7 +4,7 @@
 - **Category ID:** 948958931512873030
 - **Total Messages in Category:** 14,215
 - **Last 30 Days:** 27
-- **Last 90 Days:** 88
+- **Last 90 Days:** 83
 - **Last 365 Days:** 346
 - **First Message:** 2022-03-03
 - **Last Message:** 2026-12-28
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [welcome](welcome_948959099842883654.md) | 2026-08-12 | 0 | 0 | 33 | 10,733 |
-| [general](general_1021077182501621830.md) | 2026-12-28 | 24 | 71 | 190 | 1,966 |
+| [general](general_1021077182501621830.md) | 2026-12-28 | 24 | 66 | 190 | 1,966 |
 | [job-postings](job-postings_1050607623566802984.md) | 2026-12-07 | 2 | 5 | 56 | 452 |
 | [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 13 | 421 |
 | [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 3 | 15 | 375 |
@@ -38,8 +38,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 16 | lfdt-ca, LFDT Staff |
-| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 9 | lfdt-ca, LFDT Staff |
+| 1 | [Ry Jones](https://github.com/ryjones) | 14 | lfdt-ca, LFDT Staff |
+| 2 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 8 | lfdt-ca, LFDT Staff |
 | 3 | Duan | 6 | — |
 | 4 | De Open Source Guy | 4 | — |
 | 5 | Takahashi | 3 | — |
