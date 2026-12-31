@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1414671746065371186
 - **Total Messages:** 172
-- **Last 30 Days:** 3
+- **Last 30 Days:** 2
 - **Last 90 Days:** 13
 - **Last 365 Days:** 131
 - **First Message:** 2025-09-24
@@ -16,9 +16,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [firegod](https://github.com/wenjing) | 1 | Project Maintainer, ToIP |
-| 2 | microbiocarly | 1 | Project Maintainer, ToIP |
-| 3 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
+| 1 | microbiocarly | 1 | Project Maintainer, ToIP |
+| 2 | [drummondreed](https://github.com/talltree) | 1 | Project Maintainer, ToIP |
 
 ### Last 90 Days
 

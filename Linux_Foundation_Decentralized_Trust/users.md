@@ -5,11 +5,11 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 - **Guild:** Linux Foundation Decentralized Trust
 - **Guild ID:** 905194001349627914
 - **Active Users (365d):** 790
-- **Messages (365d):** 11,488
+- **Messages (365d):** 11,482
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Ry Jones](https://github.com/ryjones) | 803 | lfdt-ca, LFDT Staff |
+| 1 | [Ry Jones](https://github.com/ryjones) | 800 | lfdt-ca, LFDT Staff |
 | 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 798 | Lab Leader |
 | 3 | [explorer3](https://github.com/exploreriii) | 429 | Project Maintainer, Hiero maintainer |
 | 4 | [Matthew Whitehead](https://github.com/matthew1001) | 416 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
@@ -30,7 +30,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 19 | [fab10](https://github.com/fab-10) | 103 | Project Maintainer, Besu Maintainer |
 | 20 | [hendrik.ebbers](https://github.com/hendrikebbers) | 92 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
 | 21 | darrello | 91 | Project Maintainer |
-| 22 | [SonicSwordcane](https://github.com/SupernaviX) | 84 | Project Maintainer, Firefly Maintainer |
+| 22 | [SonicSwordcane](https://github.com/SupernaviX) | 86 | Project Maintainer, Firefly Maintainer |
 | 23 | Nicky H | 83 | Project Maintainer, ToIP |
 | 24 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 81 | Project Maintainer, ToIP |
 | 25 | yorick | 75 | — |
@@ -49,14 +49,14 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 38 | [FabioPinheiro](https://github.com/FabioPinheiro) | 53 | Identus Maintainer, Project Maintainer |
 | 39 | EliMbadi | 53 | — |
 | 40 | amitthosare | 52 | Credebl maintainer, Project Maintainer |
-| 41 | [bestbeforetoday](https://github.com/bestbeforetoday) | 51 | Project Maintainer, Fabric Maintainer |
-| 42 | [DanielSzego](https://github.com/Daniel-Szego) | 50 | Meetup Organizer |
-| 43 | Deleted User | 50 | — |
-| 44 | [Daniel Marvin](https://github.com/danielmarv) | 49 | Project Maintainer, Hiero maintainer |
-| 45 | Dev | 49 | — |
-| 46 | [arner](https://github.com/arner) | 48 | Project Maintainer, Fabric Maintainer |
-| 47 | [Roger](https://github.com/rbarker-dev) | 48 | Project Maintainer, Hiero maintainer |
-| 48 | [Anna McAllister](https://github.com/annamcallister) | 46 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 41 | [DanielSzego](https://github.com/Daniel-Szego) | 50 | Meetup Organizer |
+| 42 | Deleted User | 50 | — |
+| 43 | [Daniel Marvin](https://github.com/danielmarv) | 49 | Project Maintainer, Hiero maintainer |
+| 44 | Dev | 49 | — |
+| 45 | [arner](https://github.com/arner) | 48 | Project Maintainer, Fabric Maintainer |
+| 46 | [Roger](https://github.com/rbarker-dev) | 48 | Project Maintainer, Hiero maintainer |
+| 47 | [Anna McAllister](https://github.com/annamcallister) | 46 | Paladin Maintainer, Project Maintainer, Lab Leader |
+| 48 | [bestbeforetoday](https://github.com/bestbeforetoday) | 46 | Project Maintainer, Fabric Maintainer |
 | 49 | arunabha003 | 46 | — |
 | 50 | NeilJT | 45 | ToIP |
 | 51 | Vivek Singh Solanki | 45 | — |
@@ -143,8 +143,8 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 132 | ⛅CloudEllie | 13 | — |
 | 133 | TheRogueVigilante | 13 | — |
 | 134 | Abhayraj_jais__ | 13 | — |
-| 135 | ImalshaD | 13 | — |
-| 136 | harshita | 13 | — |
+| 135 | shubham_5080 \| shubham5080 | 13 | — |
+| 136 | ImalshaD | 13 | — |
 | 137 | Evan | 13 | Project Maintainer |
 | 138 | Rowan | 13 | — |
 | 139 | dhroovsankla | 13 | — |
@@ -154,9 +154,9 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 143 | Om Swastik | 12 | — |
 | 144 | jackooli | 12 | — |
 | 145 | Ali | 12 | — |
-| 146 | shubham_5080 \| shubham5080 | 12 | — |
-| 147 | [marcos.io](https://github.com/marcosio) | 12 | — |
-| 148 | [swcurran](https://github.com/swcurran) | 12 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
+| 146 | [marcos.io](https://github.com/marcosio) | 12 | — |
+| 147 | [swcurran](https://github.com/swcurran) | 12 | Anoncreds Maintainer, Indy Maintainer, Project Maintainer |
+| 148 | harshita | 12 | — |
 | 149 | Sea Monkey | 12 | — |
 | 150 | Robin Huiser \| Omnumi | 12 | — |
 | 151 | [Diane Mueller](https://github.com/dmueller2001) | 12 | TAC member |
@@ -648,7 +648,7 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 637 | akishiseki | 1 | — |
 | 638 | Zafir | 1 | — |
 | 639 | gurpreet | 1 | — |
-| 640 | Moon | 1 | — |
+| 640 | Moon (BPO) | 1 | — |
 | 641 | Bottler | 1 | — |
 | 642 | Samuel | 1 | — |
 | 643 | KK | 1 | — |
@@ -671,21 +671,21 @@ Users with activity in the last 365 days, sorted by message count. Bot and webho
 | 660 | Eduardo Chongkan | 1 | — |
 | 661 | ! @denny | 1 | — |
 | 662 | [Timo Glastra](https://github.com/TimoGlastra) | 1 | Project Maintainer, Anoncreds Maintainer |
-| 663 | Jun | 1 | — |
-| 664 | sirawt | 1 | — |
-| 665 | Masonjarjar | 1 | — |
-| 666 | .IXJesus | 1 | — |
-| 667 | Paras | 1 | — |
-| 668 | !KernelCraft | 1 | — |
-| 669 | Jonathan Sobel (Midnight) | 1 | — |
-| 670 | Ayush Kumar Gaur | 1 | — |
-| 671 | Senthil  kumar | 1 | — |
-| 672 | Carl | 1 | — |
-| 673 | wjmelements | 1 | — |
-| 674 | Balaji J | 1 | — |
-| 675 | renatoalvarez | 1 | — |
-| 676 | Isabela from OpenAssets | 1 | Lab Leader |
-| 677 | PhuongAnhNguyen | 1 | — |
+| 663 | Sirius | 1 | — |
+| 664 | Jun | 1 | — |
+| 665 | sirawt | 1 | — |
+| 666 | Masonjarjar | 1 | — |
+| 667 | .IXJesus | 1 | — |
+| 668 | Paras | 1 | — |
+| 669 | !KernelCraft | 1 | — |
+| 670 | Jonathan Sobel (Midnight) | 1 | — |
+| 671 | Ayush Kumar Gaur | 1 | — |
+| 672 | Senthil  kumar | 1 | — |
+| 673 | Carl | 1 | — |
+| 674 | wjmelements | 1 | — |
+| 675 | Balaji J | 1 | — |
+| 676 | renatoalvarez | 1 | — |
+| 677 | Isabela from OpenAssets | 1 | Lab Leader |
 | 678 | wenbo | 1 | — |
 | 679 | édomaur (Antoine Boegli) | 1 | — |
 | 680 | Benita Alagha | 1 | — |

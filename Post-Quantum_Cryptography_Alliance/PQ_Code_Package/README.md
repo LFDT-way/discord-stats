@@ -2,21 +2,21 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395867214745651
-- **Total Messages in Category:** 3,679
-- **Last 30 Days:** 13
-- **Last 90 Days:** 97
-- **Last 365 Days:** 801
+- **Total Messages in Category:** 3,684
+- **Last 30 Days:** 18
+- **Last 90 Days:** 96
+- **Last 365 Days:** 806
 - **First Message:** 2024-02-03
-- **Last Message:** 2026-12-19
+- **Last Message:** 2026-12-31
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-19 | 7 | 17 | 323 | 2,211 |
-| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 1 | 70 | 428 | 1,012 |
+| [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 1 | 64 | 428 | 1,012 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
-| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-19 | 5 | 10 | 47 | 181 |
+| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-31 | 10 | 15 | 52 | 186 |
 | [hackathon](hackathon_1217120054618095746.md) | 2026-02-07 | 0 | 0 | 1 | 11 |
 | [slhdsa-c-developers](slhdsa-c-developers_1393078454945320980.md) | 2026-06-21 | 0 | 0 | 1 | 11 |
 | [pqcp-github](pqcp-github_1214603236019806249.md) | 2026-01-17 | 0 | 0 | 1 | 4 |
@@ -27,18 +27,18 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Sai_Sindhush | 2 | — |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 2 | PQ Code Package Maintainer, Project Maintainer |
-| 3 | [RyJones](https://github.com/ryjones) | 2 | LF Staff |
-| 4 | Rod | 2 | PQ Code Package Maintainer, Project Maintainer |
-| 5 | Jay | 2 | — |
+| 1 | Angelos | 3 | — |
+| 2 | Sai_Sindhush | 2 | — |
+| 3 | Ben | 2 | — |
+| 4 | [Matthias Kannwischer](https://github.com/mkannwischer) | 2 | PQ Code Package Maintainer, Project Maintainer |
+| 5 | [RyJones](https://github.com/ryjones) | 2 | LF Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 43 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 28 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 42 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 23 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 7 | PQ Code Package Maintainer |
 | 4 | [RyJones](https://github.com/ryjones) | 4 | LF Staff |
 | 5 | Brendan | 3 | — |
@@ -67,7 +67,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 781 |
+| 2026 | 786 |
 | 2025 | 2,440 |
 | 2024 | 458 |
 
@@ -75,7 +75,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 13 |
+| 2026-12 | 18 |
 | 2026-11 | 40 |
 | 2026-10 | 44 |
 | 2026-09 | 73 |
@@ -115,6 +115,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2026-12-31 | 3 |
+| 2026-12-30 | 2 |
 | 2026-12-19 | 4 |
 | 2026-12-18 | 2 |
 | 2026-12-15 | 1 |

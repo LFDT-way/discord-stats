@@ -9,7 +9,7 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 - **Role holders:** 48
 - **Inactive (no msgs in 365d):** 23
 - **Never posted (0 all-time):** 0
-- **Report generated:** 2026-12-30
+- **Report generated:** 2026-12-31
 
 | User | Roles | Last Msg | 30d | 90d | 365d | All-Time | All Guilds 365d |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
@@ -59,6 +59,6 @@ Members holding at least one assigned (non-@everyone) role, sorted **inactive-fi
 | [Timo Glastra](https://github.com/TimoGlastra) | credo maintainers, Project Maintainer | 2026-10-19 | 0 | 1 | 80 | 289 | 81 |
 | [Sean Bohan, OWF](https://github.com/SeanBohan) | Linux Foundation Staff | 2026-12-29 | 2 | 7 | 118 | 507 | 365 |
 | [davidz25](https://github.com/davidz25) | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer | 2026-12-17 | 20 | 42 | 124 | 344 | 124 |
-| [Ry Jones, OWF](https://github.com/ryjones) | Linux Foundation Staff | 2026-12-19 | 3 | 9 | 132 | 425 | 981 |
+| [Ry Jones, OWF](https://github.com/ryjones) | Linux Foundation Staff | 2026-12-19 | 3 | 8 | 132 | 425 | 978 |
 | [Mirko](https://github.com/cre8) | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member | 2026-12-19 | 1 | 33 | 368 | 663 | 426 |
 

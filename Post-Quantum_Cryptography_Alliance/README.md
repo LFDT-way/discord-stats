@@ -1,20 +1,20 @@
 # Guild Report: Post-Quantum Cryptography Alliance
 
 - **Guild ID:** 1202723482224295936
-- **Total Messages:** 4,672
-- **Last 30 Days:** 48
-- **Last 90 Days:** 164
-- **Last 365 Days:** 1,066 — [active users](users.md)
+- **Total Messages:** 4,677
+- **Last 30 Days:** 50
+- **Last 90 Days:** 162
+- **Last 365 Days:** 1,071 — [active users](users.md)
 - **First Message:** 2024-02-01
-- **Last Message:** 2026-12-30
+- **Last Message:** 2026-12-31
 - **Role Holders:** [inactivity roster](role_holders.md)
 
 ## Categories
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [PQ Code Package](PQ_Code_Package/README.md) | 3,679 | 13 | 97 | 801 | 2024-02-03 | 2026-12-19 |
-| [Welcome](Welcome/README.md) | 541 | 19 | 41 | 151 | 2024-02-01 | 2026-12-30 |
+| [PQ Code Package](PQ_Code_Package/README.md) | 3,684 | 18 | 96 | 806 | 2024-02-03 | 2026-12-31 |
+| [Welcome](Welcome/README.md) | 541 | 16 | 40 | 151 | 2024-02-01 | 2026-12-30 |
 | [Open Quantum Safe](Open_Quantum_Safe/README.md) | 303 | 14 | 22 | 85 | 2024-02-03 | 2026-12-29 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 54 | 2 | 3 | 16 | 2025-05-06 | 2026-12-13 |
@@ -29,20 +29,20 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | thanatopsist | 7 | — |
-| 2 | kstzv | 4 | — |
-| 3 | Sai_Sindhush | 3 | — |
-| 4 | Ben | 3 | — |
-| 5 | wonabru | 3 | — |
+| 2 | Ben | 5 | — |
+| 3 | kstzv | 4 | — |
+| 4 | Sai_Sindhush | 3 | — |
+| 5 | Angelos | 3 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 43 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 28 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 42 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 23 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 7 | PQ Code Package Maintainer |
-| 4 | thanatopsist | 7 | — |
-| 5 | Ben | 5 | — |
+| 4 | Ben | 7 | — |
+| 5 | thanatopsist | 7 | — |
 
 ### Last 365 Days
 
@@ -68,7 +68,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 1,046 |
+| 2026 | 1,051 |
 | 2025 | 2,683 |
 | 2024 | 944 |
 | 2023 | 3 |
@@ -79,7 +79,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 45 |
+| 2026-12 | 50 |
 | 2026-11 | 57 |
 | 2026-10 | 62 |
 | 2026-09 | 109 |
@@ -125,7 +125,8 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-30 | 1 |
+| 2026-12-31 | 3 |
+| 2026-12-30 | 3 |
 | 2026-12-29 | 5 |
 | 2026-12-23 | 1 |
 | 2026-12-22 | 1 |

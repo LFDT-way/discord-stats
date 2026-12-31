@@ -4,7 +4,7 @@
 - **Category:** Technical Advisory Council
 - **Channel ID:** 1154111877077532814
 - **Total Messages:** 139
-- **Last 30 Days:** 1
+- **Last 30 Days:** 0
 - **Last 90 Days:** 1
 - **Last 365 Days:** 1
 - **First Message:** 2023-09-21
@@ -14,9 +14,7 @@
 
 ### Last 30 Days
 
-| Rank | User | Messages | Roles |
-| ---: | :--- | ---: | :--- |
-| 1 | trinityinvestor | 1 | — |
+_No activity in this period._
 
 ### Last 90 Days
 

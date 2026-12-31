@@ -5,7 +5,7 @@
 - **Channel ID:** 1249565286638682122
 - **Total Messages:** 1,012
 - **Last 30 Days:** 1
-- **Last 90 Days:** 70
+- **Last 90 Days:** 64
 - **Last 365 Days:** 428
 - **First Message:** 2024-06-10
 - **Last Message:** 2026-12-13
@@ -22,8 +22,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Rod | 38 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 24 | PQ Code Package Maintainer, Project Maintainer |
+| 1 | Rod | 37 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 19 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 7 | PQ Code Package Maintainer |
 | 4 | Taylor | 1 | — |
 

@@ -2,8 +2,8 @@
 
 - **Guild ID:** 1022962884864643214
 - **Total Messages:** 9,898
-- **Last 30 Days:** 56
-- **Last 90 Days:** 265
+- **Last 30 Days:** 55
+- **Last 90 Days:** 263
 - **Last 365 Days:** 1,697 — [active users](users.md)
 - **First Message:** 2022-09-23
 - **Last Message:** 2026-12-29
@@ -13,9 +13,9 @@
 
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Growth Projects](Growth_Projects/README.md) | 4,012 | 40 | 215 | 1,217 | 2023-11-08 | 2026-12-29 |
+| [Growth Projects](Growth_Projects/README.md) | 4,012 | 40 | 213 | 1,217 | 2023-11-08 | 2026-12-29 |
 | [General](General/README.md) | 1,881 | 10 | 18 | 57 | 2022-09-23 | 2026-12-20 |
-| [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,840 | 3 | 4 | 84 | 2022-09-28 | 2026-12-16 |
+| [Technical Advisory Council](Technical_Advisory_Council/README.md) | 1,840 | 2 | 4 | 84 | 2022-09-28 | 2026-12-16 |
 | [Impact Projects](Impact_Projects/README.md) | 886 | 3 | 18 | 111 | 2024-09-26 | 2026-12-22 |
 | [Labs](Labs/README.md) | 863 | 0 | 8 | 219 | 2023-06-02 | 2026-11-25 |
 | [Archive](Archive/README.md) | 345 | 0 | 0 | 0 | 2022-09-23 | 2025-10-23 |
@@ -39,8 +39,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [davidz25](https://github.com/davidz25) | 42 | Lab Maintainer, TAC members, multipaz maintainer, Project Maintainer |
-| 2 | birte_lr | 34 | — |
-| 3 | [Mirko](https://github.com/cre8) | 33 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 2 | [Mirko](https://github.com/cre8) | 33 | Lab Maintainer, eudiplo maintainer, Project Maintainer, SIG member |
+| 3 | birte_lr | 33 | — |
 | 4 | [esune](https://github.com/esune) | 17 | Project Maintainer |
 | 5 | [VishnuSanal](https://github.com/VishnuSanal) | 16 | multipaz maintainer, Project Maintainer |
 

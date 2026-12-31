@@ -5,7 +5,7 @@
 - **Total Messages in Category:** 14,215
 - **Last 30 Days:** 27
 - **Last 90 Days:** 83
-- **Last 365 Days:** 346
+- **Last 365 Days:** 343
 - **First Message:** 2022-03-03
 - **Last Message:** 2026-12-28
 
@@ -16,7 +16,7 @@
 | [welcome](welcome_948959099842883654.md) | 2026-08-12 | 0 | 0 | 33 | 10,733 |
 | [general](general_1021077182501621830.md) | 2026-12-28 | 24 | 66 | 190 | 1,966 |
 | [job-postings](job-postings_1050607623566802984.md) | 2026-12-07 | 2 | 5 | 56 | 452 |
-| [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 13 | 421 |
+| [chat-server-questions](chat-server-questions_1050576328765743114.md) | 2026-11-04 | 0 | 4 | 10 | 421 |
 | [connections](connections_948959243095130142.md) | 2026-10-31 | 0 | 3 | 15 | 375 |
 | [looking-for-work](looking-for-work_1061698556483883138.md) | 2026-10-27 | 0 | 1 | 25 | 192 |
 | [announcements](announcements_953133039372877844.md) | 2026-12-09 | 1 | 3 | 11 | 42 |
@@ -49,7 +49,7 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 32 | lfdt-ca, LFDT Staff |
-| 2 | [Ry Jones](https://github.com/ryjones) | 32 | lfdt-ca, LFDT Staff |
+| 2 | [Ry Jones](https://github.com/ryjones) | 30 | lfdt-ca, LFDT Staff |
 | 3 | varun | 15 | — |
 | 4 | Zion'sEarthlyPrince | 13 | — |
 | 5 | Duan | 6 | — |

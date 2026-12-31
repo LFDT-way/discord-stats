@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1155727691216076911
 - **Total Messages in Category:** 2,387
-- **Last 30 Days:** 2
+- **Last 30 Days:** 1
 - **Last 90 Days:** 5
 - **Last 365 Days:** 93
 - **First Message:** 2023-09-10
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 2 | 5 | 55 | 1,962 |
+| [fabric-newbies](fabric-newbies_1150488600975245412.md) | 2026-12-12 | 1 | 5 | 55 | 1,962 |
 | [firefly-newbies](firefly-newbies_1154921177207275520.md) | 2026-09-16 | 0 | 0 | 38 | 425 |
 
 ## Most Active Users
@@ -22,8 +22,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Tuanlo123 | 1 | — |
-| 2 | noberto | 1 | — |
+| 1 | noberto | 1 | — |
 
 ### Last 90 Days
 

@@ -3,9 +3,9 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515538766254102
 - **Total Messages in Category:** 2,410
-- **Last 30 Days:** 19
-- **Last 90 Days:** 57
-- **Last 365 Days:** 265
+- **Last 30 Days:** 17
+- **Last 90 Days:** 54
+- **Last 365 Days:** 264
 - **First Message:** 2021-11-11
 - **Last Message:** 2026-12-20
 
@@ -13,10 +13,10 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-20 | 18 | 54 | 203 | 1,846 |
-| [cacti-users](cacti-users_908379366650703943.md) | 2026-10-02 | 0 | 1 | 48 | 510 |
+| [cacti-contributors](cacti-contributors_908379338716631050.md) | 2026-12-20 | 16 | 52 | 203 | 1,846 |
+| [cacti-users](cacti-users_908379366650703943.md) | 2026-10-02 | 0 | 1 | 47 | 510 |
 | [cacti-resources](cacti-resources_908349711537299497.md) | 2026-04-03 | 0 | 0 | 1 | 26 |
-| [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-12-03 | 1 | 2 | 9 | 18 |
+| [cacti-announcements](cacti-announcements_908380513310498847.md) | 2026-12-03 | 1 | 1 | 9 | 18 |
 | [cacti-pull-requests](cacti-pull-requests_1430250991206400040.md) | 2025-11-14 | 0 | 0 | 0 | 6 |
 | [call-room](call-room_1468936160255410373.md) | 2026-02-05 | 0 | 0 | 4 | 4 |
 
@@ -27,16 +27,16 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [rafaelapb](https://github.com/RafaelAPB) | 7 | Project Maintainer, Cacti Maintainer |
-| 2 | yash | 5 | — |
-| 3 | AgrimTawani \| Cryptobazaar | 4 | — |
-| 4 | divyesh_exe | 3 | — |
+| 2 | AgrimTawani \| Cryptobazaar | 4 | — |
+| 3 | divyesh_exe | 3 | — |
+| 4 | yash | 3 | — |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [rafaelapb](https://github.com/RafaelAPB) | 20 | Project Maintainer, Cacti Maintainer |
-| 2 | AgrimTawani \| Cryptobazaar | 20 | — |
+| 1 | AgrimTawani \| Cryptobazaar | 19 | — |
+| 2 | [rafaelapb](https://github.com/RafaelAPB) | 18 | Project Maintainer, Cacti Maintainer |
 | 3 | yash | 11 | — |
 | 4 | divyesh_exe | 4 | — |
 | 5 | Humayun | 2 | — |

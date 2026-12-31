@@ -4,7 +4,7 @@
 - **Category ID:** 1570380738673512528
 - **Total Messages in Category:** 499
 - **Last 30 Days:** 14
-- **Last 90 Days:** 115
+- **Last 90 Days:** 114
 - **Last 365 Days:** 412
 - **First Message:** 2025-10-14
 - **Last Message:** 2026-12-29
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [fabric-x](fabric-x_1427642480504999976.md) | 2026-11-29 | 0 | 9 | 291 | 378 |
 | [chaguar-discuss](chaguar-discuss_1570380938897006664.md) | 2026-12-29 | 8 | 83 | 83 | 83 |
-| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-18 | 6 | 23 | 38 | 38 |
+| [fabric-x-evm](fabric-x-evm_1550488625576415232.md) | 2026-12-18 | 6 | 22 | 38 | 38 |
 
 ## Most Active Users
 

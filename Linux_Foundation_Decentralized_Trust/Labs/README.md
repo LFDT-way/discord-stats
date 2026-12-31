@@ -3,8 +3,8 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1536679010086555709
 - **Total Messages in Category:** 21,668
-- **Last 30 Days:** 40
-- **Last 90 Days:** 281
+- **Last 30 Days:** 39
+- **Last 90 Days:** 277
 - **Last 365 Days:** 954
 - **First Message:** 2021-11-05
 - **Last Message:** 2026-12-28
@@ -19,9 +19,9 @@
 | [caliper](caliper_941417677778473031.md) | 2026-03-23 | 0 | 0 | 19 | 1,439 |
 | [caliper-contributors](caliper-contributors_941417722946924554.md) | 2026-10-19 | 0 | 1 | 4 | 1,186 |
 | [bevel-contributors](bevel-contributors_941739691336679454.md) | 2026-04-20 | 0 | 0 | 4 | 859 |
-| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-21 | 11 | 27 | 194 | 373 |
+| [fabric-smart-client](fabric-smart-client_945691888348967012.md) | 2026-12-21 | 10 | 27 | 194 | 373 |
 | [clpr](clpr_1559643143559717006.md) | 2026-12-15 | 8 | 178 | 178 | 178 |
-| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 14 | 51 | 164 |
+| [zk-learning-group](zk-learning-group_1329201532628898036.md) | 2026-12-12 | 4 | 11 | 51 | 164 |
 | [gitmesh](gitmesh_1426307186027659319.md) | 2026-08-05 | 0 | 0 | 57 | 148 |
 | [labs-governance](labs-governance_1182026443006414898.md) | 2026-12-22 | 2 | 4 | 15 | 112 |
 | [pdp-connect](pdp-connect_1527713223334166744.md) | 2026-12-18 | 3 | 13 | 102 | 102 |
@@ -35,7 +35,7 @@
 | [hypernate](hypernate_1417903966464770159.md) | 2026-07-23 | 0 | 0 | 12 | 32 |
 | [cbweb3](cbweb3_1400427588287074364.md) | 2026-05-29 | 0 | 0 | 29 | 31 |
 | [smoot-general](smoot-general_1369405582422835272.md) | 2026-08-19 | 0 | 0 | 4 | 19 |
-| [composable-evidence-criteria](composable-evidence-criteria_1554888185958502581.md) | 2026-12-20 | 2 | 10 | 12 | 12 |
+| [composable-evidence-criteria](composable-evidence-criteria_1554888185958502581.md) | 2026-12-20 | 2 | 9 | 12 | 12 |
 | [accountable-impact-commons](accountable-impact-commons_1540006318125879346.md) | 2026-12-21 | 3 | 4 | 8 | 8 |
 | [fabricops](fabricops_1537506138008981524.md) | 2026-10-04 | 0 | 1 | 7 | 7 |
 | [fabric-sdk-rust](fabric-sdk-rust_1419694192921153669.md) | 2026-02-02 | 0 | 0 | 1 | 5 |
@@ -52,7 +52,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 9 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 1 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 8 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
 | 2 | [JessicaG](https://github.com/jwagantall) | 5 | lfdt-ca, LFDT Staff |
 | 3 | [DanielSzego](https://github.com/Daniel-Szego) | 4 | Meetup Organizer |
 | 4 | vetefe | 3 | Lab Leader |
@@ -65,8 +65,8 @@
 | 1 | [JessicaG](https://github.com/jwagantall) | 78 | lfdt-ca, LFDT Staff |
 | 2 | Edward Wertz (Hashgraph) | 64 | Lab Leader |
 | 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 20 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
-| 4 | [DanielSzego](https://github.com/Daniel-Szego) | 14 | Meetup Organizer |
-| 5 | [hendrik.ebbers](https://github.com/hendrikebbers) | 13 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 13 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 5 | [DanielSzego](https://github.com/Daniel-Szego) | 11 | Meetup Organizer |
 
 ### Last 365 Days
 
