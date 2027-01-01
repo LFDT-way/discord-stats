@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1572914926433869955
 - **Total Messages in Category:** 29
-- **Last 30 Days:** 19
+- **Last 30 Days:** 17
 - **Last 90 Days:** 29
 - **Last 365 Days:** 29
 - **First Message:** 2026-11-19
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [ibc-general](ibc-general_1572915031832531035.md) | 2026-12-23 | 19 | 29 | 29 | 29 |
+| [ibc-general](ibc-general_1572915031832531035.md) | 2026-12-23 | 17 | 29 | 29 | 29 |
 
 ## Most Active Users
 
@@ -21,8 +21,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Evan | 11 | Project Maintainer |
-| 2 | Lakshay \| Zeeve | 3 | — |
+| 1 | Evan | 10 | Project Maintainer |
+| 2 | Lakshay \| Zeeve | 2 | — |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
 | 4 | Irix | 1 | — |
 | 5 | Gio Vitali | 1 | Project Maintainer |

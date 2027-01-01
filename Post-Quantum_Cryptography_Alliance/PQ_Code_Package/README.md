@@ -2,10 +2,10 @@
 
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1203395867214745651
-- **Total Messages in Category:** 3,684
-- **Last 30 Days:** 18
-- **Last 90 Days:** 96
-- **Last 365 Days:** 806
+- **Total Messages in Category:** 3,685
+- **Last 30 Days:** 19
+- **Last 90 Days:** 97
+- **Last 365 Days:** 787
 - **First Message:** 2024-02-03
 - **Last Message:** 2026-12-31
 
@@ -13,10 +13,10 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-19 | 7 | 17 | 323 | 2,211 |
+| [mldsa-native-developers](mldsa-native-developers_1339067141269229652.md) | 2026-12-19 | 7 | 17 | 303 | 2,211 |
 | [mlkem-native-developers](mlkem-native-developers_1249565286638682122.md) | 2026-12-13 | 1 | 64 | 428 | 1,012 |
 | [pqcp-tsc](pqcp-tsc_1233337574668501033.md) | 2025-11-19 | 0 | 0 | 0 | 249 |
-| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-31 | 10 | 15 | 52 | 186 |
+| [pqcp-general](pqcp-general_1203396039977996359.md) | 2026-12-31 | 11 | 16 | 53 | 187 |
 | [hackathon](hackathon_1217120054618095746.md) | 2026-02-07 | 0 | 0 | 1 | 11 |
 | [slhdsa-c-developers](slhdsa-c-developers_1393078454945320980.md) | 2026-06-21 | 0 | 0 | 1 | 11 |
 | [pqcp-github](pqcp-github_1214603236019806249.md) | 2026-01-17 | 0 | 0 | 1 | 4 |
@@ -48,9 +48,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | Rod | 354 | PQ Code Package Maintainer, Project Maintainer |
-| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 261 | PQ Code Package Maintainer, Project Maintainer |
+| 2 | [Matthias Kannwischer](https://github.com/mkannwischer) | 251 | PQ Code Package Maintainer, Project Maintainer |
 | 3 | Hanno | 57 | PQ Code Package Maintainer |
-| 4 | [RyJones](https://github.com/ryjones) | 35 | LF Staff |
+| 4 | [RyJones](https://github.com/ryjones) | 25 | LF Staff |
 | 5 | Jake | 20 | PQ Code Package Maintainer, Project Maintainer |
 
 ### All Time
@@ -67,7 +67,7 @@
 
 | Year | Messages |
 | --- | --- |
-| 2026 | 786 |
+| 2026 | 787 |
 | 2025 | 2,440 |
 | 2024 | 458 |
 
@@ -75,7 +75,7 @@
 
 | Month | Messages |
 | --- | --- |
-| 2026-12 | 18 |
+| 2026-12 | 19 |
 | 2026-11 | 40 |
 | 2026-10 | 44 |
 | 2026-09 | 73 |
@@ -115,7 +115,7 @@
 
 | Date | Messages |
 | --- | --- |
-| 2026-12-31 | 3 |
+| 2026-12-31 | 4 |
 | 2026-12-30 | 2 |
 | 2026-12-19 | 4 |
 | 2026-12-18 | 2 |

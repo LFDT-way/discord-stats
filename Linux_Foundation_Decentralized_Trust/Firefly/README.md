@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905515688758751282
 - **Total Messages in Category:** 26,681
-- **Last 30 Days:** 21
+- **Last 30 Days:** 19
 - **Last 90 Days:** 30
 - **Last 365 Days:** 627
 - **First Message:** 2022-01-05
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [firefly](firefly_928377875827154984.md) | 2026-12-30 | 21 | 30 | 113 | 25,538 |
+| [firefly](firefly_928377875827154984.md) | 2026-12-30 | 19 | 30 | 113 | 25,538 |
 | [firefly-maintainers](firefly-maintainers_1151539141826322482.md) | 2026-09-15 | 0 | 0 | 514 | 973 |
 | [firefly-workshop](firefly-workshop_1063562168064282685.md) | 2025-08-28 | 0 | 0 | 0 | 169 |
 | [firefly-announcements](firefly-announcements_928380528422432769.md) | 2022-04-13 | 0 | 0 | 0 | 1 |
@@ -24,8 +24,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [SonicSwordcane](https://github.com/SupernaviX) | 11 | Project Maintainer, Firefly Maintainer |
-| 2 | [Enrique Lacal](https://github.com/EnriqueL8) | 10 | TAC member, Project Maintainer, Firefly Maintainer |
+| 1 | [Enrique Lacal](https://github.com/EnriqueL8) | 10 | TAC member, Project Maintainer, Firefly Maintainer |
+| 2 | [SonicSwordcane](https://github.com/SupernaviX) | 9 | Project Maintainer, Firefly Maintainer |
 
 ### Last 90 Days
 

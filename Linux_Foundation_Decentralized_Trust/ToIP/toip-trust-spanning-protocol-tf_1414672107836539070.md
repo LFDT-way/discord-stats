@@ -4,7 +4,7 @@
 - **Category:** ToIP
 - **Channel ID:** 1414672107836539070
 - **Total Messages:** 55
-- **Last 30 Days:** 3
+- **Last 30 Days:** 0
 - **Last 90 Days:** 24
 - **Last 365 Days:** 45
 - **First Message:** 2025-10-01
@@ -14,10 +14,7 @@
 
 ### Last 30 Days
 
-| Rank | User | Messages | Roles |
-| ---: | :--- | ---: | :--- |
-| 1 | [firegod](https://github.com/wenjing) | 2 | Project Maintainer, ToIP |
-| 2 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
+_No activity in this period._
 
 ### Last 90 Days
 

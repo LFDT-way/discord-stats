@@ -3,8 +3,8 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
 - **Total Messages in Category:** 48,034
-- **Last 30 Days:** 58
-- **Last 90 Days:** 386
+- **Last 30 Days:** 57
+- **Last 90 Days:** 385
 - **Last 365 Days:** 1,722
 - **First Message:** 2021-11-09
 - **Last Message:** 2026-12-30
@@ -13,12 +13,12 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [besu](besu_938504958909747250.md) | 2026-12-30 | 7 | 114 | 598 | 33,911 |
+| [besu](besu_938504958909747250.md) | 2026-12-30 | 6 | 114 | 598 | 33,911 |
 | [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-30 | 26 | 136 | 555 | 6,801 |
 | [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-30 | 8 | 69 | 271 | 2,437 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-12-21 | 11 | 23 | 147 | 1,825 |
 | [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 0 | 5 | 58 | 1,795 |
-| [besu-performance](besu-performance_1129455688255553717.md) | 2026-10-12 | 0 | 7 | 19 | 457 |
+| [besu-performance](besu-performance_1129455688255553717.md) | 2026-10-12 | 0 | 6 | 19 | 457 |
 | [besu-workshop](besu-workshop_974732102450970654.md) | 2026-09-18 | 0 | 0 | 9 | 218 |
 | [besu-announce](besu-announce_906266945614135356.md) | 2026-12-21 | 3 | 13 | 26 | 160 |
 | [besu-verkle](besu-verkle_1207729310534737920.md) | 2026-11-12 | 0 | 1 | 1 | 108 |

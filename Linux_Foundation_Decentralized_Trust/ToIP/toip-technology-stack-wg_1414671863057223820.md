@@ -5,7 +5,7 @@
 - **Channel ID:** 1414671863057223820
 - **Total Messages:** 68
 - **Last 30 Days:** 0
-- **Last 90 Days:** 12
+- **Last 90 Days:** 11
 - **Last 365 Days:** 62
 - **First Message:** 2025-10-05
 - **Last Message:** 2026-11-30
@@ -21,7 +21,7 @@ _No activity in this period._
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [drummondreed](https://github.com/talltree) | 6 | Project Maintainer, ToIP |
-| 2 | [firegod](https://github.com/wenjing) | 5 | Project Maintainer, ToIP |
+| 2 | [firegod](https://github.com/wenjing) | 4 | Project Maintainer, ToIP |
 | 3 | [sankarshan](https://github.com/sankarshanmukhopadhyay) | 1 | Lab Leader |
 
 ### Last 365 Days

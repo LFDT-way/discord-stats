@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205464046915585
 - **Total Messages in Category:** 19,707
-- **Last 30 Days:** 7
+- **Last 30 Days:** 6
 - **Last 90 Days:** 49
 - **Last 365 Days:** 255
 - **First Message:** 2021-11-07
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [fabric](fabric_905205541326975046.md) | 2026-12-21 | 6 | 27 | 129 | 10,181 |
+| [fabric](fabric_905205541326975046.md) | 2026-12-21 | 5 | 27 | 129 | 10,181 |
 | [fabric-kubernetes](fabric-kubernetes_945796983795384331.md) | 2026-12-02 | 1 | 15 | 28 | 1,646 |
 | [fabric-client-apis](fabric-client-apis_943089887589048350.md) | 2025-10-08 | 0 | 0 | 0 | 1,527 |
 | [fabric-samples](fabric-samples_945796810042142774.md) | 2026-11-10 | 0 | 2 | 11 | 1,302 |
@@ -39,9 +39,9 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 2 | lfdt-ca, LFDT Staff |
-| 2 | Abhinag Vangala | 2 | — |
-| 3 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
-| 4 | [jtonline](https://github.com/jt-nti) | 1 | Project Maintainer, Fabric Maintainer |
+| 2 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 3 | [jtonline](https://github.com/jt-nti) | 1 | Project Maintainer, Fabric Maintainer |
+| 4 | Abhinag Vangala | 1 | — |
 | 5 | Mats | 1 | — |
 
 ### Last 90 Days

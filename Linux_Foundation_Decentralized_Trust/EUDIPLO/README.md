@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1569436680417444051
 - **Total Messages in Category:** 121
-- **Last 30 Days:** 89
+- **Last 30 Days:** 80
 - **Last 90 Days:** 121
 - **Last 365 Days:** 121
 - **First Message:** 2026-11-09
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-29 | 85 | 115 | 115 | 115 |
+| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-29 | 76 | 115 | 115 | 115 |
 | [eudiplo-announcements](eudiplo-announcements_1569436996013785158.md) | 2026-12-29 | 3 | 5 | 5 | 5 |
 | [eudiplo-service-providers](eudiplo-service-providers_1583483493294416003.md) | 2026-12-18 | 1 | 1 | 1 | 1 |
 
@@ -23,11 +23,11 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [Mirko](https://github.com/cre8) | 42 | Project Maintainer |
+| 1 | [Mirko](https://github.com/cre8) | 38 | Project Maintainer |
 | 2 | birte_lr | 22 | — |
-| 3 | Jonas Hoffmann (FU Berlin) | 7 | — |
-| 4 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 5 | lfdt-ca, LFDT Staff |
-| 5 | [Daniel Marvin](https://github.com/danielmarv) | 5 | Project Maintainer, Hiero maintainer |
+| 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 5 | lfdt-ca, LFDT Staff |
+| 4 | [Daniel Marvin](https://github.com/danielmarv) | 5 | Project Maintainer, Hiero maintainer |
+| 5 | thidalgo | 4 | — |
 
 ### Last 90 Days
 
