@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1195061874950144120
 - **Total Messages in Category:** 1,457
-- **Last 30 Days:** 11
+- **Last 30 Days:** 10
 - **Last 90 Days:** 56
 - **Last 365 Days:** 213
 - **First Message:** 2024-01-11
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [web3j-maintainers](web3j-maintainers_1195061989072978082.md) | 2026-12-18 | 7 | 48 | 160 | 907 |
-| [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-18 | 4 | 8 | 53 | 550 |
+| [web3j-general](web3j-general_1195062053682032700.md) | 2026-12-18 | 3 | 8 | 53 | 550 |
 
 ## Most Active Users
 
@@ -26,7 +26,7 @@
 | 2 | [Nischal \| nischal.eth](https://github.com/NickSneo) | 2 | Project Maintainer, Web3j Maintainer |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 | 4 | Irix | 1 | — |
-| 5 | Emil | 1 | — |
+| 5 | Shinzo aabe | 1 | — |
 
 ### Last 90 Days
 

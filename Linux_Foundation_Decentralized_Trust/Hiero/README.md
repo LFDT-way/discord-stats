@@ -4,7 +4,7 @@
 - **Category ID:** 1283486767546237040
 - **Total Messages in Category:** 2,218
 - **Last 30 Days:** 21
-- **Last 90 Days:** 119
+- **Last 90 Days:** 118
 - **Last 365 Days:** 1,485
 - **First Message:** 2024-09-11
 - **Last Message:** 2026-12-29
@@ -22,7 +22,7 @@
 | [solo](solo_1364886813017247775.md) | 2026-09-14 | 0 | 0 | 35 | 108 |
 | [hiero-sdk-community](hiero-sdk-community_1460295344620572907.md) | 2026-10-29 | 0 | 3 | 77 | 77 |
 | [hiero-did-sdk-js](hiero-did-sdk-js_1403132892007366806.md) | 2026-05-06 | 0 | 0 | 15 | 75 |
-| [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 4 | 60 | 65 |
+| [hiero-sdk-cpp](hiero-sdk-cpp_1337424839761465364.md) | 2026-10-06 | 0 | 3 | 60 | 65 |
 | [hiero-hackers](hiero-hackers_1471877661856104649.md) | 2026-12-07 | 3 | 23 | 56 | 56 |
 | [hiero-enterprise-java](hiero-enterprise-java_1370373361942663178.md) | 2026-12-10 | 6 | 6 | 38 | 40 |
 | [hiero-sdk-js](hiero-sdk-js_1337424656138899537.md) | 2026-12-28 | 1 | 6 | 35 | 38 |
@@ -59,8 +59,8 @@
 | ---: | :--- | ---: | :--- |
 | 1 | [JessicaG](https://github.com/jwagantall) | 29 | lfdt-ca, LFDT Staff |
 | 2 | [explorer3](https://github.com/exploreriii) | 14 | Project Maintainer, Hiero maintainer |
-| 3 | [Daniel Marvin](https://github.com/danielmarv) | 10 | Project Maintainer, Hiero maintainer |
-| 4 | [hendrik.ebbers](https://github.com/hendrikebbers) | 9 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 3 | [hendrik.ebbers](https://github.com/hendrikebbers) | 9 | Hiero maintainer, TAC member, SIG leader, Project Maintainer |
+| 4 | [Daniel Marvin](https://github.com/danielmarv) | 9 | Project Maintainer, Hiero maintainer |
 | 5 | [Roger](https://github.com/rbarker-dev) | 8 | Project Maintainer, Hiero maintainer |
 
 ### Last 365 Days

@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205381872095283
 - **Total Messages in Category:** 48,034
-- **Last 30 Days:** 57
+- **Last 30 Days:** 56
 - **Last 90 Days:** 385
 - **Last 365 Days:** 1,722
 - **First Message:** 2021-11-09
@@ -14,7 +14,7 @@
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [besu](besu_938504958909747250.md) | 2026-12-30 | 6 | 114 | 598 | 33,911 |
-| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-30 | 26 | 136 | 555 | 6,801 |
+| [besu-contributors](besu-contributors_905205502940696607.md) | 2026-12-30 | 25 | 136 | 555 | 6,801 |
 | [besu-reviews](besu-reviews_938505506123812865.md) | 2026-12-30 | 8 | 69 | 271 | 2,437 |
 | [besu-enterprise](besu-enterprise_1172617318845657199.md) | 2026-12-21 | 11 | 23 | 147 | 1,825 |
 | [besu-release](besu-release_943252457063075880.md) | 2026-11-19 | 0 | 5 | 58 | 1,795 |
@@ -37,8 +37,8 @@
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
 | 1 | [fab10](https://github.com/fab-10) | 11 | Project Maintainer, Besu Maintainer |
-| 2 | [macfarla \| Besu](https://github.com/macfarla) | 8 | Project Maintainer, Besu Maintainer |
-| 3 | [Matthew Whitehead](https://github.com/matthew1001) | 7 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 2 | [Matthew Whitehead](https://github.com/matthew1001) | 7 | Besu Maintainer, TAC member, Project Maintainer, Paladin Maintainer, Firefly Maintainer |
+| 3 | [macfarla \| Besu](https://github.com/macfarla) | 7 | Project Maintainer, Besu Maintainer |
 | 4 | Vivek Singh Solanki | 6 | — |
 | 5 | shubham_5080 \| shubham5080 | 4 | — |
 

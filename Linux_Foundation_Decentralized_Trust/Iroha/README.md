@@ -2,19 +2,19 @@
 
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 905205784550440990
-- **Total Messages in Category:** 1,692
-- **Last 30 Days:** 4
-- **Last 90 Days:** 8
-- **Last 365 Days:** 9
+- **Total Messages in Category:** 1,694
+- **Last 30 Days:** 6
+- **Last 90 Days:** 10
+- **Last 365 Days:** 11
 - **First Message:** 2022-02-10
-- **Last Message:** 2026-12-29
+- **Last Message:** 2027-01-02
 
 ## Channels in Category
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [iroha](iroha_905205848547155968.md) | 2026-04-12 | 0 | 0 | 1 | 1,251 |
-| [iroha-2-contributors](iroha-2-contributors_968576696154476575.md) | 2026-12-29 | 4 | 8 | 8 | 441 |
+| [iroha-2-contributors](iroha-2-contributors_968576696154476575.md) | 2027-01-02 | 6 | 10 | 10 | 443 |
 
 ## Most Active Users
 
@@ -22,22 +22,25 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [baziorek](https://github.com/baziorek) | 4 | — |
+| 1 | [baziorek](https://github.com/baziorek) | 5 | — |
+| 2 | [Ry Jones](https://github.com/ryjones) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 90 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [baziorek](https://github.com/baziorek) | 7 | — |
+| 1 | [baziorek](https://github.com/baziorek) | 8 | — |
 | 2 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
+| 3 | [Ry Jones](https://github.com/ryjones) | 1 | lfdt-ca, LFDT Staff |
 
 ### Last 365 Days
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [baziorek](https://github.com/baziorek) | 7 | — |
+| 1 | [baziorek](https://github.com/baziorek) | 8 | — |
 | 2 | [Marcus Brandenburger](https://github.com/mbrandenburger) | 1 | TAC member, Fabric Maintainer, lab stewards, Project Maintainer |
-| 3 | The Equalizer | 1 | — |
+| 3 | [Ry Jones](https://github.com/ryjones) | 1 | lfdt-ca, LFDT Staff |
+| 4 | The Equalizer | 1 | — |
 
 ### All Time
 
@@ -53,6 +56,7 @@
 
 | Year | Messages |
 | --- | --- |
+| 2027 | 2 |
 | 2026 | 9 |
 | 2025 | 21 |
 | 2024 | 105 |
@@ -63,6 +67,7 @@
 
 | Month | Messages |
 | --- | --- |
+| 2027-01 | 2 |
 | 2026-12 | 4 |
 | 2026-11 | 4 |
 | 2026-04 | 1 |
@@ -111,6 +116,8 @@
 
 | Date | Messages |
 | --- | --- |
+| 2027-01-02 | 1 |
+| 2027-01-01 | 1 |
 | 2026-12-29 | 2 |
 | 2026-12-06 | 2 |
 | 2026-11-27 | 3 |

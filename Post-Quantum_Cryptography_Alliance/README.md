@@ -2,8 +2,8 @@
 
 - **Guild ID:** 1202723482224295936
 - **Total Messages:** 4,680
-- **Last 30 Days:** 51
-- **Last 90 Days:** 165
+- **Last 30 Days:** 50
+- **Last 90 Days:** 164
 - **Last 365 Days:** 1,054 — [active users](users.md)
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-31
@@ -14,7 +14,7 @@
 | Category | Total Messages | 30 Days | 90 Days | 365 Days | First Activity | Last Activity |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [PQ Code Package](PQ_Code_Package/README.md) | 3,685 | 19 | 97 | 787 | 2024-02-03 | 2026-12-31 |
-| [Welcome](Welcome/README.md) | 541 | 15 | 40 | 151 | 2024-02-01 | 2026-12-30 |
+| [Welcome](Welcome/README.md) | 541 | 14 | 39 | 151 | 2024-02-01 | 2026-12-30 |
 | [Open Quantum Safe](Open_Quantum_Safe/README.md) | 304 | 15 | 23 | 86 | 2024-02-03 | 2026-12-31 |
 | [Governance](Governance/README.md) | 81 | 0 | 0 | 6 | 2024-02-05 | 2026-02-10 |
 | [CBOMKit](CBOMKit/README.md) | 55 | 2 | 4 | 17 | 2025-05-06 | 2026-12-31 |

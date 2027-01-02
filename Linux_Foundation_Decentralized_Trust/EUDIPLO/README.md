@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1569436680417444051
 - **Total Messages in Category:** 121
-- **Last 30 Days:** 80
+- **Last 30 Days:** 79
 - **Last 90 Days:** 121
 - **Last 365 Days:** 121
 - **First Message:** 2026-11-09
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-29 | 76 | 115 | 115 | 115 |
+| [eudiplo-general](eudiplo-general_1569437057682505846.md) | 2026-12-29 | 75 | 115 | 115 | 115 |
 | [eudiplo-announcements](eudiplo-announcements_1569436996013785158.md) | 2026-12-29 | 3 | 5 | 5 | 5 |
 | [eudiplo-service-providers](eudiplo-service-providers_1583483493294416003.md) | 2026-12-18 | 1 | 1 | 1 | 1 |
 

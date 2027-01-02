@@ -4,7 +4,7 @@
 - **Category:** Labs
 - **Channel ID:** 1502324614204752155
 - **Total Messages:** 94
-- **Last 30 Days:** 3
+- **Last 30 Days:** 1
 - **Last 90 Days:** 13
 - **Last 365 Days:** 94
 - **First Message:** 2026-05-08
@@ -16,7 +16,7 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | [OA](https://github.com/pv-sarvesh) | 3 | Lab Leader |
+| 1 | [OA](https://github.com/pv-sarvesh) | 1 | Lab Leader |
 
 ### Last 90 Days
 

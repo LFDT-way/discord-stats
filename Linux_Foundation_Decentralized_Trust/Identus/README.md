@@ -3,7 +3,7 @@
 - **Guild:** Linux Foundation Decentralized Trust
 - **Category ID:** 1226983696306012181
 - **Total Messages in Category:** 819
-- **Last 30 Days:** 6
+- **Last 30 Days:** 5
 - **Last 90 Days:** 9
 - **Last 365 Days:** 110
 - **First Message:** 2024-06-18
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [sdk-ts](sdk-ts_1252629747389829152.md) | 2026-06-16 | 0 | 0 | 19 | 219 |
 | [cloud-agent](cloud-agent_1252629630763012116.md) | 2025-12-03 | 0 | 0 | 0 | 213 |
-| [general](general_1252630735269925057.md) | 2026-12-10 | 3 | 3 | 69 | 196 |
+| [general](general_1252630735269925057.md) | 2026-12-10 | 2 | 3 | 69 | 196 |
 | [sdk-swift](sdk-swift_1252629844718649468.md) | 2025-07-18 | 0 | 0 | 0 | 65 |
 | [identus-faq](identus-faq_1252622748073853083.md) | 2025-11-29 | 0 | 0 | 0 | 46 |
 | [identus-announcements](identus-announcements_1230596020790886490.md) | 2026-12-11 | 3 | 6 | 16 | 33 |
@@ -30,8 +30,8 @@
 
 | Rank | User | Messages | Roles |
 | ---: | :--- | ---: | :--- |
-| 1 | Emil | 2 | — |
-| 2 | Yurii Shynbuiev | 2 | Identus Maintainer, Project Maintainer |
+| 1 | Yurii Shynbuiev | 2 | Identus Maintainer, Project Maintainer |
+| 2 | Emil | 1 | — |
 | 3 | [Sean Bohan (LFDT Staff)](https://github.com/SeanBohan) | 1 | lfdt-ca, LFDT Staff |
 | 4 | Irix | 1 | — |
 

@@ -3,8 +3,8 @@
 - **Guild:** Post-Quantum Cryptography Alliance
 - **Category ID:** 1202723483289780234
 - **Total Messages in Category:** 541
-- **Last 30 Days:** 15
-- **Last 90 Days:** 40
+- **Last 30 Days:** 14
+- **Last 90 Days:** 39
 - **Last 365 Days:** 151
 - **First Message:** 2024-02-01
 - **Last Message:** 2026-12-30
@@ -13,7 +13,7 @@
 
 | Channel Name | Last Message | 30d | 90d | 365d | Total |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [general](general_1202723483289780236.md) | 2026-12-30 | 14 | 39 | 148 | 502 |
+| [general](general_1202723483289780236.md) | 2026-12-30 | 13 | 38 | 148 | 502 |
 | [linkedin](linkedin_1205645746192261220.md) | 2026-12-09 | 1 | 1 | 3 | 34 |
 | [links](links_1205170239436754974.md) | 2024-02-13 | 0 | 0 | 0 | 4 |
 | [events](events_1214569223012089878.md) | 2025-03-11 | 0 | 0 | 0 | 1 |
@@ -28,7 +28,7 @@
 | 2 | Christian | 2 | — |
 | 3 | Brenewal | 1 | — |
 | 4 | Jappie | 1 | — |
-| 5 | Celso Arruda | 1 | — |
+| 5 | Blythex | 1 | — |
 
 ### Last 90 Days
 
@@ -36,9 +36,9 @@
 | ---: | :--- | ---: | :--- |
 | 1 | Manuel Echepares | 3 | — |
 | 2 | Ben | 3 | — |
-| 3 | Jarek Duda | 3 | — |
-| 4 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
-| 5 | thanatopsist | 2 | — |
+| 3 | [Charles Lanahan (daidoji@github)](https://github.com/daidoji) | 2 | — |
+| 4 | thanatopsist | 2 | — |
+| 5 | brent | 2 | — |
 
 ### Last 365 Days
 
